@@ -21,4 +21,5 @@ dependencies = [
     "scikit-learn>=1.9.1",
     "unstructured>=0.23.1",
     "gradio>=5.47.2,<6.0",
+    "langsmith>=0.15.0",
 ]
