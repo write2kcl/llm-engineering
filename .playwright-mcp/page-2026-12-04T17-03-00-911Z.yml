@@ -1,0 +1,1035 @@
+- generic [active] [ref=e1]:
+  - navigation "Global" [ref=e3]:
+    - list [ref=e5]:
+      - listitem [ref=e6]:
+        - link "Apple" [ref=e7] [cursor=pointer]:
+          - /url: /in/
+      - listitem [ref=e8]:
+        - generic [ref=e10]:
+          - list [ref=e12]:
+            - listitem [ref=e13]:
+              - link "Store" [ref=e14] [cursor=pointer]:
+                - /url: /in/shop/goto/store
+            - listitem:
+              - button "Store menu"
+          - list [ref=e17]:
+            - listitem [ref=e18]:
+              - link "Mac" [ref=e19] [cursor=pointer]:
+                - /url: /in/mac/
+            - listitem:
+              - button "Mac menu"
+          - list [ref=e22]:
+            - listitem [ref=e23]:
+              - link "iPad" [ref=e24] [cursor=pointer]:
+                - /url: /in/ipad/
+            - listitem:
+              - button "iPad menu"
+          - list [ref=e27]:
+            - listitem [ref=e28]:
+              - link "iPhone" [ref=e29] [cursor=pointer]:
+                - /url: /in/iphone/
+            - listitem:
+              - button "iPhone menu"
+          - list [ref=e32]:
+            - listitem [ref=e33]:
+              - link "Watch" [ref=e34] [cursor=pointer]:
+                - /url: /in/watch/
+            - listitem:
+              - button "Watch menu"
+          - list [ref=e37]:
+            - listitem [ref=e38]:
+              - link "AirPods" [ref=e39] [cursor=pointer]:
+                - /url: /in/airpods/
+            - listitem:
+              - button "AirPods menu"
+          - list [ref=e42]:
+            - listitem [ref=e43]:
+              - link "Home" [ref=e44] [cursor=pointer]:
+                - /url: /in/home/
+            - listitem:
+              - button "Home menu"
+          - list [ref=e47]:
+            - listitem [ref=e48]:
+              - link "Entertainment" [ref=e49] [cursor=pointer]:
+                - /url: /in/entertainment/
+            - listitem:
+              - button "Entertainment menu"
+          - list [ref=e52]:
+            - listitem [ref=e53]:
+              - link "Accessories" [ref=e54] [cursor=pointer]:
+                - /url: /in/shop/goto/buy_accessories
+            - listitem:
+              - button "Accessories menu"
+          - list [ref=e57]:
+            - listitem [ref=e58]:
+              - link "Support" [ref=e59] [cursor=pointer]:
+                - /url: https://support.apple.com/en-in/?cid=gn-ols-home-hp-tab
+            - listitem:
+              - button "Support menu"
+      - listitem [ref=e61]:
+        - button "Search apple.com" [ref=e62] [cursor=pointer]
+      - listitem [ref=e63]:
+        - button "Shopping Bag" [ref=e65] [cursor=pointer]
+  - main [ref=e67]:
+    - generic [ref=e72]:
+      - paragraph [ref=e73]:
+        - text: Get up to 6 months of No Cost EMI plus up to ₹7000 instant cashback on selected iPhone models with eligible cards.
+        - link "Footnote ‡ symbol" [ref=e75] [cursor=pointer]:
+          - /url: "#footnote-‡"
+          - text: ‡
+        - link "Shop iPhone " [ref=e76] [cursor=pointer]:
+          - /url: /in/shop/goto/buy_iphone
+      - text: 
+    - generic [ref=e77]:
+      - heading "iPhone" [level=1] [ref=e81]
+      - navigation "iPhone family" [ref=e82]:
+        - generic [ref=e84]:
+          - generic:
+            - generic:
+              - list:
+                - listitem:
+                  - link "iPhone Duo New":
+                    - /url: /in/iphone-duo/
+                    - paragraph:
+                      - text: iPhone Duo
+                      - generic: New
+                - listitem:
+                  - link "iPhone 18 Pro New":
+                    - /url: /in/iphone-18-pro/
+                    - paragraph:
+                      - text: iPhone 18 Pro
+                      - generic: New
+                - listitem:
+                  - link "iPhone Air":
+                    - /url: /in/iphone-air/
+                    - paragraph: iPhone Air
+                - listitem:
+                  - link "iPhone 17":
+                    - /url: /in/iphone-17/
+                    - paragraph: iPhone 17
+                - listitem:
+                  - link "iPhone 17e":
+                    - /url: /in/iphone-17e/
+                    - paragraph: iPhone 17e
+                - listitem:
+                  - link "iPhone 16":
+                    - /url: /in/shop/goto/buy_iphone/iphone_16
+                    - paragraph: iPhone 16
+                - listitem:
+                  - link "Compare":
+                    - /url: /in/iphone/compare/
+                    - paragraph: Compare
+                - listitem:
+                  - link "Accessories":
+                    - /url: /in/shop/goto/iphone/accessories
+                    - paragraph: Accessories
+                - listitem:
+                  - link "Shop iPhone":
+                    - /url: /in/shop/goto/buy_iphone
+                    - paragraph: Shop iPhone
+                - listitem:
+                  - link "iOS 27":
+                    - /url: /in/os/ios/
+                    - paragraph: iOS 27
+              - button [aria-hidden]
+              - button "next item" [ref=e85] [cursor=pointer]
+    - generic [ref=e87]:
+      - generic [ref=e88]:
+        - button "Play Hero gallery" [ref=e92] [cursor=pointer]
+        - tablist "Hero gallery" [ref=e100]:
+          - link "iPhone Duo":
+            - /url: "#media-card-gallery-item-1"
+          - link "iPhone 18 Pro" [ref=e101] [cursor=pointer]:
+            - /url: "#media-card-gallery-item-2"
+      - list [ref=e105]:
+        - listitem [ref=e106]:
+          - generic [ref=e108]:
+            - generic [ref=e110]:
+              - link [aria-hidden] [ref=e111] [cursor=pointer]:
+                - /url: /in/iphone-duo/
+              - generic [ref=e112]:
+                - heading "iPhone Duo" [level=2] [ref=e113]
+                - paragraph [ref=e114]: Hello, hello.
+              - generic [ref=e115]:
+                - link "Learn more, iPhone Duo" [ref=e116] [cursor=pointer]:
+                  - /url: /in/iphone-duo/
+                  - text: Learn more
+                - link "Buy, iPhone Duo" [ref=e117] [cursor=pointer]:
+                  - /url: /in/shop/goto/buy_iphone/iphone_duo
+                  - text: Buy
+                  - generic [aria-hidden] [ref=e118]: 
+            - img "iPhone Duo, held by two hands in open landscape position, inside exterior, Star White color, iOS home screen display, photos on the left, apps on the right" [ref=e120]
+        - listitem [ref=e121]:
+          - generic [ref=e123]:
+            - generic [ref=e125]:
+              - link [aria-hidden] [ref=e126] [cursor=pointer]:
+                - /url: /in/iphone-18-pro/
+              - generic [ref=e127]:
+                - heading "iPhone 18 Pro" [level=2] [ref=e128]
+                - paragraph [ref=e129]: Pro further.
+              - generic [ref=e130]:
+                - link "Learn more, iPhone 18 Pro" [ref=e131] [cursor=pointer]:
+                  - /url: /in/iphone-18-pro/
+                  - text: Learn more
+                - link "Buy, iPhone 18 Pro" [ref=e132] [cursor=pointer]:
+                  - /url: /in/shop/goto/buy_iphone/iphone_18_pro
+                  - text: Buy
+                  - generic [aria-hidden] [ref=e133]: 
+            - img "iPhone 18 Pro, partial side view, burgundy color, featuring a camera system with three lenses in the top left corner, flash and microphone, Apple logo in the middle, action and volume button featured slides over a giant text saying PRO" [ref=e135]
+    - text: 
+    - generic [ref=e136]:
+      - generic [ref=e138]:
+        - heading "Explore the line-up." [level=2] [ref=e139]
+        - list [ref=e141]:
+          - listitem [ref=e142]:
+            - link "Compare all models" [ref=e143] [cursor=pointer]:
+              - /url: /in/iphone/compare/
+              - text: Compare all models
+              - generic [aria-hidden] [ref=e144]: 
+      - list [ref=e148]:
+        - listitem [ref=e149]:
+          - heading "New iPhone Duo" [level=3] [ref=e150]:
+            - generic [ref=e151]: New
+            - generic [ref=e152]:
+              - generic [ref=e153]: iPhone Duo
+              - generic [aria-hidden] [ref=e154]: iPhone Duo
+          - link [ref=e155] [cursor=pointer]:
+            - /url: /in/iphone-duo/
+            - img "iPhone Duo, Star White color, angled to the left, inner display with display screen showing an image of a dessert, iPhone Duo, Star White color, angled to the left, closed, back exterior, 48MP Dual Fusion rear cameras in top corner, two lenses, microphone, flash" [ref=e157]
+          - list "Available colors" [ref=e159]:
+            - listitem [ref=e160]:
+              - generic [ref=e161]: Star White
+            - listitem [ref=e162]:
+              - generic [ref=e163]: Night Sky
+          - paragraph [ref=e164]: The largest display of any iPhone. Foldable. Posable. And durable.
+          - paragraph [ref=e165]:
+            - generic [ref=e166]:
+              - text: From ₹299900.00
+              - superscript [ref=e167]:
+                - link "Footnote *" [ref=e168] [cursor=pointer]:
+                  - /url: "#footnote-*"
+                  - text: "*"
+              - generic [ref=e169]:
+                - text: or ₹48817.00/mo. for 6 mo.
+                - superscript [ref=e170]:
+                  - link "Footnote ‡" [ref=e171] [cursor=pointer]:
+                    - /url: "#footnote-‡"
+                    - text: ‡
+          - generic [ref=e172]:
+            - link "Learn more, iPhone Duo" [ref=e173] [cursor=pointer]:
+              - /url: /in/iphone-duo/
+              - text: Learn more
+            - link "Buy, iPhone Duo" [ref=e174] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone/iphone_duo
+              - text: Buy
+              - generic [aria-hidden] [ref=e175]: 
+        - listitem [ref=e176]:
+          - heading "New iPhone 18 Pro" [level=3] [ref=e177]:
+            - generic [ref=e178]: New
+            - generic [ref=e179]:
+              - generic [ref=e180]: iPhone 18 Pro
+              - generic [aria-hidden] [ref=e181]: iPhone 18 Pro
+          - link [ref=e182] [cursor=pointer]:
+            - /url: /in/iphone-18-pro/
+            - img "iPhone 18 Pro, Burgundy color, side angle, partial front exterior, all-screen design display, action button, volume up/down buttons, iPhone 18 Pro, Burgundy color, side angle, complete back exterior, 48MP Pro Fusion camera system, Apple logo in center, side button, Camera Control button" [ref=e184]
+          - list "Available finish" [ref=e186]:
+            - listitem [ref=e187]:
+              - generic [ref=e188]: Burgundy
+            - listitem [ref=e189]:
+              - generic [ref=e190]: Glacier
+            - listitem [ref=e191]:
+              - generic [ref=e192]: Silver
+            - listitem [ref=e193]:
+              - generic [ref=e194]: Black
+          - paragraph [ref=e195]: The ultimate performance and camera of any iPhone, with exceptional battery life.
+          - paragraph [ref=e196]:
+            - generic [ref=e197]:
+              - text: From ₹164900.00
+              - superscript [ref=e198]:
+                - link "Footnote *" [ref=e199] [cursor=pointer]:
+                  - /url: "#footnote-*"
+                  - text: "*"
+              - generic [ref=e200]:
+                - text: or ₹26316.00/mo. for 6 mo.
+                - superscript [ref=e201]:
+                  - link "Footnote ‡" [ref=e202] [cursor=pointer]:
+                    - /url: "#footnote-‡"
+                    - text: ‡
+          - generic [ref=e203]:
+            - link "Learn more, iPhone 18 Pro" [ref=e204] [cursor=pointer]:
+              - /url: /in/iphone-18-pro/
+              - text: Learn more
+            - link "Buy, iPhone 18 Pro" [ref=e205] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone/iphone_18_pro
+              - text: Buy
+              - generic [aria-hidden] [ref=e206]: 
+        - listitem [ref=e207]:
+          - heading "iPhone Air" [level=3] [ref=e208]:
+            - generic [ref=e209]:
+              - generic [ref=e210]: iPhone Air
+              - generic [aria-hidden] [ref=e211]: iPhone Air
+          - link [ref=e212] [cursor=pointer]:
+            - /url: /in/iphone-air/
+            - img "iPhone Air in Sky Blue finish, partial-screen display and side angle shows - Action button, volume button and side button. Back exterior shows Fusion camera system in top left corner." [ref=e214]
+          - list "Available finish" [ref=e216]:
+            - listitem [ref=e217]:
+              - generic [ref=e218]: Sky Blue
+            - listitem [ref=e219]:
+              - generic [ref=e220]: Light Gold
+            - listitem [ref=e221]:
+              - generic [ref=e222]: Cloud White
+            - listitem [ref=e223]:
+              - generic [ref=e224]: Space Black
+          - paragraph [ref=e225]: Incredibly light and thin with pro performance.
+          - paragraph [ref=e226]:
+            - generic [ref=e227]:
+              - text: From ₹149900.00
+              - superscript [ref=e228]:
+                - link "Footnote *" [ref=e229] [cursor=pointer]:
+                  - /url: "#footnote-*"
+                  - text: "*"
+              - generic [ref=e230]:
+                - text: or ₹23817.00/mo. for 6 mo.
+                - superscript [ref=e231]:
+                  - link "Footnote ‡" [ref=e232] [cursor=pointer]:
+                    - /url: "#footnote-‡"
+                    - text: ‡
+          - generic [ref=e233]:
+            - link "Learn more, iPhone Air" [ref=e234] [cursor=pointer]:
+              - /url: /in/iphone-air/
+              - text: Learn more
+            - link "Buy, iPhone Air" [ref=e235] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone/iphone_air
+              - text: Buy
+              - generic [aria-hidden] [ref=e236]: 
+        - listitem [ref=e237]:
+          - heading "iPhone 17" [level=3] [ref=e238]:
+            - generic [ref=e239]:
+              - generic [ref=e240]: iPhone 17
+              - generic [aria-hidden] [ref=e241]: iPhone 17
+          - link [ref=e242] [cursor=pointer]:
+            - /url: /in/iphone-17/
+            - img "iPhone 17 in Lavender finish, partial-screen display and side angle shows - Action, volume and side button. Back exterior shows Dual Fusion camera system in top left corner." [ref=e244]
+          - list "Available finish" [ref=e246]:
+            - listitem [ref=e247]:
+              - generic [ref=e248]: Lavender
+            - listitem [ref=e249]:
+              - generic [ref=e250]: Sage
+            - listitem [ref=e251]:
+              - generic [ref=e252]: Mist Blue
+            - listitem [ref=e253]:
+              - generic [ref=e254]: White
+            - listitem [ref=e255]:
+              - generic [ref=e256]: Black
+          - paragraph [ref=e257]: Powerful, durable and delightful.
+          - paragraph [ref=e258]:
+            - generic [ref=e259]:
+              - text: From ₹99900.00
+              - superscript [ref=e260]:
+                - link "Footnote *" [ref=e261] [cursor=pointer]:
+                  - /url: "#footnote-*"
+                  - text: "*"
+              - generic [ref=e262]:
+                - text: or ₹16483.00/mo. for 6 mo.
+                - superscript [ref=e263]:
+                  - link "Footnote ‡" [ref=e264] [cursor=pointer]:
+                    - /url: "#footnote-‡"
+                    - text: ‡
+          - generic [ref=e265]:
+            - link "Learn more, iPhone 17" [ref=e266] [cursor=pointer]:
+              - /url: /in/iphone-17/
+              - text: Learn more
+            - link "Buy, iPhone 17" [ref=e267] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone/iphone_17
+              - text: Buy
+              - generic [aria-hidden] [ref=e268]: 
+        - listitem [ref=e269]:
+          - heading "iPhone 17e" [level=3] [ref=e270]:
+            - generic [ref=e271]:
+              - generic [ref=e272]: iPhone 17e
+              - generic [aria-hidden] [ref=e273]: iPhone 17e
+          - link [ref=e274] [cursor=pointer]:
+            - /url: /in/iphone-17e/
+            - img "Front and back of iPhone 17e in soft pink, partial front screen, full back with Apple logo and single camera, side shows Action, volume and side buttons." [ref=e276]
+          - list "Available finish" [ref=e278]:
+            - listitem [ref=e279]:
+              - generic [ref=e280]: Soft Pink
+            - listitem [ref=e281]:
+              - generic [ref=e282]: White
+            - listitem [ref=e283]:
+              - generic [ref=e284]: Black
+          - paragraph [ref=e285]: Feature stacked. Value packed.
+          - paragraph [ref=e286]:
+            - generic [ref=e287]:
+              - text: From ₹79900.00
+              - superscript [ref=e288]:
+                - link "Footnote *" [ref=e289] [cursor=pointer]:
+                  - /url: "#footnote-*"
+                  - text: "*"
+              - generic [ref=e290]:
+                - text: or ₹13150.00/mo. for 6 mo.
+                - superscript [ref=e291]:
+                  - link "Footnote ‡" [ref=e292] [cursor=pointer]:
+                    - /url: "#footnote-‡"
+                    - text: ‡
+          - generic [ref=e293]:
+            - link "Learn more, iPhone 17e" [ref=e294] [cursor=pointer]:
+              - /url: /in/iphone-17e/
+              - text: Learn more
+            - link "Buy, iPhone 17e" [ref=e295] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone/iphone_17e
+              - text: Buy
+              - generic [aria-hidden] [ref=e296]: 
+        - listitem [ref=e297]:
+          - heading "iPhone 16" [level=3] [ref=e298]:
+            - generic [ref=e299]:
+              - generic [ref=e300]: iPhone 16
+              - generic [aria-hidden] [ref=e301]: iPhone 16
+          - link [ref=e302] [cursor=pointer]:
+            - /url: /in/iphone-16/specs/
+            - img "iPhone 16 in Ultramarine finish, partial-screen display and side angle shows - Action, volume and side button. Back exterior shows advanced dual-camera system in top left corner." [ref=e304]
+          - list "Available finish" [ref=e306]:
+            - listitem [ref=e307]:
+              - generic [ref=e308]: Ultramarine
+            - listitem [ref=e309]:
+              - generic [ref=e310]: Teal
+            - listitem [ref=e311]:
+              - generic [ref=e312]: Pink
+            - listitem [ref=e313]:
+              - generic [ref=e314]: White
+            - listitem [ref=e315]:
+              - generic [ref=e316]: Black
+          - paragraph [ref=e317]: Amazing performance. Durable design.
+          - paragraph [ref=e318]:
+            - text: From ₹89900.00
+            - superscript [ref=e319]:
+              - link "Footnote *" [ref=e320] [cursor=pointer]:
+                - /url: "#footnote-*"
+                - text: "*"
+            - generic [ref=e321]:
+              - text: or ₹15690.00/mo. for 6 mo.
+              - superscript [ref=e322]:
+                - link "Footnote ◊" [ref=e323] [cursor=pointer]:
+                  - /url: "#footnote-◊"
+                  - text: ◊
+          - generic [ref=e324]:
+            - link "Learn more, iPhone 16" [ref=e325] [cursor=pointer]:
+              - /url: /in/iphone-16/specs/
+              - text: Learn more
+            - link "Buy iPhone 16" [ref=e326] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone/iphone_16
+              - text: Buy
+              - generic [aria-hidden] [ref=e327]: 
+    - generic [ref=e328]:
+      - generic [ref=e330]:
+        - heading "Why Apple is the best place to shop iPhone." [level=2] [ref=e331]: Why Apple is the bestplace to shop iPhone.
+        - list [ref=e333]:
+          - listitem [ref=e334]:
+            - link "Shop iPhone" [ref=e335] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone
+              - text: Shop iPhone
+              - generic [aria-hidden] [ref=e336]: 
+      - list "Why Apple is the best place to shop iPhone." [ref=e340]:
+        - listitem [ref=e341]:
+          - generic [ref=e342]:
+            - generic:
+              - generic:
+                - heading "Apple Trade In" [level=3]
+                - generic:
+                  - paragraph: Save on a new iPhone with a trade‑in.
+                  - paragraph:
+                    - generic:
+                      - text: Get credit towards your next iPhone when you trade in an eligible device.
+                      - link "Footnote * symbol" [ref=e343] [cursor=pointer]:
+                        - /url: "#footnote-**"
+                        - text: "**"
+              - figure:
+                - generic:
+                  - img "Hands exchanging trade-in iPhone 17 with Silicon cover, for new iPhone 18 Pro in the box."
+            - text: 
+            - button "Read more about Apple Trade in" [ref=e344] [cursor=pointer]
+        - listitem [ref=e349]:
+          - generic [ref=e350]:
+            - generic:
+              - generic:
+                - heading "Ways to Buy" [level=3]
+                - generic:
+                  - paragraph: Monthly payment options are available.
+                  - paragraph: Choose the easy way to finance with convenient monthly payment options.
+              - figure:
+                - generic:
+                  - img "A generic credit or debit card with a partially hidden card number on the bottom left and contactless payment symbol on the top right."
+            - text: 
+            - button "Read more about Apple Card" [ref=e351] [cursor=pointer]
+        - listitem [ref=e356]:
+          - generic [ref=e357]:
+            - generic:
+              - generic:
+                - heading "Personal Setup" [level=3]
+                - generic:
+                  - paragraph: Meet your new iPhone with Personal Setup.
+                  - paragraph: Jump into online sessions with a Specialist to set up your iPhone and discover new features.
+              - figure:
+                - generic:
+                  - img "Apple devices and features, iCloud, iPhone with Face ID and charging cable, Camera, Messages."
+            - text: 
+            - button "Read more about Personal Setup" [ref=e358] [cursor=pointer]
+        - listitem [ref=e363]:
+          - generic [ref=e364]:
+            - generic:
+              - generic:
+                - heading "Delivery and Pickup" [level=3]
+                - generic:
+                  - paragraph: Get flexible delivery and easy pickup.
+                  - paragraph: Get free delivery or pickup at your Apple Store.
+              - figure:
+                - generic:
+                  - img "Apple shopping bag in white color with Apple Logo near top"
+            - text: 
+            - button "Read more about delivery and pickup" [ref=e365] [cursor=pointer]
+        - listitem [ref=e370]:
+          - generic [ref=e371]:
+            - generic:
+              - generic:
+                - heading "Guided Shopping" [level=3]
+                - generic:
+                  - paragraph: Shop live with a Specialist.
+                  - paragraph:
+                    - text: Let us help you find what you need and answer all of your questions,
+                    - generic: one-to-one,
+                    - text: at an Apple Store or online.
+              - figure:
+                - generic:
+                  - img "Apple Specialist smiling with an approachable demeanor"
+            - text: 
+            - button "Read more about guided video shopping" [ref=e372] [cursor=pointer]
+        - listitem [ref=e377]:
+          - generic [ref=e378]:
+            - generic:
+              - generic:
+                - heading "Apple Store App" [level=3]
+                - generic:
+                  - paragraph: Explore a shopping experience designed around you.
+                  - paragraph: Use the Apple Store app to get a more personal way to shop.
+              - figure:
+                - generic:
+                  - img "Apple Store App, shopping bag icon, blue"
+            - text: 
+            - button "Read more about the Apple Store App" [ref=e379] [cursor=pointer]
+    - text:       
+    - generic [ref=e384]:
+      - heading "Get to know iPhone." [level=2] [ref=e387]
+      - list "Get to know iPhone." [ref=e391]:
+        - listitem [ref=e392]:
+          - generic [ref=e393]:
+            - generic:
+              - generic:
+                - heading "Design" [level=3]
+                - generic:
+                  - paragraph: Beautiful. Durable. Different by design.
+              - figure:
+                - generic:
+                  - img "iPhone Duo, Star White color, complete back exterior, Apple logo in center, 48MP Dual Fusion camera system, partial front interior, photo library displayed on screen"
+            - button "Read more about Design" [ref=e394] [cursor=pointer]
+        - listitem [ref=e399]:
+          - generic [ref=e400]:
+            - generic:
+              - generic:
+                - heading "Cutting-Edge Cameras" [level=3]
+                - generic:
+                  - paragraph: Picture your best photos and videos.
+              - figure:
+                - generic:
+                  - img "Close-up image of iPhone 18 Pro camera lens, Burgundy color"
+            - button "Read more about cutting-edge cameras" [ref=e401] [cursor=pointer]
+        - listitem [ref=e406]:
+          - generic [ref=e407]:
+            - generic:
+              - generic:
+                - heading "Chip and Battery Life" [level=3]
+                - generic:
+                  - paragraph: Fast that lasts.
+              - figure:
+                - generic:
+                  - img "Apple A20 Pro Chip"
+            - button "Read more about chip and battery life" [ref=e408] [cursor=pointer]
+        - listitem [ref=e413]:
+          - generic [ref=e414]:
+            - generic:
+              - generic:
+                - heading "Apple Intelligence and Siri AI" [level=3]
+                - generic:
+                  - paragraph: Helpful in all the right places.
+              - figure:
+                - generic:
+                  - img "iPhone 18 Pro, Burgundy color, partial front exterior, display screen shows conversation with Siri AI using Apple Intelligence, calendar app displayed below an iMessage about a deck treatment"
+            - button "Read more about iOS and Apple Intelligence" [ref=e415] [cursor=pointer]
+        - listitem [ref=e420]:
+          - generic [ref=e421]:
+            - generic:
+              - generic:
+                - heading "Environment" [level=3]
+                - generic:
+                  - paragraph: Designed with the earth in mind.
+              - figure:
+                - generic:
+                  - img "iPhone Air in Space Black finish, back exterior showcasing Fusion camera system, 2-in-1 lens, LiDAR, flash and microphone"
+            - button "Read more about Environment" [ref=e422] [cursor=pointer]
+        - listitem [ref=e427]:
+          - generic [ref=e428]:
+            - generic:
+              - generic:
+                - heading "Privacy" [level=3]
+                - generic:
+                  - paragraph: Your data. Just where you want it.
+              - figure:
+                - generic:
+                  - img "Silver Apple Privacy logo"
+            - button "Read more about Privacy" [ref=e429] [cursor=pointer]
+        - listitem [ref=e434]:
+          - generic [ref=e435]:
+            - generic:
+              - generic:
+                - heading "Peace of Mind" [level=3]
+                - generic:
+                  - paragraph: Helpful features. Just in case.
+              - figure:
+                - generic:
+                  - img "An overhead view of a winding road at night, two vehicles perpendicular with headlines on, surrounded by trees"
+            - button "Read more about peace of mind" [ref=e436] [cursor=pointer]
+    - generic [ref=e441]:
+      - generic [ref=e443]:
+        - heading "iPhone essentials." [level=2] [ref=e444]
+        - list [ref=e446]:
+          - listitem [ref=e447]:
+            - link "All iPhone accessories" [ref=e448] [cursor=pointer]:
+              - /url: /in/shop/goto/iphone/accessories
+              - text: All iPhone accessories
+              - generic [aria-hidden] [ref=e449]: 
+      - list [ref=e453]:
+        - listitem [ref=e454]:
+          - generic [ref=e455]:
+            - link [aria-hidden] [ref=e456] [cursor=pointer]:
+              - /url: /in/shop/goto/iphone/accessories
+            - generic:
+              - generic:
+                - heading "iPhone accessories" [level=3]
+                - generic:
+                  - paragraph: Protect and personalise your iPhone with fresh accessories like a MagSafe case, iPhone Duo Folio with Kickstand, MagSafe Charger and more.
+                - link "Shop iPhone accessories" [ref=e457] [cursor=pointer]:
+                  - /url: /in/shop/goto/iphone/accessories
+                  - text: Shop iPhone accessories
+                  - generic [aria-hidden] [ref=e458]: 
+              - generic:
+                - generic:
+                  - img "Side-by-side, new iPhone models showing accessories like the MagSafe charger, FineWoven Wallet with MagSafe, Folio with Kickstand"
+        - listitem [ref=e459]:
+          - generic [ref=e460]:
+            - link [aria-hidden] [ref=e461] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_airtag/airtag
+            - generic:
+              - generic:
+                - heading "AirTag" [level=3]
+                - generic:
+                  - paragraph:
+                    - text: Now with a 50% louder speaker and up to a 1.5x greater Precision Finding range,
+                    - superscript [ref=e462]:
+                      - link "Footnote 11" [ref=e463] [cursor=pointer]:
+                        - /url: "#footnote-11"
+                        - text: "11"
+                    - text: it’s easier than ever to keep track of what matters.
+                - link "Buy, AirTag" [ref=e464] [cursor=pointer]:
+                  - /url: /in/shop/goto/buy_airtag/airtag
+                  - text: Buy
+                  - generic [aria-hidden] [ref=e465]: 
+              - generic:
+                - generic:
+                  - 'img "AirTag and AirTag FineWoven Key Ring: an array of colors including Glacier, Burgundy, and Green, key ring accessories display Apple logo on front or custom engravings on back"'
+    - generic [ref=e467]:
+      - heading "New (RED) collection." [level=2] [ref=e469]
+      - generic [ref=e472]:
+        - link [aria-hidden] [ref=e473] [cursor=pointer]:
+          - /url: /in/red/
+        - generic:
+          - generic:
+            - generic:
+              - heading "Make a purchase with purpose." [level=3]
+              - generic:
+                - paragraph:
+                  - text: Support (RED) and help the fight to end AIDS.
+                  - superscript [ref=e474]:
+                    - link "Footnote 12" [ref=e475] [cursor=pointer]:
+                      - /url: "#footnote-12"
+                      - text: "12"
+              - generic:
+                - link "Learn more, (RED) collection" [ref=e476] [cursor=pointer]:
+                  - /url: /in/red/
+                  - text: Learn more
+                - link "Shop, (RED) collection" [ref=e477] [cursor=pointer]:
+                  - /url: /in/shop/goto/accessories/red
+                  - text: Shop
+                  - generic [aria-hidden] [ref=e478]: 
+          - generic:
+            - generic:
+              - 'img "An array of Apple products: AirTag with AirTag FineWoven Key Ring (RED), with key ring in red color, AirPods Pro 3 with Wrist Strap (RED), charging case in white, with wrist strap in red color, and HomePod mini 2 (RED), in red color."'
+    - generic [ref=e480]:
+      - heading "Significant others." [level=2] [ref=e482]
+      - list [ref=e485]:
+        - listitem [ref=e486]:
+          - heading [level=3] [ref=e487]:
+            - button "iPhone and Mac" [ref=e488] [cursor=pointer]
+          - generic "iPhone and Mac" [ref=e490]:
+            - generic [ref=e491]:
+              - paragraph [ref=e493]: With iPhone Mirroring, you can view your iPhone screen on your Mac and control it without picking up your phone. Continuity features also let you answer calls or messages right from your Mac. You can even copy images, video or text from your iPhone and paste it all into a different app on your Mac. And with iCloud, you can access your files from either device.
+              - generic:
+                - generic:
+                  - img "iPhone and MacBook models shown side by side showcasing mirror effect on MacBook, display shows generic wallpaper"
+        - listitem [ref=e494]:
+          - heading [level=3] [ref=e495]:
+            - button "iPhone and Apple Watch" [ref=e496] [cursor=pointer]
+          - generic "iPhone and Apple Watch" [ref=e498]:
+            - generic [ref=e499]:
+              - paragraph [ref=e501]:
+                - text: Misplaced your iPhone? The latest Apple Watch models can show you its approximate distance and direction.
+                - superscript [ref=e502]:
+                  - link "Footnote 13" [ref=e503] [cursor=pointer]:
+                    - /url: "#footnote-13"
+                    - text: "13"
+                - text: To set up a group photo on your iPhone, join the group and use Apple Watch as a viewfinder to snap the shot. And when you take a call on your Apple Watch, just tap your iPhone to continue the conversation there.
+              - generic:
+                - generic:
+                  - img "iPhone 18 Pro, front exterior, camera in use to capture two men with a blue sky in the background, next to Apple Watch Ultra 3 with Camera Remote app open"
+        - listitem [ref=e504]:
+          - heading [level=3] [ref=e505]:
+            - button "iPhone and AirPods" [ref=e506] [cursor=pointer]
+          - generic "iPhone and AirPods" [ref=e508]:
+            - generic [ref=e509]:
+              - paragraph [ref=e511]: Set up AirPods on iPhone with just a tap. You’ll love Adaptive Audio, which automatically tailors the noise control for you to provide the best listening experience across different environments and interactions throughout the day.
+              - generic:
+                - generic:
+                  - img "iPhone 18 Pro, front exterior, Apple Music homescreen displayed on screen, next to Airpods Pro 3 in open MagSafe Charging Case"
+    - generic [ref=e514]:
+      - heading "iPhone" [level=2] [ref=e515]
+      - navigation "iPhone"
+  - contentinfo "Apple Footer" [ref=e516]:
+    - generic [ref=e517]:
+      - heading "Apple Footer" [level=2] [ref=e518]
+      - region "Footnotes" [ref=e519]:
+        - list [ref=e520]:
+          - listitem [ref=e521]: "*Listed pricing is Maximum Retail Price (inclusive of all taxes)."
+          - listitem [ref=e522]: ‡Includes instant cashback and No Cost EMI.
+          - listitem [ref=e523]:
+            - text: No Cost EMI is available with the purchase of an
+            - link "eligible product" [ref=e524] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: made using qualifying cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions. Minimum order spend applies as per your card issuer’s threshold. No Cost EMI is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is subject to terms and conditions between you and your card issuer. Offer may be revised or withdrawn at any time without any prior notice.
+            - link "Terms apply" [ref=e525] [cursor=pointer]:
+              - /url: /in/shop/browse/financing/terms
+            - text: .
+          - listitem [ref=e526]:
+            - text: Instant cashback is available with the purchase of an
+            - link "eligible product" [ref=e527] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: with qualifying American Express, Axis Bank and ICICI Bank cards only. Minimum transaction value of ₹10001 applies.
+            - link "Click here" [ref=e528] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: to see instant cashback amounts and eligible devices. Instant cashback is available for up to two orders per rolling 90-day period with an eligible card. Card eligibility is subject to terms and conditions between you and your card issuer. Total transaction value is calculated after any trade-in credit or eligible discount is applied. Any subsequent order adjustment(s) or cancellation(s) may result in instant cashback being recalculated, and any refund may be adjusted to account for instant cashback clawback; this may result in no refund being made to you. Offer may be revised or withdrawn at any time without any prior notice.
+            - link "Additional terms apply" [ref=e529] [cursor=pointer]:
+              - /url: /in/shop/browse/financing/terms
+            - text: . Instant cashback is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Multiple separate orders cannot be combined for instant cashback.
+          - listitem [ref=e530]:
+            - text: ◊No Cost EMI is available with the purchase of an
+            - link "eligible product" [ref=e531] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: made using qualifying cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions. Minimum order spend applies as per your card issuer’s threshold. No Cost EMI is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is subject to terms and conditions between you and your card issuer. Offer may be revised or withdrawn at any time without any prior notice.
+            - link "Terms apply" [ref=e532] [cursor=pointer]:
+              - /url: /in/shop/browse/financing/terms
+            - text: .
+          - listitem [ref=e533]:
+            - text: "**Mac, iPad and Apple Watch trade-in is available only in-store in India. Apple Retail Online in India does not offer trade-in for Mac, iPad and Apple Watch. Trade‑in values will vary based on the condition, year and configuration of your eligible trade‑in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit. Trade‑in value may be applied towards a qualifying new device purchase. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. In-store trade‑in requires presentation of a valid photo ID (local law may require saving this information). Some stores may have additional requirements. Apple or its trade‑in partners reserve the right to refuse, cancel or limit the quantity of any trade‑in transaction for any reason. More details are available from Apple’s"
+            - link "trade‑in partner" [ref=e534] [cursor=pointer]:
+              - /url: /in/legal/sales-support/trade-in/in/
+            - text: for trade‑in and recycling of eligible devices. Restrictions and limitations may apply.
+        - list [ref=e535]:
+          - listitem [ref=e536]: Compared with previous-generation iPhone.
+          - listitem [ref=e537]: iPhone Duo, iPhone 18 Pro, iPhone 17e, iPhone 17 and iPhone Air are splash, water and dust resistant, and were tested under controlled laboratory conditions with a rating of IP68 under IEC standard 60529 (maximum depth of 6 metres up to 30 minutes). Splash, water and dust resistance are not permanent conditions. Resistance might decrease as a result of normal wear. Do not attempt to charge a wet iPhone; refer to the user guide for cleaning and drying instructions. Liquid damage is not covered under warranty.
+          - listitem [ref=e538]:
+            - text: Apple Intelligence is available with Siri and device language set to Chinese (Simplified), Chinese (Traditional), Danish, Dutch, English, French, German, Italian, Japanese, Korean, Norwegian, Portuguese, Spanish, Swedish, Turkish or Vietnamese. Some features may not be available in all regions or languages. Some devices may not be available in all regions. Siri AI is available in beta in iOS 27 and requires an Apple Intelligence–enabled device set to a supported language. Available in English to start. Siri AI will not be initially available in the EU on iOS. Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, Intelligent Photo Editing Tools, Image Playground and AFM 3 Cloud models in Shortcuts. Daily limits may vary by feature, request complexity, system demand, system policies and other factors. Expanded access to such features will be available for a fee in the future. Use of these features is subject to the Apple Intelligence Terms and Conditions. Learn more at
+            - link "apple.com/in/apple-intelligence" [ref=e539] [cursor=pointer]:
+              - /url: /in/apple-intelligence/
+            - text: .
+          - listitem [ref=e540]:
+            - text: Visual Intelligence is available on any Apple Intelligence–enabled iPhone. Some capabilities may not be available in all languages and regions. For more details, see
+            - link "support.apple.com/en-in/121115#visual-intelligence" [ref=e541] [cursor=pointer]:
+              - /url: https://support.apple.com/en-in/121115?cid=general-iphone-marcom-08062025#visual-intelligence
+            - text: .
+          - listitem [ref=e542]:
+            - text: Clean Up is available in beta. For compatible devices and system requirements, see
+            - link "support.apple.com/en-in/121429" [ref=e543] [cursor=pointer]:
+              - /url: https://support.apple.com/en-in/121429?cid=general-iphone-marcom-08062025
+            - text: .
+          - listitem [ref=e544]: Action mode is available on iPhone 14 models and later, excluding iPhone SE, iPhone 16e and iPhone 17e. Audio Mix is available on iPhone 16 models and later. Camera Control is available on iPhone 16 models and later, excluding iPhone 16e and iPhone 17e. Center Stage front camera is available on iPhone Duo, iPhone 18 Pro, iPhone 17, iPhone 17 Pro, iPhone 17 Pro Max and iPhone Air.
+          - listitem [ref=e545]:
+            - text: Apple requires our suppliers to source all materials responsibly. Learn more at
+            - link "apple.com/in/supply-chain" [ref=e546] [cursor=pointer]:
+              - /url: /in/supply-chain/
+            - text: .
+          - listitem [ref=e547]: Testing conducted by Apple in August 2026 using pre-production iPhone 18 Pro and iPhone 18 Pro Max units and software, subscribed to LTE and 5G carrier networks, using a representative usage profile. Profile is based on the median usage values across iPhone users and reflects a combination of passive and active use of a variety of applications, including but not limited to messaging, photos, music, social media, video streaming, games, web browsing and navigation. Battery life varies by use, configuration, cellular network, signal strength and other factors; actual results may vary based on usage.
+          - listitem [ref=e548]:
+            - text: Data plan is required. 5G is available in selected markets and through selected carriers. Speeds vary based on site conditions and carrier. For details on 5G support, contact your carrier and see
+            - link "apple.com/in/iphone/cellular" [ref=e549] [cursor=pointer]:
+              - /url: /in/iphone/cellular/
+            - text: .
+          - listitem [ref=e550]: Accessories are sold separately. MagSafe Battery accessory is subject to availability.
+          - listitem [ref=e551]: Expanded Precision Finding and louder speaker reflect comparison with previous-generation AirTag. Find My requires iOS 14, iPadOS, or macOS Catalina or later and that your device is signed into iCloud with your Apple Account. Some features are not available in all countries or regions. Improved Precision Finding works with AirTag (2nd generation) paired with iPhone Duo, iPhone Air or iPhone 15 or later (excluding iPhone 16e and iPhone 17e); availability varies by region. Precision Finding on Apple Watch requires an Apple Watch Series 9, or later, or Apple Watch Ultra 2, or later, with watchOS 26.2.1.
+          - listitem [ref=e552]: A portion of the proceeds from every (RED) purchase goes to the Fund for the Global Fund to fight AIDS and help fund critical health programs.
+          - listitem [ref=e553]: Requires an iPhone and Apple Watch with second-generation Ultra Wideband chip. Ultra Wideband availability varies by region.
+        - list [ref=e554]:
+          - listitem [ref=e555]:
+            - text: Features are subject to change. Some features, applications and services may not be available in all regions or all languages and may require specific hardware and software. For more information, see
+            - link "Feature Availability" [ref=e556] [cursor=pointer]:
+              - /url: /in/ios/feature-availability/#apple-wallet-apple-pay
+            - text: .
+          - listitem [ref=e557]: Apple Pay is a service provided by Apple Payments Services LLC, a subsidiary of Apple Inc. Neither Apple Inc. nor Apple Payments Services LLC is a bank. Any card used in Apple Pay is offered by the card issuer.
+          - listitem [ref=e558]: To use Apple Pay you need a supported card from a participating card issuer. During the initial setup of the card for Apple Pay, an additional factor of verification like OTP or Bank App Verification may be required by your card issuer. To check if your card is compatible with Apple Pay, contact your card issuer.
+          - listitem [ref=e559]:
+            - text: Apple Pay is not available in all markets. View
+            - link "Apple Pay countries and regions" [ref=e560] [cursor=pointer]:
+              - /url: /in/ios/feature-availability/#apple-wallet-apple-pay
+            - text: .
+          - listitem [ref=e561]: Monster Hunter Outlanders coming later this year. Release date subject to change. ©2026 Tencent. ©CAPCOM.
+      - navigation "Breadcrumbs" [ref=e562]:
+        - link "Apple" [ref=e563] [cursor=pointer]:
+          - /url: /in/
+          - generic [aria-hidden] [ref=e564]: 
+        - generic [ref=e566]:
+          - list:
+            - listitem [ref=e567]: iPhone
+      - navigation "Apple Directory" [ref=e568]:
+        - generic [ref=e569]:
+          - generic:
+            - heading "Shop and Learn" [level=3] [ref=e570]
+            - list [ref=e572]:
+              - listitem [ref=e573]:
+                - link "Store" [ref=e574] [cursor=pointer]:
+                  - /url: /in/shop/goto/store
+              - listitem [ref=e575]:
+                - link "Mac" [ref=e576] [cursor=pointer]:
+                  - /url: /in/mac/
+              - listitem [ref=e577]:
+                - link "iPad" [ref=e578] [cursor=pointer]:
+                  - /url: /in/ipad/
+              - listitem [ref=e579]:
+                - link "iPhone" [ref=e580] [cursor=pointer]:
+                  - /url: /in/iphone/
+              - listitem [ref=e581]:
+                - link "Watch" [ref=e582] [cursor=pointer]:
+                  - /url: /in/watch/
+              - listitem [ref=e583]:
+                - link "AirPods" [ref=e584] [cursor=pointer]:
+                  - /url: /in/airpods/
+              - listitem [ref=e585]:
+                - link "Home" [ref=e586] [cursor=pointer]:
+                  - /url: /in/home/
+              - listitem [ref=e587]:
+                - link "AirTag" [ref=e588] [cursor=pointer]:
+                  - /url: /in/airtag/
+              - listitem [ref=e589]:
+                - link "Accessories" [ref=e590] [cursor=pointer]:
+                  - /url: /in/shop/goto/buy_accessories
+              - listitem [ref=e591]:
+                - link "Gift Cards" [ref=e592] [cursor=pointer]:
+                  - /url: /in/shop/goto/giftcards
+          - generic:
+            - heading "Apple Wallet" [level=3] [ref=e593]
+            - list [ref=e595]:
+              - listitem [ref=e596]:
+                - link "Wallet" [ref=e597] [cursor=pointer]:
+                  - /url: /in/wallet/
+              - listitem [ref=e598]:
+                - link "Apple Pay" [ref=e599] [cursor=pointer]:
+                  - /url: /in/apple-pay/
+        - generic [ref=e600]:
+          - generic:
+            - heading "Account" [level=3] [ref=e601]
+            - list [ref=e603]:
+              - listitem [ref=e604]:
+                - link "Manage Your Apple Account" [ref=e605] [cursor=pointer]:
+                  - /url: https://account.apple.com/in/
+              - listitem [ref=e606]:
+                - link "Apple Store Account" [ref=e607] [cursor=pointer]:
+                  - /url: /in/shop/goto/account
+              - listitem [ref=e608]:
+                - link "iCloud.com" [ref=e609] [cursor=pointer]:
+                  - /url: https://www.icloud.com
+          - generic:
+            - heading "Entertainment" [level=3] [ref=e610]
+            - list [ref=e612]:
+              - listitem [ref=e613]:
+                - link "Apple TV" [ref=e614] [cursor=pointer]:
+                  - /url: /in/apple-tv/
+              - listitem [ref=e615]:
+                - link "Apple Music" [ref=e616] [cursor=pointer]:
+                  - /url: /in/apple-music/
+              - listitem [ref=e617]:
+                - link "Apple Arcade" [ref=e618] [cursor=pointer]:
+                  - /url: /in/apple-arcade/
+              - listitem [ref=e619]:
+                - link "Apple Fitness+" [ref=e620] [cursor=pointer]:
+                  - /url: /in/apple-fitness-plus/
+              - listitem [ref=e621]:
+                - link "Apple Podcasts" [ref=e622] [cursor=pointer]:
+                  - /url: /in/apple-podcasts/
+              - listitem [ref=e623]:
+                - link "Apple Books" [ref=e624] [cursor=pointer]:
+                  - /url: /in/apple-books/
+              - listitem [ref=e625]:
+                - link "App Store" [ref=e626] [cursor=pointer]:
+                  - /url: /in/app-store/
+        - generic [ref=e627]:
+          - generic:
+            - heading "Apple Store" [level=3] [ref=e628]
+            - list [ref=e630]:
+              - listitem [ref=e631]:
+                - link "Find a Store" [ref=e632] [cursor=pointer]:
+                  - /url: /in/retail/
+              - listitem [ref=e633]:
+                - link "Genius Bar" [ref=e634] [cursor=pointer]:
+                  - /url: /in/retail/geniusbar/
+              - listitem [ref=e635]:
+                - link "Today at Apple" [ref=e636] [cursor=pointer]:
+                  - /url: /in/today/
+              - listitem [ref=e637]:
+                - link "Group Reservations" [ref=e638] [cursor=pointer]:
+                  - /url: /in/today/groups/
+              - listitem [ref=e639]:
+                - link "Apple Camp" [ref=e640] [cursor=pointer]:
+                  - /url: /in/today/camp/
+              - listitem [ref=e641]:
+                - link "Apple Trade In" [ref=e642] [cursor=pointer]:
+                  - /url: /in/shop/goto/trade_in
+              - listitem [ref=e643]:
+                - link "Ways to Buy" [ref=e644] [cursor=pointer]:
+                  - /url: /in/shop/goto/ways_to_buy
+              - listitem [ref=e645]:
+                - link "Recycling Programme" [ref=e646] [cursor=pointer]:
+                  - /url: /in/recycling/
+              - listitem [ref=e647]:
+                - link "Order Status" [ref=e648] [cursor=pointer]:
+                  - /url: /in/shop/goto/order/list
+              - listitem [ref=e649]:
+                - link "Shopping Help" [ref=e650] [cursor=pointer]:
+                  - /url: /in/shop/goto/help
+        - generic [ref=e651]:
+          - generic:
+            - heading "For Business" [level=3] [ref=e652]
+            - list [ref=e654]:
+              - listitem [ref=e655]:
+                - link "Apple and Business" [ref=e656] [cursor=pointer]:
+                  - /url: /in/business/
+              - listitem [ref=e657]:
+                - link "Shop for Business" [ref=e658] [cursor=pointer]:
+                  - /url: /in/retail/business/
+          - generic:
+            - heading "For Education" [level=3] [ref=e659]
+            - list [ref=e661]:
+              - listitem [ref=e662]:
+                - link "Apple and Education" [ref=e663] [cursor=pointer]:
+                  - /url: /in/education/
+              - listitem [ref=e664]:
+                - link "Shop for Education" [ref=e665] [cursor=pointer]:
+                  - /url: /in/education/k12/how-to-buy/
+              - listitem [ref=e666]:
+                - link "Shop for University" [ref=e667] [cursor=pointer]:
+                  - /url: /in/shop/goto/educationrouting
+          - generic:
+            - heading "For Healthcare" [level=3] [ref=e668]
+            - list [ref=e670]:
+              - listitem [ref=e671]:
+                - link "Apple and Healthcare" [ref=e672] [cursor=pointer]:
+                  - /url: /in/healthcare/
+          - generic:
+            - heading "For Government" [level=3] [ref=e673]
+            - list [ref=e675]:
+              - listitem [ref=e676]:
+                - link "Apple and Government" [ref=e677] [cursor=pointer]:
+                  - /url: /in/government/
+        - generic [ref=e678]:
+          - generic:
+            - heading "Apple Values" [level=3] [ref=e679]
+            - list [ref=e681]:
+              - listitem [ref=e682]:
+                - link "Accessibility" [ref=e683] [cursor=pointer]:
+                  - /url: /in/accessibility/
+              - listitem [ref=e684]:
+                - link "Education" [ref=e685] [cursor=pointer]:
+                  - /url: /in/education-initiative/
+              - listitem [ref=e686]:
+                - link "Environment" [ref=e687] [cursor=pointer]:
+                  - /url: /in/environment/
+              - listitem [ref=e688]:
+                - link "Privacy" [ref=e689] [cursor=pointer]:
+                  - /url: /in/privacy/
+              - listitem [ref=e690]:
+                - link "Supply Chain Innovation" [ref=e691] [cursor=pointer]:
+                  - /url: /in/supply-chain/
+          - generic:
+            - heading "About Apple" [level=3] [ref=e692]
+            - list [ref=e694]:
+              - listitem [ref=e695]:
+                - link "Newsroom" [ref=e696] [cursor=pointer]:
+                  - /url: /in/newsroom/
+              - listitem [ref=e697]:
+                - link "Apple Leadership" [ref=e698] [cursor=pointer]:
+                  - /url: /in/leadership/
+              - listitem [ref=e699]:
+                - link "Career Opportunities" [ref=e700] [cursor=pointer]:
+                  - /url: /careers/in/
+              - listitem [ref=e701]:
+                - link "Investors" [ref=e702] [cursor=pointer]:
+                  - /url: https://investor.apple.com/
+              - listitem [ref=e703]:
+                - link "Ethics & Compliance" [ref=e704] [cursor=pointer]:
+                  - /url: /compliance/
+              - listitem [ref=e705]:
+                - link "Events" [ref=e706] [cursor=pointer]:
+                  - /url: /in/apple-events/
+              - listitem [ref=e707]:
+                - link "Contact Apple" [ref=e708] [cursor=pointer]:
+                  - /url: /in/contact/
+      - generic [ref=e709]:
+        - generic [ref=e710]:
+          - text: "More ways to shop:"
+          - link "Find an Apple Store" [ref=e711] [cursor=pointer]:
+            - /url: /in/retail/
+          - text: or
+          - link "other retailer" [ref=e712] [cursor=pointer]:
+            - /url: https://locate.apple.com/in/en/
+          - text: near you.
+          - generic [ref=e713]:
+            - text: Or call
+            - link "000800 040 1966" [ref=e714] [cursor=pointer]:
+              - /url: tel:000800 040 1966
+            - text: .
+        - generic [ref=e715]:
+          - generic [ref=e716]:
+            - generic [ref=e717]: Copyright © 2026 Apple Inc. All rights reserved.
+            - list [ref=e718]:
+              - listitem [ref=e719]:
+                - link "Privacy Policy" [ref=e720] [cursor=pointer]:
+                  - /url: /in/legal/privacy/
+              - listitem [ref=e721]:
+                - link "Terms of Use" [ref=e722] [cursor=pointer]:
+                  - /url: /in/legal/terms/site.html
+              - listitem [ref=e723]:
+                - link "Sales Policy" [ref=e724] [cursor=pointer]:
+                  - /url: /in/shop/goto/help/sales_refunds
+              - listitem [ref=e725]:
+                - link "Legal" [ref=e726] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/legal/
+              - listitem [ref=e727]:
+                - link "Site Map" [ref=e728] [cursor=pointer]:
+                  - /url: /in/sitemap/
+          - link "India. Choose your country or region" [ref=e730] [cursor=pointer]:
+            - /url: /choose-country-region/
+            - text: India

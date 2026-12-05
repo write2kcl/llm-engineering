@@ -1,0 +1,1336 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - navigation "Global" [ref=f1e4]:
+      - list [ref=f1e6]:
+        - listitem [ref=f1e7]:
+          - link "Apple" [ref=f1e8] [cursor=pointer]:
+            - /url: https://www.apple.com/in/
+        - listitem [ref=f1e9]:
+          - generic [ref=f1e11]:
+            - list [ref=f1e13]:
+              - listitem [ref=f1e14]:
+                - link "Store" [ref=f1e15] [cursor=pointer]:
+                  - /url: /in/store
+              - listitem:
+                - button "Store menu"
+            - list [ref=f1e18]:
+              - listitem [ref=f1e19]:
+                - link "Mac" [ref=f1e20] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/mac/
+              - listitem:
+                - button "Mac menu"
+            - list [ref=f1e23]:
+              - listitem [ref=f1e24]:
+                - link "iPad" [ref=f1e25] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/ipad/
+              - listitem:
+                - button "iPad menu"
+            - list [ref=f1e28]:
+              - listitem [ref=f1e29]:
+                - link "iPhone" [ref=f1e30] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/iphone/
+              - listitem:
+                - button "iPhone menu"
+            - list [ref=f1e33]:
+              - listitem [ref=f1e34]:
+                - link "Watch" [ref=f1e35] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/watch/
+              - listitem:
+                - button "Watch menu"
+            - list [ref=f1e38]:
+              - listitem [ref=f1e39]:
+                - link "AirPods" [ref=f1e40] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/airpods/
+              - listitem:
+                - button "AirPods menu"
+            - list [ref=f1e43]:
+              - listitem [ref=f1e44]:
+                - link "Home" [ref=f1e45] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/home/
+              - listitem:
+                - button "Home menu"
+            - list [ref=f1e48]:
+              - listitem [ref=f1e49]:
+                - link "Entertainment" [ref=f1e50] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/services/
+              - listitem:
+                - button "Entertainment menu"
+            - list [ref=f1e53]:
+              - listitem [ref=f1e54]:
+                - link "Accessories" [ref=f1e55] [cursor=pointer]:
+                  - /url: /in/shop/accessories/all
+              - listitem:
+                - button "Accessories menu"
+            - list [ref=f1e58]:
+              - listitem [ref=f1e59]:
+                - link "Support" [ref=f1e60] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/support/
+              - listitem:
+                - button "Support menu"
+        - listitem [ref=f1e62]:
+          - button "Search apple.com" [ref=f1e63] [cursor=pointer]
+        - listitem [ref=f1e64]:
+          - button "Shopping Bag" [ref=f1e66] [cursor=pointer]
+    - main [ref=f1e68]:
+      - generic [ref=f1e69]:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - link "iPhone 16":
+                      - /url: https://www.apple.com/in/iphone-16
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - text: From ₹15690.00/mo.
+                                  - generic: per month
+                                  - generic:
+                                    - text: with EMI
+                                    - generic:
+                                      - superscript:
+                                        - generic: Footnote
+                                        - text: ‡
+                                    - text: ","
+                              - generic:
+                                - text: or
+                                - generic:
+                                  - text: ₹89900.00
+                                  - generic:
+                                    - superscript:
+                                      - generic: Footnote
+                                      - text: ±
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - list:
+                              - listitem:
+                                - generic:
+                                  - paragraph: Free shipping
+                              - listitem:
+                                - generic:
+                                  - paragraph: Pick up from Store
+        - generic [ref=f1e70]:
+          - generic [ref=f1e71]:
+            - generic [ref=f1e72]:
+              - heading "Buy iPhone 16" [level=1] [ref=f1e74]
+              - generic [ref=f1e80]:
+                - generic [ref=f1e82]:
+                  - text: From ₹15690.00/mo.
+                  - generic [ref=f1e83]: per month
+                  - generic [ref=f1e84]:
+                    - text: with EMI
+                    - superscript [ref=f1e86]:
+                      - generic [ref=f1e87]: Footnote
+                      - text: ‡
+                    - text: ","
+                - generic [ref=f1e88]:
+                  - text: or
+                  - generic [ref=f1e89]:
+                    - text: ₹89900.00
+                    - superscript [ref=f1e91]:
+                      - generic [ref=f1e92]: Footnote
+                      - text: ±
+              - generic [ref=f1e94]:
+                - text: Apple Intelligence and Siri AI
+                - superscript [ref=f1e96]:
+                  - generic [ref=f1e97]: Footnote
+                  - text: "3"
+                - button "Learn more about Apple Intelligence for iPhone" [ref=f1e98] [cursor=pointer]:
+                  - text: Learn more
+                  - generic [ref=f1e99]: about Apple Intelligence for iPhone
+            - generic [ref=f1e101]:
+              - button "Get ₹4000.00-₹92000.00 for your trade-in. Footnote †" [ref=f1e103] [cursor=pointer]:
+                - text: Get ₹4000.00-₹92000.00 for your trade-in.
+                - superscript [ref=f1e105]:
+                  - generic [ref=f1e106]: Footnote
+                  - text: †
+              - link "Finance available (opens in new window)" [ref=f1e108] [cursor=pointer]:
+                - /url: /in/shop/ways-to-buy
+                - text: Finance available
+                - generic [ref=f1e109]: (opens in new window)
+          - generic [ref=f1e110]:
+            - generic [ref=f1e111]:
+              - generic:
+                - generic:
+                  - region [ref=f1e112]:
+                    - tablist [ref=f1e114]:
+                      - tab [disabled] [selected]
+                      - tab [disabled] [ref=f1e115]
+                    - generic [ref=f1e117]:
+                      - tabpanel [ref=f1e118]
+                      - tabpanel [aria-hidden] [ref=f1e124]
+                    - button [disabled] [ref=f1e130]:
+                      - generic [ref=f1e131]: Previous gallery image
+                    - button [ref=f1e135] [cursor=pointer]:
+                      - generic [ref=f1e136]: Next gallery image
+                  - region "iPhone 16 gallery" [ref=f1e140]:
+                    - tablist [ref=f1e142]:
+                      - tab "Gallery item 1 - iPhone 16 gallery" [disabled] [selected]
+                      - tab "Gallery item 2 - iPhone 16 gallery" [disabled] [ref=f1e143]
+                      - tab "Gallery item 3 - iPhone 16 gallery" [disabled] [ref=f1e144]
+                      - tab "Gallery item 4 - iPhone 16 gallery" [disabled] [ref=f1e145]
+                      - tab "Gallery item 5 - iPhone 16 gallery" [disabled] [ref=f1e146]
+                    - generic [ref=f1e148]:
+                      - tabpanel "Gallery item 1" [ref=f1e149]:
+                        - img "iPhone 16, all five finishes, Black, White, Pink, Teal, Ultramarine." [ref=f1e154]
+                      - tabpanel [aria-hidden] [ref=f1e155]
+                    - generic:
+                      - button "Previous gallery image" [disabled] [ref=f1e161]
+                      - button "Next gallery image" [ref=f1e166] [cursor=pointer]
+            - generic [ref=f1e173]:
+              - group "Finish. Pick your favourite." [ref=f1e174]:
+                - heading "Finish. Pick your favourite." [level=2] [ref=f1e176]
+                - generic [ref=f1e177]: Colour
+                - list [ref=f1e178]:
+                  - listitem [ref=f1e179]:
+                    - radio "Ultramarine" [ref=f1e180]
+                    - generic [ref=f1e181] [cursor=pointer]: Ultramarine
+                  - listitem [ref=f1e183]:
+                    - radio "Teal" [ref=f1e184]
+                    - generic [ref=f1e185] [cursor=pointer]: Teal
+                  - listitem [ref=f1e187]:
+                    - radio "White" [ref=f1e188]
+                    - generic [ref=f1e189] [cursor=pointer]: White
+                  - listitem [ref=f1e191]:
+                    - radio "Pink" [ref=f1e192]
+                    - generic [ref=f1e193] [cursor=pointer]: Pink
+                  - listitem [ref=f1e195]:
+                    - radio "Black" [ref=f1e196]
+                    - generic [ref=f1e197] [cursor=pointer]: Black
+              - generic [ref=f1e199]: Storage comes with 128GB
+          - generic [ref=f1e201]:
+            - generic [ref=f1e202]:
+              - heading "Apple Trade In.Get ₹4000.00-₹92000.00 credit towards your new iPhone. Footnote †" [level=2] [ref=f1e204]:
+                - text: Apple Trade In.
+                - generic [ref=f1e205]:
+                  - text: Get ₹4000.00-₹92000.00 credit towards your new iPhone.
+                  - superscript [ref=f1e207]:
+                    - generic [ref=f1e208]: Footnote
+                    - text: †
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - group "Apple Trade In.Get ₹4000.00-₹92000.00 credit towards your new iPhone. Footnote †":
+                        - generic:
+                          - radio "Add a trade-in Answer a few questions to get your estimate." [disabled]
+                          - generic:
+                            - generic: Add a trade-in
+                            - generic: Answer a few questions to get your estimate.
+                        - generic:
+                          - radio "No trade-in" [disabled]
+                          - generic: No trade-in
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: How does trade-in work?
+                          - generic: Learn how you can save on your order with a trade-in. Or recycle your device for free.
+                      - button "Show more How does trade-in work?" [disabled]:
+                        - generic: Show more
+            - generic [ref=f1e212]:
+              - generic [ref=f1e213]:
+                - heading "AppleCare coverage. Peace of mind in every plan. Footnote ≠" [level=2] [ref=f1e214]:
+                  - text: AppleCare coverage.
+                  - generic [ref=f1e215]:
+                    - text: Peace of mind in every plan.
+                    - superscript [ref=f1e217]:
+                      - generic [ref=f1e218]: Footnote
+                      - text: ≠
+                - group "AppleCare coverage. Peace of mind in every plan. Footnote ≠" [ref=f1e220]:
+                  - generic [ref=f1e222]:
+                    - generic [ref=f1e223]:
+                      - radio "How AppleCare+ protects your iPhone. Unlimited repairs for accidents like drops and spills Priority support from Apple experts Battery replacements at no extra charge" [disabled] [ref=f1e224] [cursor=pointer]
+                      - generic [ref=f1e225]:
+                        - generic [ref=f1e226] [cursor=pointer]: How AppleCare+ protects your iPhone.
+                        - list [ref=f1e235]:
+                          - listitem [ref=f1e236]: Unlimited repairs for accidents like drops and spills
+                          - listitem [ref=f1e237]: Priority support from Apple experts
+                          - listitem [ref=f1e238]: Battery replacements at no extra charge
+                    - generic [ref=f1e239]:
+                      - radio "No AppleCare+ Coverage" [disabled] [ref=f1e240] [cursor=pointer]
+                      - generic [ref=f1e241]: No AppleCare+ Coverage
+              - generic [ref=f1e245]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: How does AppleCare work?
+                        - generic: Explore the features and coverage of AppleCare. Terms and fees apply.
+                    - generic:
+                      - generic:
+                        - button "Show more How does AppleCare work?" [disabled]:
+                          - generic: Show more
+            - generic [ref=f1e251]:
+              - generic [ref=f1e253]:
+                - heading "Your new iPhone 16." [level=2] [ref=f1e254]
+                - generic [ref=f1e255]:
+                  - text: Just the way you
+                  - generic [ref=f1e256]: want it
+                  - text: .
+                - img "iPhone 16, Ultramarine finish, back exterior, top rounded corners, advanced dual-camera system, flash, microphone" [ref=f1e258]
+              - generic [ref=f1e260]:
+                - generic [ref=f1e265]:
+                  - generic [ref=f1e267]:
+                    - text: From ₹15690.00/mo.
+                    - generic [ref=f1e268]: per month
+                    - generic [ref=f1e269]:
+                      - text: with EMI
+                      - superscript [ref=f1e271]:
+                        - generic [ref=f1e272]: Footnote
+                        - text: ‡
+                      - text: ","
+                  - generic [ref=f1e273]:
+                    - text: or
+                    - generic [ref=f1e274]:
+                      - text: ₹89900.00
+                      - superscript [ref=f1e276]:
+                        - generic [ref=f1e277]: Footnote
+                        - text: ±
+                - generic [ref=f1e278]:
+                  - generic:
+                    - heading "Need a moment?" [level=3]
+                    - generic: Keep all your selections by saving this device to Your Saves, then come back anytime and pick up right where you left off.
+                  - generic:
+                    - generic:
+                      - button "Save for later" [disabled]
+                - generic [ref=f1e279]: Delivery details for your area will be shown in Checkout.
+              - generic [ref=f1e283]:
+                - generic [ref=f1e284]:
+                  - paragraph [ref=f1e290]: Free shipping
+                  - paragraph [ref=f1e296]: Pick up from Store
+                - generic [ref=f1e298]:
+                  - button "Continue" [disabled]
+      - link "Ask an iPhone Specialist (opens in new window)" [ref=f1e301] [cursor=pointer]
+      - generic [ref=f1e303]:
+        - heading "What’s in the Box" [level=2] [ref=f1e304]
+        - list [ref=f1e305]:
+          - listitem [ref=f1e306]:
+            - img "iPhone 16, Ultramarine finish, back exterior, advanced dual-camera system, centred Apple logo" [ref=f1e308]
+            - generic [ref=f1e309]: iPhone 16
+          - listitem [ref=f1e310]:
+            - img "USB-C to USB-C cable, white connectors, woven cable" [ref=f1e312]
+            - generic [ref=f1e313]: USB-C Charge Cable
+        - paragraph [ref=f1e314]:
+          - generic [ref=f1e315]:
+            - heading [level=2] [ref=f1e316]:
+              - strong [ref=f1e317]: Our environmental goals.
+            - text: As part of our efforts to reach
+            - link "carbon neutrality by 2030" [ref=f1e318] [cursor=pointer]:
+              - /url: https://www.apple.com/in/environment
+            - text: ", iPhone 16 does not include a power adapter or EarPods. Included in the box is a USB‑C Charge Cable that supports fast charging and is compatible with USB‑C power adapters and computer ports. We encourage you to use any compatible USB‑C power adapter. If you need a new Apple power adapter or headphones, they are available for purchase."
+      - generic [ref=f1e321]:
+        - heading "Set up your device with one to one sessions with a Specialist." [level=2] [ref=f1e322]
+        - paragraph [ref=f1e324]: When you buy directly from Apple, you can get help transferring your data and making the most of your new device with our free online Personal Setup sessions.
+        - paragraph [ref=f1e325]:
+          - button "Learn more about Personal Setup" [ref=f1e326] [cursor=pointer]
+      - generic [ref=f1e329]:
+        - generic [ref=f1e330]:
+          - heading "Your new iPhone comes with so much more." [level=2] [ref=f1e331]
+          - paragraph [ref=f1e332]:
+            - text: Get 3 months of selected services free when you purchase an Apple device.
+            - superscript [ref=f1e334]:
+              - generic [ref=f1e335]: Footnote
+              - text: ∆
+        - img "Apple Music, Apple Fitness+" [ref=f1e337]
+      - generic [ref=f1e338]:
+        - heading "Which iPhone is right for you?" [level=2] [ref=f1e340]
+        - generic [ref=f1e341]:
+          - generic [ref=f1e342]:
+            - generic [ref=f1e343]:
+              - generic [ref=f1e344] [cursor=pointer]:
+                - img "iPhone Duo, folded back exterior, star white colour, Dual Fusion camera system at top left, Apple logo in centre. Unfolded interior display, all-screen design, rounded corners" [ref=f1e345]
+                - 'img "iPhone Duo available colours: night sky, star white" [ref=f1e346]'
+                - generic [ref=f1e347]: New
+                - paragraph [ref=f1e348]:
+                  - link "iPhone Duo" [ref=f1e349]:
+                    - /url: https://www.apple.com/in/shop/buy-iphone/iphone-duo
+                - paragraph [ref=f1e350]: The largest display of any iPhone. Foldable. Poseable. And durable.
+                - paragraph [ref=f1e351]:
+                  - text: From ₹299900.00
+                  - superscript [ref=f1e353]:
+                    - generic [ref=f1e354]: Footnote
+                    - text: ±
+              - list [ref=f1e355]:
+                - listitem [ref=f1e356]:
+                  - paragraph [ref=f1e360]: 19.26 cm (7.6″)
+                  - paragraph [ref=f1e361]:
+                    - text: 19.26 cm (7.6″) Super Retina XDR folding display with nano-texture
+                    - superscript [ref=f1e363]:
+                      - generic [ref=f1e364]: Footnote
+                      - text: "1"
+                  - paragraph [ref=f1e365]:
+                    - text: 13.62 cm (5.4″) Super Retina XDR outer display
+                    - superscript [ref=f1e367]:
+                      - generic [ref=f1e368]: Footnote
+                      - text: "1"
+                  - paragraph [ref=f1e369]: ProMotion technology
+                  - paragraph [ref=f1e370]: Always-On display
+                  - paragraph [ref=f1e371]: Dynamic Island
+                - listitem [ref=f1e372]:
+                  - 'img "iPhone Duo, various folded positions: tent mode, book mode, laptop mode" [ref=f1e373]'
+                  - paragraph [ref=f1e374]: Reimagined iOS experiences for ultimate versatility
+                - listitem [ref=f1e375]:
+                  - generic [ref=f1e379]: Case materials
+                  - paragraph [ref=f1e380]: Titanium frame and hinge cover
+                  - paragraph [ref=f1e381]:
+                    - text: —
+                    - generic [ref=f1e382]: No Action button
+                  - paragraph [ref=f1e383]: Camera Control for faster access to photo and video tools
+                - listitem [ref=f1e384]:
+                  - generic [aria-hidden] [ref=f1e388]: Battery
+                  - paragraph [ref=f1e389]:
+                    - text: Up to 44 hours video playback when using the outer display
+                    - superscript [ref=f1e391]:
+                      - generic [ref=f1e392]: Footnote
+                      - text: "2"
+                  - paragraph [ref=f1e393]:
+                    - text: Up to 31 hours video playback when using the inner display
+                    - superscript [ref=f1e395]:
+                      - generic [ref=f1e396]: Footnote
+                      - text: "2"
+                - listitem [ref=f1e397]:
+                  - generic [aria-hidden] [ref=f1e401]: A20 Pro chip
+                  - paragraph [ref=f1e402]: A20 Pro chip
+                  - paragraph [ref=f1e403]: 6‑core CPU
+                  - paragraph [ref=f1e404]: 7-core GPU with Neural Accelerators
+                  - paragraph [ref=f1e405]: Dual 16-core Neural Engine
+                  - paragraph [ref=f1e406]: Hardware-accelerated ray tracing
+                - listitem [ref=f1e407]:
+                  - generic [ref=f1e410]: Rear camera
+                  - paragraph [ref=f1e411]: 48MP Dual Fusion camera system
+                  - paragraph [ref=f1e412]: 48MP Fusion Main | 48MP Fusion Ultra Wide
+                  - paragraph [ref=f1e413]:
+                    - text: —
+                    - generic [ref=f1e414]: No Pro controls
+                  - paragraph [ref=f1e415]: Super-high‑resolution photos (24MP and 48MP)
+                  - paragraph [ref=f1e416]: Smart Take
+                  - paragraph [ref=f1e417]: Kid Cue
+                  - paragraph [ref=f1e418]: Duo Preview
+                  - paragraph [ref=f1e419]: Photographic Styles 3
+                  - paragraph [ref=f1e420]: Dolby Vision up to 4K at 120 fps
+                  - paragraph [ref=f1e421]: Smart focus tracking
+                  - paragraph [ref=f1e422]: Cinematic mode effects from video (Fusion Main)
+                  - paragraph [ref=f1e423]: Improved low-light video
+                  - paragraph [ref=f1e424]:
+                    - text: —
+                    - generic [ref=f1e425]: No Apple Reference Image (Fusion Main)
+                  - paragraph [ref=f1e426]: Next-generation portraits with Focus and Depth Control
+                  - paragraph [ref=f1e427]: Macro photography
+                - listitem [ref=f1e428]:
+                  - generic [ref=f1e431]: Person in frame, arrows point in opposite direction
+                  - paragraph [ref=f1e432]: 12MP Center Stage front camera
+                  - paragraph [ref=f1e433]: Tap to zoom and rotate
+                  - paragraph [ref=f1e434]: Centre Stage for photos
+                  - paragraph [ref=f1e435]: Ultra‑stabilised video
+                  - paragraph [ref=f1e436]: Dual Capture
+                  - paragraph [ref=f1e437]: Centre Stage for video calls
+                  - paragraph [ref=f1e438]: Under-display FaceTime camera
+                  - paragraph [ref=f1e439]: Edge Light for video calls
+                - listitem [ref=f1e440]:
+                  - img "0.5x, 1x, 2x" [ref=f1e441]
+                  - paragraph [ref=f1e442]:
+                    - text: Optical zoom options
+                    - generic [ref=f1e443]: .5x, 1x, 2x
+                - listitem [ref=f1e444]:
+                  - paragraph [ref=f1e445]:
+                    - text: —
+                    - generic [ref=f1e446]: No ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main)
+                - listitem [ref=f1e447]:
+                  - img "Apple Intelligence" [ref=f1e448]
+                  - paragraph [ref=f1e449]:
+                    - text: Apple Intelligence
+                    - superscript [ref=f1e451]:
+                      - generic [ref=f1e452]: Footnote
+                      - text: "3"
+                  - paragraph [ref=f1e453]:
+                    - text: Siri AI
+                    - superscript [ref=f1e455]:
+                      - generic [ref=f1e456]: Footnote
+                      - text: "3"
+                - separator [aria-hidden] [ref=f1e458]
+            - generic [ref=f1e459]:
+              - generic [ref=f1e460] [cursor=pointer]:
+                - 'img "iPhone 18 Pro Max and iPhone 18 Pro: iPhone 18 Pro Max, back exterior, burgundy colour (dark red), Pro Fusion camera system at top, Apple logo in centre, iPhone 18 Pro, front exterior, all-screen design" [ref=f1e461]'
+                - 'img "iPhone 18 Pro available colours: Burgundy, Glacier, Silver, Black" [ref=f1e462]'
+                - generic [ref=f1e463]: New
+                - paragraph [ref=f1e464]:
+                  - link "iPhone 18 Pro" [ref=f1e465]:
+                    - /url: https://www.apple.com/in/shop/buy-iphone/iphone-18-pro
+                - paragraph [ref=f1e466]: A big leap in battery life, performance and camera of any iPhone.
+                - paragraph [ref=f1e467]:
+                  - text: From ₹164900.00
+                  - superscript [ref=f1e469]:
+                    - generic [ref=f1e470]: Footnote
+                    - text: ±
+              - list [ref=f1e471]:
+                - listitem [ref=f1e472]:
+                  - paragraph [ref=f1e475]: 17.42 cm (6.9″) or 15.93 cm (6.3″)
+                  - paragraph [ref=f1e476]:
+                    - text: Super Retina XDR display
+                    - superscript [ref=f1e478]:
+                      - generic [ref=f1e479]: Footnote
+                      - text: "1"
+                  - paragraph [ref=f1e480]:
+                    - text: —
+                    - generic [ref=f1e481]: No 5.4‑inch Super Retina XDR outer display
+                  - paragraph [ref=f1e482]: ProMotion technology
+                  - paragraph [ref=f1e483]: Always-On display
+                  - paragraph [ref=f1e484]: Dynamic Island
+                - listitem [ref=f1e485]:
+                  - paragraph [ref=f1e486]:
+                    - text: —
+                    - generic [ref=f1e487]: No Reimagined iOS experiences for ultimate versatility
+                - listitem [ref=f1e488]:
+                  - generic [ref=f1e491]: Case materials
+                  - paragraph [ref=f1e492]: Aluminium unibody
+                  - paragraph [ref=f1e493]: Action button
+                  - paragraph [ref=f1e494]: Camera Control for faster access to photo and video tools
+                - listitem [ref=f1e495]:
+                  - generic [aria-hidden] [ref=f1e499]: Battery
+                  - paragraph [ref=f1e500]:
+                    - text: Up to 43 hours video playback
+                    - superscript [ref=f1e502]:
+                      - generic [ref=f1e503]: Footnote
+                      - text: "4"
+                  - paragraph [ref=f1e504]:
+                    - text: —
+                    - generic [ref=f1e505]: No Up to 31 hours video playback when using the inner display
+                - listitem [ref=f1e506]:
+                  - generic [aria-hidden] [ref=f1e510]: A20 Pro chip
+                  - paragraph [ref=f1e511]: A20 Pro chip
+                  - paragraph [ref=f1e512]: 6‑core CPU
+                  - paragraph [ref=f1e513]: 7-core GPU with Neural Accelerators
+                  - paragraph [ref=f1e514]: Dual 16-core Neural Engine
+                  - paragraph [ref=f1e515]: Hardware-accelerated ray tracing
+                - listitem [ref=f1e516]:
+                  - generic [ref=f1e519]: Rear camera
+                  - paragraph [ref=f1e520]: 48MP Pro Fusion camera system
+                  - paragraph [ref=f1e521]: 48MP Fusion Main with variable aperture | 48MP Fusion Ultra Wide | 48MP Fusion Telephoto
+                  - paragraph [ref=f1e522]: Pro controls
+                  - paragraph [ref=f1e523]: Super-high‑resolution photos (24MP and 48MP)
+                  - paragraph [ref=f1e524]:
+                    - text: —
+                    - generic [ref=f1e525]: No Smart Take
+                  - paragraph [ref=f1e526]:
+                    - text: —
+                    - generic [ref=f1e527]: No Kid Cue
+                  - paragraph [ref=f1e528]:
+                    - text: —
+                    - generic [ref=f1e529]: No Duo Preview
+                  - paragraph [ref=f1e530]: Photographic Styles 3
+                  - paragraph [ref=f1e531]: Dolby Vision up to 4K at 120 fps
+                  - paragraph [ref=f1e532]: Smart focus tracking
+                  - paragraph [ref=f1e533]: Cinematic mode effects from video (Fusion Main)
+                  - paragraph [ref=f1e534]: Improved low-light video
+                  - paragraph [ref=f1e535]: Apple Reference Image (Fusion Main)
+                  - paragraph [ref=f1e536]: Next-generation portraits with Focus and Depth Control
+                  - paragraph [ref=f1e537]: Macro photography
+                - listitem [ref=f1e538]:
+                  - generic [ref=f1e541]: Person in frame, arrows point in opposite direction
+                  - paragraph [ref=f1e542]: 18MP Center Stage front camera
+                  - paragraph [ref=f1e543]: Tap to zoom and rotate
+                  - paragraph [ref=f1e544]: Centre Stage for photos
+                  - paragraph [ref=f1e545]: Ultra‑stabilised video
+                  - paragraph [ref=f1e546]: Dual Capture
+                  - paragraph [ref=f1e547]: Centre Stage for video calls
+                  - paragraph [ref=f1e548]:
+                    - text: —
+                    - generic [ref=f1e549]: No Under-display FaceTime camera
+                  - paragraph [ref=f1e550]:
+                    - text: —
+                    - generic [ref=f1e551]: No Edge Light for video calls
+                - listitem [ref=f1e552]:
+                  - img "0.5x, 1x, 2x, 4x, 8x" [ref=f1e553]
+                  - paragraph [ref=f1e554]:
+                    - text: Optical zoom options
+                    - generic [ref=f1e555]: .5x, 1x, 2x, 4x, 8x
+                - listitem [ref=f1e556]:
+                  - generic [ref=f1e560]: Variable aperture options
+                  - paragraph [ref=f1e561]: ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main)
+                - listitem [ref=f1e562]:
+                  - img "Apple Intelligence" [ref=f1e563]
+                  - paragraph [ref=f1e564]:
+                    - text: Apple Intelligence
+                    - superscript [ref=f1e566]:
+                      - generic [ref=f1e567]: Footnote
+                      - text: "3"
+                  - paragraph [ref=f1e568]:
+                    - text: Siri AI
+                    - superscript [ref=f1e570]:
+                      - generic [ref=f1e571]: Footnote
+                      - text: "3"
+                - separator [aria-hidden] [ref=f1e573]
+            - generic [ref=f1e574]:
+              - generic [ref=f1e575] [cursor=pointer]:
+                - img "iPhone Air, back exterior, sky blue colour, Fusion camera system, front exterior, all screen design, Dynamic Island, thin black display border" [ref=f1e576]
+                - 'img "iPhone Air available colours: sky blue, light gold, cloud white, space black" [ref=f1e577]'
+                - paragraph [ref=f1e579]:
+                  - link "iPhone Air" [ref=f1e580]:
+                    - /url: https://www.apple.com/in/shop/buy-iphone/iphone-air
+                - paragraph [ref=f1e581]: Incredibly light and thin with pro performance.
+                - paragraph [ref=f1e582]:
+                  - text: From ₹149900.00
+                  - superscript [ref=f1e584]:
+                    - generic [ref=f1e585]: Footnote
+                    - text: ±
+              - list [ref=f1e586]:
+                - listitem [ref=f1e587]:
+                  - paragraph [ref=f1e590]: 16.63 cm (6.5″)
+                  - paragraph [ref=f1e591]:
+                    - text: Super Retina XDR display
+                    - superscript [ref=f1e593]:
+                      - generic [ref=f1e594]: Footnote
+                      - text: "1"
+                  - paragraph [ref=f1e595]:
+                    - text: —
+                    - generic [ref=f1e596]: No 5.4‑inch Super Retina XDR outer display
+                  - paragraph [ref=f1e597]: ProMotion technology
+                  - paragraph [ref=f1e598]: Always-On display
+                  - paragraph [ref=f1e599]: Dynamic Island
+                - listitem [ref=f1e600]:
+                  - paragraph [ref=f1e601]:
+                    - text: —
+                    - generic [ref=f1e602]: No Reimagined iOS experiences for ultimate versatility
+                - listitem [ref=f1e603]:
+                  - generic [ref=f1e606]: Case materials
+                  - paragraph [ref=f1e607]: Titanium frame
+                  - paragraph [ref=f1e608]: Action button
+                  - paragraph [ref=f1e609]: Camera Control for faster access to photo and video tools
+                - listitem [ref=f1e610]:
+                  - paragraph [ref=f1e614]:
+                    - text: Up to 27 hours video playback
+                    - superscript [ref=f1e616]:
+                      - generic [ref=f1e617]: Footnote
+                      - text: "2"
+                  - paragraph [ref=f1e618]:
+                    - text: —
+                    - generic [ref=f1e619]: No Up to 31 hours video playback when using the inner display
+                - listitem [ref=f1e620]:
+                  - generic [aria-hidden] [ref=f1e624]: A19 Pro chip
+                  - paragraph [ref=f1e625]: A19 Pro chip
+                  - paragraph [ref=f1e626]: 6‑core CPU
+                  - paragraph [ref=f1e627]: 5-core GPU with Neural Accelerators
+                  - paragraph [ref=f1e628]: 16-core Neural Engine
+                  - paragraph [ref=f1e629]: Hardware-accelerated ray tracing
+                - listitem [ref=f1e630]:
+                  - generic [ref=f1e633]: Rear camera
+                  - paragraph [ref=f1e634]: 48MP Fusion camera system
+                  - paragraph [ref=f1e635]: 48MP Fusion Main
+                  - paragraph [ref=f1e636]:
+                    - text: —
+                    - generic [ref=f1e637]: No Pro controls
+                  - paragraph [ref=f1e638]: Super-high‑resolution photos (24MP and 48MP)
+                  - paragraph [ref=f1e639]:
+                    - text: —
+                    - generic [ref=f1e640]: No Smart Take
+                  - paragraph [ref=f1e641]:
+                    - text: —
+                    - generic [ref=f1e642]: No Kid Cue
+                  - paragraph [ref=f1e643]:
+                    - text: —
+                    - generic [ref=f1e644]: No Duo Preview
+                  - paragraph [ref=f1e645]: Photographic Styles 2
+                  - paragraph [ref=f1e646]: Dolby Vision up to 4K at 60 fps
+                  - paragraph [ref=f1e647]:
+                    - text: —
+                    - generic [ref=f1e648]: No Smart focus tracking
+                  - paragraph [ref=f1e649]:
+                    - text: —
+                    - generic [ref=f1e650]: No Cinematic mode effects from video (Fusion Main)
+                  - paragraph [ref=f1e651]:
+                    - text: —
+                    - generic [ref=f1e652]: No Improved low-light video
+                  - paragraph [ref=f1e653]:
+                    - text: —
+                    - generic [ref=f1e654]: No Apple Reference Image (Fusion Main)
+                  - paragraph [ref=f1e655]: Next-generation portraits with Focus and Depth Control
+                  - paragraph [ref=f1e656]:
+                    - text: —
+                    - generic [ref=f1e657]: No Macro photography
+                - listitem [ref=f1e658]:
+                  - generic [ref=f1e661]: Person in frame, arrows point in opposite direction
+                  - paragraph [ref=f1e662]: 18MP Center Stage front camera
+                  - paragraph [ref=f1e663]: Tap to zoom and rotate
+                  - paragraph [ref=f1e664]: Centre Stage for photos
+                  - paragraph [ref=f1e665]: Ultra‑stabilised video
+                  - paragraph [ref=f1e666]: Dual Capture
+                  - paragraph [ref=f1e667]: Centre Stage for video calls
+                  - paragraph [ref=f1e668]:
+                    - text: —
+                    - generic [ref=f1e669]: No Under-display FaceTime camera
+                  - paragraph [ref=f1e670]:
+                    - text: —
+                    - generic [ref=f1e671]: No Edge Light for video calls
+                - listitem [ref=f1e672]:
+                  - img "1x, 2x" [ref=f1e673]
+                  - paragraph [ref=f1e674]:
+                    - text: Optical zoom options
+                    - generic [ref=f1e675]: 1x, 2x
+                - listitem [ref=f1e676]:
+                  - paragraph [ref=f1e677]:
+                    - text: —
+                    - generic [ref=f1e678]: No ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main)
+                - listitem [ref=f1e679]:
+                  - img "Apple Intelligence" [ref=f1e680]
+                  - paragraph [ref=f1e681]:
+                    - text: Apple Intelligence
+                    - superscript [ref=f1e683]:
+                      - generic [ref=f1e684]: Footnote
+                      - text: "3"
+                  - paragraph [ref=f1e685]:
+                    - text: Siri AI
+                    - superscript [ref=f1e687]:
+                      - generic [ref=f1e688]: Footnote
+                      - text: "3"
+                - separator [aria-hidden] [ref=f1e690]
+            - generic [ref=f1e691]:
+              - generic [ref=f1e692] [cursor=pointer]:
+                - img "iPhone 17, back exterior, lavender colour, Dual Fusion camera system, front exterior, all screen design, Dynamic Island, thin black display border" [ref=f1e693]
+                - 'img "iPhone 17 available colours: lavender, sage, mist blue, white, black" [ref=f1e694]'
+                - paragraph [ref=f1e696]:
+                  - link "iPhone 17" [ref=f1e697]:
+                    - /url: https://www.apple.com/in/shop/buy-iphone/iphone-17
+                - paragraph [ref=f1e698]: Powerful, durable and delightful.
+                - paragraph [ref=f1e699]:
+                  - text: From ₹99900.00
+                  - superscript [ref=f1e701]:
+                    - generic [ref=f1e702]: Footnote
+                    - text: ±
+              - list [ref=f1e703]:
+                - listitem [ref=f1e704]:
+                  - paragraph [ref=f1e707]: 15.93 cm (6.3″)
+                  - paragraph [ref=f1e708]:
+                    - text: Super Retina XDR display
+                    - superscript [ref=f1e710]:
+                      - generic [ref=f1e711]: Footnote
+                      - text: "1"
+                  - paragraph [ref=f1e712]:
+                    - text: —
+                    - generic [ref=f1e713]: No 5.4‑inch Super Retina XDR outer display
+                  - paragraph [ref=f1e714]: ProMotion technology
+                  - paragraph [ref=f1e715]: Always-On display
+                  - paragraph [ref=f1e716]: Dynamic Island
+                - listitem [ref=f1e717]:
+                  - paragraph [ref=f1e718]:
+                    - text: —
+                    - generic [ref=f1e719]: No Reimagined iOS experiences for ultimate versatility
+                - listitem [ref=f1e720]:
+                  - generic [ref=f1e723]: Case materials
+                  - paragraph [ref=f1e724]: Aluminium frame
+                  - paragraph [ref=f1e725]: Action button
+                  - paragraph [ref=f1e726]: Camera Control for faster access to photo and video tools
+                - listitem [ref=f1e727]:
+                  - generic [aria-hidden] [ref=f1e731]: Battery
+                  - paragraph [ref=f1e732]:
+                    - text: Up to 30 hours video playback
+                    - superscript [ref=f1e734]:
+                      - generic [ref=f1e735]: Footnote
+                      - text: "2"
+                  - paragraph [ref=f1e736]:
+                    - text: —
+                    - generic [ref=f1e737]: No Up to 31 hours video playback when using the inner display
+                - listitem [ref=f1e738]:
+                  - generic [aria-hidden] [ref=f1e742]: A19 chip
+                  - paragraph [ref=f1e743]: A19 chip
+                  - paragraph [ref=f1e744]: 6‑core CPU
+                  - paragraph [ref=f1e745]: 5-core GPU with Neural Accelerators
+                  - paragraph [ref=f1e746]: 16-core Neural Engine
+                  - paragraph [ref=f1e747]: Hardware-accelerated ray tracing
+                - listitem [ref=f1e748]:
+                  - generic [ref=f1e751]: Rear camera
+                  - paragraph [ref=f1e752]: 48MP Dual Fusion camera system
+                  - paragraph [ref=f1e753]: 48MP Fusion Main | 48MP Fusion Ultra Wide
+                  - paragraph [ref=f1e754]:
+                    - text: —
+                    - generic [ref=f1e755]: No Pro controls
+                  - paragraph [ref=f1e756]: Super-high‑resolution photos (24MP and 48MP)
+                  - paragraph [ref=f1e757]:
+                    - text: —
+                    - generic [ref=f1e758]: No Smart Take
+                  - paragraph [ref=f1e759]:
+                    - text: —
+                    - generic [ref=f1e760]: No Kid Cue
+                  - paragraph [ref=f1e761]:
+                    - text: —
+                    - generic [ref=f1e762]: No Duo Preview
+                  - paragraph [ref=f1e763]: Photographic Styles 2
+                  - paragraph [ref=f1e764]: Dolby Vision up to 4K at 60 fps
+                  - paragraph [ref=f1e765]:
+                    - text: —
+                    - generic [ref=f1e766]: No Smart focus tracking
+                  - paragraph [ref=f1e767]:
+                    - text: —
+                    - generic [ref=f1e768]: No Cinematic mode effects from video (Fusion Main)
+                  - paragraph [ref=f1e769]:
+                    - text: —
+                    - generic [ref=f1e770]: No Improved low-light video
+                  - paragraph [ref=f1e771]:
+                    - text: —
+                    - generic [ref=f1e772]: No Apple Reference Image (Fusion Main)
+                  - paragraph [ref=f1e773]: Next-generation portraits with Focus and Depth Control
+                  - paragraph [ref=f1e774]: Macro photography
+                - listitem [ref=f1e775]:
+                  - generic [ref=f1e778]: Person in frame, arrows point in opposite direction
+                  - paragraph [ref=f1e779]: 18MP Center Stage front camera
+                  - paragraph [ref=f1e780]: Tap to zoom and rotate
+                  - paragraph [ref=f1e781]: Centre Stage for photos
+                  - paragraph [ref=f1e782]: Ultra‑stabilised video
+                  - paragraph [ref=f1e783]: Dual Capture
+                  - paragraph [ref=f1e784]: Centre Stage for video calls
+                  - paragraph [ref=f1e785]:
+                    - text: —
+                    - generic [ref=f1e786]: No Under-display FaceTime camera
+                  - paragraph [ref=f1e787]:
+                    - text: —
+                    - generic [ref=f1e788]: No Edge Light for video calls
+                - listitem [ref=f1e789]:
+                  - img "0.5x, 1x, 2x" [ref=f1e790]
+                  - paragraph [ref=f1e791]:
+                    - text: Optical zoom options
+                    - generic [ref=f1e792]: .5x, 1x, 2x
+                - listitem [ref=f1e793]:
+                  - paragraph [ref=f1e794]:
+                    - text: —
+                    - generic [ref=f1e795]: No ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main)
+                - listitem [ref=f1e796]:
+                  - img "Apple Intelligence" [ref=f1e797]
+                  - paragraph [ref=f1e798]:
+                    - text: Apple Intelligence
+                    - superscript [ref=f1e800]:
+                      - generic [ref=f1e801]: Footnote
+                      - text: "3"
+                  - paragraph [ref=f1e802]:
+                    - text: Siri AI
+                    - superscript [ref=f1e804]:
+                      - generic [ref=f1e805]: Footnote
+                      - text: "3"
+                - separator [aria-hidden] [ref=f1e807]
+            - generic [ref=f1e808]:
+              - generic [ref=f1e809] [cursor=pointer]:
+                - img "iPhone 17e, back exterior, soft pink colour, Fusion camera system, Apple logo in centre, front exterior, all screen design, notch with TrueDepth camera, thin black display border, rounded corners, straight sides" [ref=f1e810]
+                - 'img "iPhone 17e available colours: soft pink, white, black" [ref=f1e811]'
+                - paragraph [ref=f1e813]:
+                  - link "iPhone 17e" [ref=f1e814]:
+                    - /url: https://www.apple.com/in/shop/buy-iphone/iphone-17e
+                - paragraph [ref=f1e815]: Feature stacked. Value packed.
+                - paragraph [ref=f1e816]:
+                  - text: From ₹79900.00
+                  - superscript [ref=f1e818]:
+                    - generic [ref=f1e819]: Footnote
+                    - text: ±
+              - list [ref=f1e820]:
+                - listitem [ref=f1e821]:
+                  - paragraph [ref=f1e824]: 15.40 cm (6.1″)
+                  - paragraph [ref=f1e825]:
+                    - text: Super Retina XDR display
+                    - superscript [ref=f1e827]:
+                      - generic [ref=f1e828]: Footnote
+                      - text: "1"
+                  - paragraph [ref=f1e829]:
+                    - text: —
+                    - generic [ref=f1e830]: No 5.4‑inch Super Retina XDR outer display
+                  - paragraph [ref=f1e831]:
+                    - text: —
+                    - generic [ref=f1e832]: No ProMotion technology
+                  - paragraph [ref=f1e833]:
+                    - text: —
+                    - generic [ref=f1e834]: No Always-On display
+                  - paragraph [ref=f1e835]:
+                    - text: —
+                    - generic [ref=f1e836]: No Dynamic Island
+                - listitem [ref=f1e837]:
+                  - paragraph [ref=f1e838]:
+                    - text: —
+                    - generic [ref=f1e839]: No Reimagined iOS experiences for ultimate versatility
+                - listitem [ref=f1e840]:
+                  - generic [ref=f1e843]: Case materials
+                  - paragraph [ref=f1e844]: Aluminium frame
+                  - paragraph [ref=f1e845]: Action button
+                  - paragraph [ref=f1e846]:
+                    - text: —
+                    - generic [ref=f1e847]: No Camera Control for faster access to photo and video tools
+                - listitem [ref=f1e848]:
+                  - generic [aria-hidden] [ref=f1e852]: Battery
+                  - paragraph [ref=f1e853]:
+                    - text: Up to 26 hours video playback
+                    - superscript [ref=f1e855]:
+                      - generic [ref=f1e856]: Footnote
+                      - text: "2"
+                  - paragraph [ref=f1e857]:
+                    - text: —
+                    - generic [ref=f1e858]: No Up to 31 hours video playback when using the inner display
+                - listitem [ref=f1e859]:
+                  - generic [aria-hidden] [ref=f1e863]: A19 chip
+                  - paragraph [ref=f1e864]: A19 chip
+                  - paragraph [ref=f1e865]: 6‑core CPU
+                  - paragraph [ref=f1e866]: 4-core GPU with Neural Accelerators
+                  - paragraph [ref=f1e867]: 16-core Neural Engine
+                  - paragraph [ref=f1e868]: Hardware-accelerated ray tracing
+                - listitem [ref=f1e869]:
+                  - generic [ref=f1e872]: Rear camera
+                  - paragraph [ref=f1e873]: 48MP Fusion camera system
+                  - paragraph [ref=f1e874]: 48MP Fusion Main
+                  - paragraph [ref=f1e875]:
+                    - text: —
+                    - generic [ref=f1e876]: No Pro controls
+                  - paragraph [ref=f1e877]: Super-high‑resolution photos (24MP and 48MP)
+                  - paragraph [ref=f1e878]:
+                    - text: —
+                    - generic [ref=f1e879]: No Smart Take
+                  - paragraph [ref=f1e880]:
+                    - text: —
+                    - generic [ref=f1e881]: No Kid Cue
+                  - paragraph [ref=f1e882]:
+                    - text: —
+                    - generic [ref=f1e883]: No Duo Preview
+                  - paragraph [ref=f1e884]: Photographic Styles
+                  - paragraph [ref=f1e885]: Dolby Vision up to 4K at 60 fps
+                  - paragraph [ref=f1e886]:
+                    - text: —
+                    - generic [ref=f1e887]: No Smart focus tracking
+                  - paragraph [ref=f1e888]:
+                    - text: —
+                    - generic [ref=f1e889]: No Cinematic mode effects from video (Fusion Main)
+                  - paragraph [ref=f1e890]:
+                    - text: —
+                    - generic [ref=f1e891]: No Improved low-light video
+                  - paragraph [ref=f1e892]:
+                    - text: —
+                    - generic [ref=f1e893]: No Apple Reference Image (Fusion Main)
+                  - paragraph [ref=f1e894]: Next-generation portraits with Focus and Depth Control
+                  - paragraph [ref=f1e895]:
+                    - text: —
+                    - generic [ref=f1e896]: No Macro photography
+                - listitem [ref=f1e897]:
+                  - generic [ref=f1e900]: 12MP TrueDepth camera
+                  - paragraph [ref=f1e901]: 12MP TrueDepth camera
+                  - paragraph [ref=f1e902]: Tap to zoom
+                  - paragraph [ref=f1e903]:
+                    - text: —
+                    - generic [ref=f1e904]: No Centre Stage for photos
+                  - paragraph [ref=f1e905]:
+                    - text: —
+                    - generic [ref=f1e906]: No Ultra-stabilised video
+                  - paragraph [ref=f1e907]:
+                    - text: —
+                    - generic [ref=f1e908]: No Dual Capture
+                  - paragraph [ref=f1e909]:
+                    - text: —
+                    - generic [ref=f1e910]: No Centre Stage for video calls
+                  - paragraph [ref=f1e911]:
+                    - text: —
+                    - generic [ref=f1e912]: No Under-display FaceTime camera
+                  - paragraph [ref=f1e913]:
+                    - text: —
+                    - generic [ref=f1e914]: No Edge Light for video calls
+                - listitem [ref=f1e915]:
+                  - img "1x, 2x" [ref=f1e916]
+                  - paragraph [ref=f1e917]:
+                    - text: Optical zoom options
+                    - generic [ref=f1e918]: 1x, 2x
+                - listitem [ref=f1e919]:
+                  - paragraph [ref=f1e920]:
+                    - text: —
+                    - generic [ref=f1e921]: No ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main)
+                - listitem [ref=f1e922]:
+                  - img "Apple Intelligence" [ref=f1e923]
+                  - paragraph [ref=f1e924]:
+                    - text: Apple Intelligence
+                    - superscript [ref=f1e926]:
+                      - generic [ref=f1e927]: Footnote
+                      - text: "3"
+                  - paragraph [ref=f1e928]:
+                    - text: Siri AI
+                    - superscript [ref=f1e930]:
+                      - generic [ref=f1e931]: Footnote
+                      - text: "3"
+                - separator [aria-hidden] [ref=f1e933]
+          - paragraph [ref=f1e934]:
+            - link "Compare all iPhone models" [ref=f1e935] [cursor=pointer]:
+              - /url: https://www.apple.com/in/iphone/compare
+      - list [ref=f1e937]:
+        - listitem [ref=f1e938]:
+          - heading [level=2] [ref=f1e939]:
+            - button "Frequently Asked Questions" [expanded] [ref=f1e941] [cursor=pointer]
+          - list [ref=f1e950]:
+            - listitem [ref=f1e951]:
+              - heading [level=3] [ref=f1e952]:
+                - button "Why should I buy a SIM-free iPhone on apple.com?" [ref=f1e954] [cursor=pointer]
+            - listitem [ref=f1e959]:
+              - heading [level=3] [ref=f1e960]:
+                - button "What resources are available to me to quickly get set up, transfer existing files and make the most of my new iPhone?" [ref=f1e962] [cursor=pointer]
+            - listitem [ref=f1e967]:
+              - heading [level=3] [ref=f1e968]:
+                - button "Will my iPhone work worldwide?" [ref=f1e970] [cursor=pointer]
+            - listitem [ref=f1e975]:
+              - heading [level=3] [ref=f1e976]:
+                - button "Which network providers offer 5G service?" [ref=f1e978] [cursor=pointer]
+            - listitem [ref=f1e983]:
+              - heading [level=3] [ref=f1e984]:
+                - button "What are my payment and financing options?" [ref=f1e986] [cursor=pointer]
+            - listitem [ref=f1e991]:
+              - heading [level=3] [ref=f1e992]:
+                - button "How does Apple Trade In work?" [ref=f1e994] [cursor=pointer]
+            - listitem [ref=f1e999]:
+              - heading [level=3] [ref=f1e1000]:
+                - button "What is included with AppleCare+?" [ref=f1e1002] [cursor=pointer]
+    - contentinfo "Footer" [ref=f1e1007]:
+      - generic [ref=f1e1008]:
+        - heading "Footer" [level=2] [ref=f1e1009]
+        - heading "footnotes" [level=3] [ref=f1e1010]
+        - generic [ref=f1e1011]:
+          - list "Footnotes" [ref=f1e1015]:
+            - listitem [ref=f1e1016]:
+              - generic [ref=f1e1017]: Footnote
+              - text: ◊ AppleCare+ provides unlimited incidents of accidental damage protection. Each incident is subject to a service fee.
+            - listitem [ref=f1e1018]:
+              - generic [ref=f1e1019]: Footnote
+              - generic [ref=f1e1020]:
+                - text: ∆
+                - generic [ref=f1e1021]:
+                  - text: New subscribers only. ₹139.00/month after trial. Offer is available for new Apple Music subscribers with a new eligible device for a limited time only. Offer redemption for eligible audio devices requires connecting or pairing to an Apple device running the latest iOS or iPadOS. Offer redemption for Apple Watch requires connecting or pairing to an iPhone running the latest iOS. Offer good for three months after eligible device activation. Only one offer per Apple Account, regardless of the number of eligible devices you purchase. Plan automatically renews until cancelled. Restrictions and other
+                  - link "terms" [ref=f1e1022] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/promo
+                  - text: apply.
+                - paragraph
+                - paragraph
+                - paragraph [ref=f1e1023]:
+                  - text: Apple Fitness+ offer available to new subscribers who purchase an eligible device. ₹149/month after trial. Only one offer per Apple Account and only one offer per family if you’re part of a Family Sharing group, regardless of the number of devices you or your family purchase. This offer is not available if you or your family have previously subscribed to Apple Fitness+. Offer valid for three months after eligible device activation. Plan automatically renews until cancelled. Restrictions and other
+                  - link "terms" [ref=f1e1024] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/promo
+                  - text: apply.
+                - paragraph [ref=f1e1025]: A subscription is required for Apple Fitness+.
+                - paragraph [ref=f1e1026]: Apple Fitness+ requires iPhone 8 or later or Apple Watch Series 3 or later paired with an iPhone 6s or later.
+                - paragraph
+            - listitem [ref=f1e1027]:
+              - generic [ref=f1e1028]: Footnote
+              - text: ± Listed pricing is Maximum Retail Price (inclusive of all taxes).
+            - listitem [ref=f1e1029]:
+              - generic [ref=f1e1030]: Footnote
+              - text: † Mac, iPad and Apple Watch trade-in is available only in-store in India. Apple Retail Online in India does not offer trade-in for Mac, iPad and Apple Watch. Trade‑in values will vary based on the condition, year and configuration of your eligible trade‑in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit. Trade‑in value may be applied towards a qualifying new device purchase. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. In-store trade‑in requires presentation of a valid photo ID (local law may require saving this information). Some stores may have additional requirements. Apple or its trade‑in partners reserve the right to refuse, cancel or limit the quantity of any trade‑in transaction for any reason. More details are available from Apple’s trade‑in partner for trade‑in and recycling of eligible devices. Restrictions and limitations may apply.
+            - listitem [ref=f1e1031]:
+              - generic [ref=f1e1032]: Footnote
+              - text: ‡ Monthly pricing is after purchase using EMI with qualifying cards at 15.99% p.a. over a 6‑month tenure. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions.
+            - listitem [ref=f1e1033]:
+              - generic [ref=f1e1034]: Footnote
+              - generic [ref=f1e1035]:
+                - text: ※ No Cost EMI is available with the purchase of an eligible product made using qualifying cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions. Minimum order spend applies as per your card issuer’s threshold. No Cost EMI is not available to Business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is subject to terms and conditions between you and your card issuer. Offer may be revised or withdrawn at any time without any prior notice.
+                - link "Terms apply (opens in new window)" [ref=f1e1036] [cursor=pointer]:
+                  - /url: /in/shop/browse/financing/terms
+                  - text: Terms apply
+                  - generic [ref=f1e1037]: (opens in new window)
+                - text: .
+            - listitem [ref=f1e1038]:
+              - generic [ref=f1e1039]: Footnote
+              - generic [ref=f1e1040]:
+                - text: ≠ Service coverage is available only for covered devices and their original included accessories for protection against (i) batteries that retain less than 80% of their original capacity and (ii) unlimited incidents of accidental damage. If an iPad is covered in your plan, one compatible Apple Pencil and one compatible Apple‑branded iPad keyboard used with your iPad are also covered. Replacement equipment that Apple provides as part of the repair or replacement service may contain new or previously used genuine Apple parts that have been tested and pass Apple functional requirements. There are no service fees for mechanical failures. Each incident of accidental damage protection is subject to a service fee plus applicable tax. If you have a plan with theft and loss coverage, each incident of theft or loss is subject to a service fee plus applicable tax. For complete details, see the
+                - link "Terms and Conditions (opens in new window)" [ref=f1e1041] [cursor=pointer]:
+                  - /url: http://apple.com/in/legal/sales-support/applecare/applecareplus
+                  - text: Terms and Conditions
+                  - generic [ref=f1e1042]: (opens in new window)
+                - text: .
+                - paragraph [ref=f1e1043]:
+                  - text: Service coverage is provided under the Terms and Conditions of your AppleCare plan applicable to your country or region. Service coverage outside the country of purchase of your AppleCare plan is not guaranteed. The availability and type of service option may vary depending on your device model, applicable local laws, regulations and legal requirements, and the capabilities of Apple Authorised Service Providers in the location where service is requested. Some service options may not be available in all areas. If service is available and repair is possible, Apple may, at its discretion, offer to repair or replace your device using locally sourced models or parts that meet local standards and regulations, which may differ from the original device in terms of colour and/or specifications. Availability of international replacement for lost or stolen devices is not guaranteed and is subject to availability and may vary by region, model and device configuration. For details, please review the
+                  - link "Terms and Conditions (opens in new window)" [ref=f1e1044] [cursor=pointer]:
+                    - /url: http://apple.com/in/legal/sales-support/applecare/applecareplus
+                    - text: Terms and Conditions
+                    - generic [ref=f1e1045]: (opens in new window)
+                  - text: .
+                - paragraph [ref=f1e1046]:
+                  - text: For a complete list of all AppleCare fees, click
+                  - link "here (opens in new window)" [ref=f1e1047] [cursor=pointer]:
+                    - /url: http://apple.com/in/legal/applecare/fees-deductibles
+                    - text: here
+                    - generic [ref=f1e1048]: (opens in new window)
+                  - text: . Separate charges apply to each repair or replacement performed.
+                - paragraph [ref=f1e1049]:
+                  - text: Ceramic Shield back is referred to as “Back glass” and Ceramic Shield display is referred to as “Screen” in the AppleCare+
+                  - link "Terms and Conditions (opens in new window)" [ref=f1e1050] [cursor=pointer]:
+                    - /url: http://apple.com/in/legal/sales-support/applecare/applecareplus
+                    - text: Terms and Conditions
+                    - generic [ref=f1e1051]: (opens in new window)
+                  - text: .
+                - paragraph [ref=f1e1052]: AppleCare+ is an optional program.
+                - paragraph [ref=f1e1053]:
+                  - text: AppleCare+ benefits are separate from and in addition to the Apple Limited Warranty and any legal rights provided by consumer protection laws in your jurisdiction. The accidental damage from handling coverage provided under AppleCare+ is insured by Tata AIG General Insurance Company Limited pursuant to an insurance policy issued to Apple. AppleCare+ is subject to acceptance of the Terms and Conditions. See terms at
+                  - link "www.apple.com/in/legal/sales-support/applecare/applecareplus/ (opens in new window)" [ref=f1e1054] [cursor=pointer]:
+                    - /url: http://www.apple.com/in/legal/sales-support/applecare/applecareplus
+                    - text: www.apple.com/in/legal/sales-support/applecare/applecareplus/
+                    - generic [ref=f1e1055]: (opens in new window)
+                  - text: for full details.
+            - listitem [ref=f1e1056]:
+              - generic [ref=f1e1057]: Footnote
+              - generic [ref=f1e1058]: "1."
+              - generic [ref=f1e1059]: The display has rounded corners that follow a beautiful curved design, and these corners are within a standard rectangle. When measured as a standard rectangular shape, the screen is 13.62 cm / 5.36″ (iPhone Duo, outer display), 15.40 cm / 6.06″ (iPhone 16e, iPhone 17e), 15.54 cm / 6.12″ (iPhone 16), 15.93 cm / 6.27″ (iPhone 17, iPhone 18 Pro), 16.63 cm / 6.55″ (iPhone Air), 17.42 cm / 6.86″ (iPhone 18 Pro Max) or 19.26 cm / 7.58″ (iPhone Duo, inner folding display) diagonally. Actual viewable area is less.
+            - listitem [ref=f1e1060]:
+              - generic [ref=f1e1061]: Footnote
+              - generic [ref=f1e1062]: "2."
+              - generic [ref=f1e1063]: All battery claims depend on network configuration and many other factors; actual results will vary. Battery has limited recharge cycles and may eventually need to be replaced. Battery life and charge cycles vary by use and settings.
+            - listitem [ref=f1e1064]:
+              - generic [ref=f1e1065]: Footnote
+              - generic [ref=f1e1066]: "3."
+              - generic [ref=f1e1067]:
+                - text: Apple Intelligence is available with Siri and device language set to Chinese (Simplified), Chinese (Traditional), Danish, Dutch, English, French, German, Italian, Japanese, Korean, Norwegian, Portuguese, Spanish, Swedish, Turkish or Vietnamese. Some features may not be available in all regions or languages. Some devices may not be available in all regions. Siri AI is available in beta in iOS 27 and requires an Apple Intelligence–enabled device set to a supported language. Available in English, French, Japanese, Korean, Portuguese and Spanish to start. Siri AI will not be initially available in the EU on iOS. Siri AI is not available for users under 13. Certain Apple Intelligence features that rely on server‑side models are subject to daily usage limits, including but not limited to Siri AI, Intelligent Photo Editing Tools, Image Playground, and AFM 3 Cloud models in Shortcuts. Daily limits may vary by feature, request complexity, system demand, system policies and other factors. Expanded access to such features will be available for a fee in the future. Use of these features is subject to the Apple Intelligence Terms and Conditions. Learn more at
+                - link "support.apple.com/en-in/148587 (opens in new window)" [ref=f1e1068] [cursor=pointer]:
+                  - /url: https://support.apple.com/en-in/148587
+                  - text: support.apple.com/en-in/148587
+                  - generic [ref=f1e1069]: (opens in new window)
+                - text: .
+            - listitem [ref=f1e1070]:
+              - generic [ref=f1e1071]: Footnote
+              - generic [ref=f1e1072]: "4."
+              - generic [ref=f1e1073]:
+                - text: Battery life claim refers to larger models. All battery claims depend on network configuration and many other factors; actual results will vary. Battery has limited recharge cycles and may eventually need to be replaced. Battery life and charge cycles vary by use and settings. See
+                - link "apple.com/in/batteries" [ref=f1e1074] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/batteries
+                - text: and
+                - link "apple.com/in/iphone/battery.html" [ref=f1e1075] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/iphone/battery.html
+                - text: for more information.
+            - listitem [ref=f1e1076]:
+              - paragraph [ref=f1e1078]:
+                - superscript [ref=f1e1079]: ◊◊
+                - text: Monthly pricing is after purchase using EMI with qualifying cards at 15.99% p.a. over a 6‑month tenure. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions.
+          - paragraph [ref=f1e1080]: We use your location to show you delivery options faster. We found your location using your IP address or because you entered it during a previous visit to Apple.
+        - navigation "Breadcrumbs" [ref=f1e1081]:
+          - link "Apple" [ref=f1e1082] [cursor=pointer]:
+            - /url: https://www.apple.com/in/
+          - generic [ref=f1e1085]:
+            - list:
+              - listitem [ref=f1e1086]:
+                - link "iPhone" [ref=f1e1087] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/iphone
+              - listitem [ref=f1e1088]:
+                - link "iPhone 16" [ref=f1e1089] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/iphone-16
+              - listitem [ref=f1e1090]: Buy iPhone 16
+        - navigation "More Apple Store Links" [ref=f1e1091]:
+          - generic [ref=f1e1092]:
+            - generic:
+              - heading "Shop and Learn" [level=3]
+              - list:
+                - listitem [ref=f1e1093]:
+                  - link "Store" [ref=f1e1094] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/shop/goto/store
+                - listitem [ref=f1e1095]:
+                  - link "Mac" [ref=f1e1096] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/mac/
+                - listitem [ref=f1e1097]:
+                  - link "iPad" [ref=f1e1098] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/ipad/
+                - listitem [ref=f1e1099]:
+                  - link "iPhone" [ref=f1e1100] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/iphone/
+                - listitem [ref=f1e1101]:
+                  - link "Watch" [ref=f1e1102] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/watch/
+                - listitem [ref=f1e1103]:
+                  - link "AirPods" [ref=f1e1104] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/airpods/
+                - listitem [ref=f1e1105]:
+                  - link "TV & Home" [ref=f1e1106] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/tv/
+                - listitem [ref=f1e1107]:
+                  - link "AirTag" [ref=f1e1108] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/airtag/
+                - listitem [ref=f1e1109]:
+                  - link "Accessories" [ref=f1e1110] [cursor=pointer]:
+                    - /url: /in/shop/accessories/all
+                - listitem [ref=f1e1111]:
+                  - link "Gift Cards" [ref=f1e1112] [cursor=pointer]:
+                    - /url: /in/shop/gift-cards
+            - generic:
+              - heading "Apple Wallet" [level=3]
+              - list:
+                - listitem [ref=f1e1113]:
+                  - link "Wallet" [ref=f1e1114] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/wallet/
+          - generic [ref=f1e1115]:
+            - generic:
+              - heading "Account" [level=3]
+              - list:
+                - listitem [ref=f1e1116]:
+                  - link "Manage Your Apple Account" [ref=f1e1117] [cursor=pointer]:
+                    - /url: https://appleid.apple.com/
+                - listitem [ref=f1e1118]:
+                  - link "Apple Store Account" [ref=f1e1119] [cursor=pointer]:
+                    - /url: https://secure.store.apple.com/in/shop/account/home
+                - listitem [ref=f1e1120]:
+                  - link "iCloud.com" [ref=f1e1121] [cursor=pointer]:
+                    - /url: https://www.icloud.com
+            - generic:
+              - heading "Entertainment" [level=3]
+              - list:
+                - listitem [ref=f1e1122]:
+                  - link "Apple One" [ref=f1e1123] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-one/
+                - listitem [ref=f1e1124]:
+                  - link "Apple TV" [ref=f1e1125] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-tv-plus/
+                - listitem [ref=f1e1126]:
+                  - link "Apple Music" [ref=f1e1127] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-music/
+                - listitem [ref=f1e1128]:
+                  - link "Apple Arcade" [ref=f1e1129] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-arcade/
+                - listitem [ref=f1e1130]:
+                  - link "Apple Podcasts" [ref=f1e1131] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-podcasts/
+                - listitem [ref=f1e1132]:
+                  - link "Apple Books" [ref=f1e1133] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-books/
+                - listitem [ref=f1e1134]:
+                  - link "App Store" [ref=f1e1135] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/app-store/
+          - generic [ref=f1e1136]:
+            - generic:
+              - heading "Apple Store" [level=3]
+              - list:
+                - listitem [ref=f1e1137]:
+                  - link "Find a Store" [ref=f1e1138] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/retail/
+                - listitem [ref=f1e1139]:
+                  - link "Genius Bar" [ref=f1e1140] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/retail/geniusbar/
+                - listitem [ref=f1e1141]:
+                  - link "Today at Apple" [ref=f1e1142] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/today/
+                - listitem [ref=f1e1143]:
+                  - link "Apple Summer Camp" [ref=f1e1144] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/today/camp/
+                - listitem [ref=f1e1145]:
+                  - link "Ways to Buy" [ref=f1e1146] [cursor=pointer]:
+                    - /url: /in/shop/ways-to-buy
+                - listitem [ref=f1e1147]:
+                  - link "Apple Trade In" [ref=f1e1148] [cursor=pointer]:
+                    - /url: /in/shop/trade-in
+                - listitem [ref=f1e1149]:
+                  - link "Recycling Programme" [ref=f1e1150] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/recycling/
+                - listitem [ref=f1e1151]:
+                  - link "Order Status" [ref=f1e1152] [cursor=pointer]:
+                    - /url: https://secure.store.apple.com/in/shop/order/list
+                - listitem [ref=f1e1153]:
+                  - link "Shopping Help" [ref=f1e1154] [cursor=pointer]:
+                    - /url: /in/shop/help
+          - generic [ref=f1e1155]:
+            - generic:
+              - heading "For Business" [level=3]
+              - list:
+                - listitem [ref=f1e1156]:
+                  - link "Apple and Business" [ref=f1e1157] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/business/
+            - generic:
+              - heading "For Education" [level=3]
+              - list:
+                - listitem [ref=f1e1158]:
+                  - link "Apple and Education" [ref=f1e1159] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/education/
+                - listitem [ref=f1e1160]:
+                  - link "Shop for Education" [ref=f1e1161] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/education/k12/how-to-buy/
+                - listitem [ref=f1e1162]:
+                  - link "Shop for College" [ref=f1e1163] [cursor=pointer]:
+                    - /url: /in/shop/browse/home/education_routing
+            - generic:
+              - heading "For Healthcare" [level=3]
+              - list:
+                - listitem [ref=f1e1164]:
+                  - link "Apple in Healthcare" [ref=f1e1165] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/healthcare/
+                - listitem [ref=f1e1166]:
+                  - link "Health on Apple Watch" [ref=f1e1167] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/healthcare/apple-watch/
+          - generic [ref=f1e1168]:
+            - generic:
+              - heading "Apple Values" [level=3]
+              - list:
+                - listitem [ref=f1e1169]:
+                  - link "Accessibility" [ref=f1e1170] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/accessibility/
+                - listitem [ref=f1e1171]:
+                  - link "Environment" [ref=f1e1172] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/environment/
+                - listitem [ref=f1e1173]:
+                  - link "Privacy" [ref=f1e1174] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/privacy/
+                - listitem [ref=f1e1175]:
+                  - link "Supply Chain" [ref=f1e1176] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/supply-chain/
+            - generic:
+              - heading "About Apple" [level=3]
+              - list:
+                - listitem [ref=f1e1177]:
+                  - link "Newsroom" [ref=f1e1178] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/newsroom/
+                - listitem [ref=f1e1179]:
+                  - link "Apple Leadership" [ref=f1e1180] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/leadership/
+                - listitem [ref=f1e1181]:
+                  - link "Career Opportunities" [ref=f1e1182] [cursor=pointer]:
+                    - /url: https://www.apple.com/jobs/in/
+                - listitem [ref=f1e1183]:
+                  - link "Investors" [ref=f1e1184] [cursor=pointer]:
+                    - /url: https://investor.apple.com
+                - listitem [ref=f1e1185]:
+                  - link "Ethics & Compliance" [ref=f1e1186] [cursor=pointer]:
+                    - /url: https://www.apple.com/compliance
+                - listitem [ref=f1e1187]:
+                  - link "Events" [ref=f1e1188] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-events/
+                - listitem [ref=f1e1189]:
+                  - link "Contact Apple" [ref=f1e1190] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/contact/
+        - generic [ref=f1e1191]:
+          - paragraph [ref=f1e1193]:
+            - text: "More ways to shop:"
+            - link "Find an Apple Store" [ref=f1e1195] [cursor=pointer]:
+              - /url: https://www.apple.com/in/retail
+            - text: or
+            - link "other retailer" [ref=f1e1196] [cursor=pointer]:
+              - /url: https://locate.apple.com
+            - text: near you. Or call
+            - generic [ref=f1e1197]: 000800 040 1966
+            - text: .
+          - generic [ref=f1e1198]:
+            - generic [ref=f1e1199]:
+              - generic [ref=f1e1200]: Copyright © 2026 Apple Inc. All rights reserved.
+              - list [ref=f1e1201]:
+                - listitem [ref=f1e1202]:
+                  - link "Privacy Policy" [ref=f1e1203] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/privacy/privacy-policy
+                - listitem [ref=f1e1204]:
+                  - link "Terms of Use" [ref=f1e1205] [cursor=pointer]:
+                    - /url: http://www.apple.com/legal/internet-services/terms/site.html
+                - listitem [ref=f1e1206]:
+                  - link "Sales Policy" [ref=f1e1207] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/legal/sales-support
+                - listitem [ref=f1e1208]:
+                  - link "Legal" [ref=f1e1209] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/legal
+                - listitem [ref=f1e1210]:
+                  - link "Site Map" [ref=f1e1211] [cursor=pointer]:
+                    - /url: /in/shop/browse/sitemap
+            - link "India" [ref=f1e1213] [cursor=pointer]:
+              - /url: https://www.apple.com/choose-your-country
+  - generic:
+    - status [ref=f1e1214]
+    - status [ref=f1e1215]
+    - status [ref=f1e1216]
+    - status [ref=f1e1217]
+    - status [ref=f1e1218]
+    - status [ref=f1e1219]
+    - status [ref=f1e1220]

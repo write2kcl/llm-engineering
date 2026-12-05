@@ -1,0 +1,2 @@
+[     457ms] [WARNING] "setAttributes" is deprecated, please use "setAttributeForElements" instead. @ https://www.apple.com/v/iphone-17/i/built/scripts/overview/main.built.js:1
+[   13062ms] [WARNING] [.WebGL-0x11c00bc5a00] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ https://www.apple.com/in/iphone-17/:1

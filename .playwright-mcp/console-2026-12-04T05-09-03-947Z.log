@@ -1,0 +1,2 @@
+[     342ms] [WARNING] "setAttributes" is deprecated, please use "setAttributeForElements" instead. @ https://www.apple.com/v/iphone-18-pro/e/built/scripts/overview/main.built.js:1
+[     845ms] [LOG] BubbleGum::addComponent unsupported component 'AutoARQL'. Reason: 'AutoARQL.IS_SUPPORTED' returned false @ https://www.apple.com/v/iphone-18-pro/e/built/scripts/overview/main.built.js:1

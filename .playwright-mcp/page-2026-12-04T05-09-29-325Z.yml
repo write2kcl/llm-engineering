@@ -1,0 +1,1650 @@
+- generic [active] [ref=f8e1]:
+  - navigation "Global" [ref=f8e3]:
+    - list [ref=f8e5]:
+      - listitem [ref=f8e6]:
+        - link "Apple" [ref=f8e7] [cursor=pointer]:
+          - /url: /in/
+      - listitem [ref=f8e8]:
+        - generic [ref=f8e10]:
+          - list [ref=f8e12]:
+            - listitem [ref=f8e13]:
+              - link "Store" [ref=f8e14] [cursor=pointer]:
+                - /url: /in/shop/goto/store
+            - listitem:
+              - button "Store menu"
+          - list [ref=f8e17]:
+            - listitem [ref=f8e18]:
+              - link "Mac" [ref=f8e19] [cursor=pointer]:
+                - /url: /in/mac/
+            - listitem:
+              - button "Mac menu"
+          - list [ref=f8e22]:
+            - listitem [ref=f8e23]:
+              - link "iPad" [ref=f8e24] [cursor=pointer]:
+                - /url: /in/ipad/
+            - listitem:
+              - button "iPad menu"
+          - list [ref=f8e27]:
+            - listitem [ref=f8e28]:
+              - link "iPhone" [ref=f8e29] [cursor=pointer]:
+                - /url: /in/iphone/
+            - listitem:
+              - button "iPhone menu"
+          - list [ref=f8e32]:
+            - listitem [ref=f8e33]:
+              - link "Watch" [ref=f8e34] [cursor=pointer]:
+                - /url: /in/watch/
+            - listitem:
+              - button "Watch menu"
+          - list [ref=f8e37]:
+            - listitem [ref=f8e38]:
+              - link "AirPods" [ref=f8e39] [cursor=pointer]:
+                - /url: /in/airpods/
+            - listitem:
+              - button "AirPods menu"
+          - list [ref=f8e42]:
+            - listitem [ref=f8e43]:
+              - link "Home" [ref=f8e44] [cursor=pointer]:
+                - /url: /in/home/
+            - listitem:
+              - button "Home menu"
+          - list [ref=f8e47]:
+            - listitem [ref=f8e48]:
+              - link "Entertainment" [ref=f8e49] [cursor=pointer]:
+                - /url: /in/entertainment/
+            - listitem:
+              - button "Entertainment menu"
+          - list [ref=f8e52]:
+            - listitem [ref=f8e53]:
+              - link "Accessories" [ref=f8e54] [cursor=pointer]:
+                - /url: /in/shop/goto/buy_accessories
+            - listitem:
+              - button "Accessories menu"
+          - list [ref=f8e57]:
+            - listitem [ref=f8e58]:
+              - link "Support" [ref=f8e59] [cursor=pointer]:
+                - /url: https://support.apple.com/en-in/?cid=gn-ols-home-hp-tab
+            - listitem:
+              - button "Support menu"
+      - listitem [ref=f8e61]:
+        - button "Search apple.com" [ref=f8e62] [cursor=pointer]
+      - listitem [ref=f8e63]:
+        - button "Shopping Bag" [ref=f8e65] [cursor=pointer]
+  - navigation "local":
+    - generic:
+      - generic:
+        - generic:
+          - link "iPhone 17":
+            - /url: /in/iphone-17/
+          - list:
+            - listitem:
+              - button "Explore iPhone 17":
+                - generic: Explore
+            - listitem:
+              - link "Buy, iPhone 17":
+                - /url: /in/shop/goto/buy_iphone/iphone_17
+                - text: Buy
+        - dialog "Local Navigation":
+          - navigation "iPhone family of products":
+            - list:
+              - listitem:
+                - link "iPhone Duo New":
+                  - /url: /in/iphone-duo/
+                  - paragraph:
+                    - text: iPhone Duo
+                    - generic: New
+              - listitem:
+                - link "iPhone 18 Pro New":
+                  - /url: /in/iphone-18-pro/
+                  - paragraph:
+                    - text: iPhone 18 Pro
+                    - generic: New
+              - listitem:
+                - link "iPhone Air":
+                  - /url: /in/iphone-air/
+                  - paragraph: iPhone Air
+              - listitem:
+                - link "iPhone 17 Currently viewing":
+                  - /url: /in/iphone-17/
+                  - paragraph:
+                    - text: iPhone 17
+                    - generic: Currently viewing
+              - listitem:
+                - link "iPhone 17e":
+                  - /url: /in/iphone-17e/
+                  - paragraph: iPhone 17e
+              - listitem:
+                - link "iPhone 16":
+                  - /url: /in/shop/goto/buy_iphone/iphone_16
+                  - paragraph: iPhone 16
+              - listitem:
+                - link "Compare":
+                  - /url: /in/iphone/compare/
+                  - paragraph: Compare
+              - listitem:
+                - link "Accessories":
+                  - /url: /in/shop/goto/iphone/accessories
+                  - paragraph: Accessories
+              - listitem:
+                - link "Shop, iPhone":
+                  - /url: /in/shop/goto/buy_iphone
+                  - paragraph: Shop iPhone
+              - listitem:
+                - link "iOS 27":
+                  - /url: /in/os/ios/
+                  - paragraph: iOS 27
+            - button "next item"
+          - generic:
+            - generic:
+              - generic:
+                - heading "iPhone 17" [level=2]
+            - generic:
+              - paragraph:
+                - generic:
+                  - strong
+              - generic:
+                - link "Buy, iPhone 17":
+                  - /url: /in/shop/goto/buy_iphone/iphone_17
+                  - text: Buy
+          - navigation "Local":
+            - list:
+              - listitem:
+                - link "Overview " [disabled]:
+                  - text: Overview
+                  - generic: 
+                - list:
+                  - listitem:
+                    - link "Highlights":
+                      - /url: "#highlights"
+                  - listitem:
+                    - link "Design":
+                      - /url: "#design"
+                  - listitem:
+                    - link "Cameras":
+                      - /url: "#cameras"
+                  - listitem:
+                    - link "Performance":
+                      - /url: "#performance"
+                  - listitem:
+                    - link "Shared Features":
+                      - /url: "#shared-features"
+                  - listitem:
+                    - link "Accessories":
+                      - /url: "#accessories"
+              - listitem:
+                - link "Tech Specs":
+                  - /url: /in/iphone-17/specs/
+                  - text: Tech Specs
+                  - generic: 
+              - listitem:
+                - link "Switch from Android":
+                  - /url: /in/iphone-17/switch/
+                  - text: Switch from Android
+                  - generic: 
+          - button "close local navigation"
+  - main [ref=f8e67]:
+    - paragraph [ref=f8e73]:
+      - generic [ref=f8e74]:
+        - text: Get up to 6 months of No Cost EMI plus ₹1000 instant cashback on iPhone 17 with eligible cards.
+        - link "Footnote ‡ symbol" [ref=f8e76] [cursor=pointer]:
+          - /url: "#footnote-‡"
+          - text: ‡
+        - link "Buy, iPhone 17" [ref=f8e77] [cursor=pointer]:
+          - /url: /in/shop/goto/buy_iphone/iphone_17
+          - text: Buy
+          - generic [aria-hidden] [ref=f8e78]: 
+      - text: 
+    - generic [ref=f8e79]:
+      - generic [ref=f8e82]:
+        - heading "iPhone 17" [level=1] [ref=f8e83]
+        - paragraph [ref=f8e84]: Magichromatic.
+      - generic [ref=f8e85]:
+        - img "iPhone 17 in black colour spinning showcasing the front exterior with more iPhone 17 devices fanning out in different colours - black, lavender, mist blue, sage, white forming a fan shape" [ref=f8e87]
+        - generic [ref=f8e88]:
+          - button [aria-hidden]
+      - generic [ref=f8e92]:
+        - paragraph [ref=f8e94]:
+          - generic [ref=f8e95]:
+            - text: iPhone 17
+            - link "Footnote * symbol" [ref=f8e97] [cursor=pointer]:
+              - /url: "#footnote-*"
+              - text: "*"
+          - link "Footnote ‡ symbol" [ref=f8e100] [cursor=pointer]:
+            - /url: "#footnote-‡"
+            - text: ‡
+        - link "Buy, iPhone 17" [ref=f8e101] [cursor=pointer]:
+          - /url: /in/shop/goto/buy_iphone/iphone_17
+          - text: Buy
+    - generic [ref=f8e102]:
+      - heading "Get the highlights." [level=2] [ref=f8e105]
+      - generic [ref=f8e106]:
+        - generic [ref=f8e107]:
+          - button "Play Highlights Gallery" [ref=f8e111] [cursor=pointer]
+          - tablist "Get the Highlights" [ref=f8e119]:
+            - link "Ceramic Shield":
+              - /url: "#media-card-gallery-item-1"
+            - link "Center Stage Front Camera" [ref=f8e120] [cursor=pointer]:
+              - /url: "#media-card-gallery-item-2"
+            - link "Camera system" [ref=f8e122] [cursor=pointer]:
+              - /url: "#media-card-gallery-item-3"
+            - link "A19 chip" [ref=f8e124] [cursor=pointer]:
+              - /url: "#media-card-gallery-item-4"
+            - link "iOS 27" [ref=f8e126] [cursor=pointer]:
+              - /url: "#media-card-gallery-item-5"
+            - link "Apple Intelligence" [ref=f8e128] [cursor=pointer]:
+              - /url: "#media-card-gallery-item-6"
+        - list [ref=f8e132]:
+          - listitem [ref=f8e133]:
+            - generic [ref=f8e134]:
+              - img "Ceramic Shield landing smoothly on iPhone 17 front exterior" [ref=f8e136]
+              - paragraph [ref=f8e139]:
+                - text: Brighter display, now with ProMotion up to 120Hz. Durable Ceramic Shield 2 front with 3x better scratch resistance.
+                - superscript [ref=f8e140]:
+                  - link "Footnote 1" [ref=f8e141] [cursor=pointer]:
+                    - /url: "#footnote-1"
+                    - text: "1"
+          - listitem [ref=f8e142]:
+            - generic [ref=f8e143]:
+              - img "Group selfie adjusting the frame, expanding and zooming in with Centre Stage for photos feature." [ref=f8e145]
+              - paragraph [ref=f8e148]: New Center Stage front camera. Flexible ways to frame your shot. Smarter group selfies. And so much more.
+          - listitem [ref=f8e149]:
+            - generic [ref=f8e150]:
+              - img "iPhone 17, rear exterior, rounded corners, Dual Fusion Camera System in top left corner, white color, front exterior, Dynamic Island, rounded corners" [ref=f8e156]
+              - paragraph [ref=f8e158]: 48MP Dual Fusion camera system. Super-stunning shots up close and far away.
+          - listitem [ref=f8e159]:
+            - generic [ref=f8e160]:
+              - img "iPhone 17 devices in different colors, screens showing various apps" [ref=f8e163]
+              - paragraph [ref=f8e165]:
+                - text: A19 chip. All-day battery life.
+                - superscript [ref=f8e166]:
+                  - link "Footnote 2" [ref=f8e167] [cursor=pointer]:
+                    - /url: "#footnote-2"
+                    - text: "2"
+                - text: Powers everything you love about iPhone.
+          - listitem [ref=f8e168]:
+            - generic [ref=f8e169]:
+              - 'img "iPhone 17 devices, front exterior, colors: mist blue, lavender, sage, iOS features - Background with messages, Liquid Glass showing the Lock Screen and Home Screen with various apps displayed" [ref=f8e175]'
+              - paragraph [ref=f8e177]: iOS 27. Thoughtfully refined. Even more delightful.
+          - listitem [ref=f8e178]:
+            - generic [ref=f8e179]:
+              - img "A hand holds an iPhone 17, demonstrating the Apple Intelligence Live Translation feature" [ref=f8e182]
+              - paragraph [ref=f8e184]:
+                - text: Apple Intelligence. Effortlessly helpful features — from image creation to Live Translation.
+                - superscript [ref=f8e185]:
+                  - link "Footnote 3" [ref=f8e186] [cursor=pointer]:
+                    - /url: "#footnote-3"
+                    - text: "3"
+                - text: ","
+                - superscript [ref=f8e187]:
+                  - link "Footnote 4" [ref=f8e188] [cursor=pointer]:
+                    - /url: "#footnote-4"
+                    - text: "4"
+                - generic [ref=f8e189]: Available in selected languages.
+    - generic [ref=f8e190]:
+      - generic [ref=f8e191]:
+        - generic [ref=f8e192]:
+          - heading "Design." [level=2] [ref=f8e193]
+          - paragraph [ref=f8e194]:
+            - generic [ref=f8e195]: Even more delightful.Even more durable.
+          - paragraph [ref=f8e196]:
+            - text: Meet the new iPhone 17. Designed with contoured edges, thinner borders and durable materials like Ceramic Shield 2 on the front, it
+            - strong [ref=f8e197]: looks — and stays — beautiful
+            - text: . You can see and do more of everything you love on a 15.93 cm (6.3″) Super Retina XDR display.
+            - superscript [ref=f8e198]:
+              - link "Footnote 5" [ref=f8e199] [cursor=pointer]:
+                - /url: "#footnote-5"
+                - text: "5"
+            - text: And enjoy
+            - strong [ref=f8e200]: smoother scrolling and more immersive gaming with ProMotion
+            - text: ", with an adaptive refresh rate up to 120Hz. Take it for a spin."
+        - generic: 
+      - region "product viewer" [ref=f8e201]:
+        - progressbar [ref=f8e210]
+        - generic:
+          - img "iPhone 17, front exterior, Lavender colour, Dynamic Island"
+          - generic [aria-hidden]:
+            - list:
+              - listitem:
+                - button:
+                  - generic:
+                    - generic [aria-hidden]: Lavender
+                    - generic: Colours
+                - generic [aria-hidden]:
+                  - generic:
+                    - generic:
+                      - paragraph:
+                        - strong: Colours.
+                        - text: Choose from five gorgeous finishes. iPhone 17 shown in Lavender.
+                      - group:
+                        - generic: Colours.
+                        - list:
+                          - listitem:
+                            - radio [checked]
+                            - generic [aria-hidden]:
+                              - generic: Lavender
+                          - listitem:
+                            - radio
+                            - generic [aria-hidden]:
+                              - generic: Sage
+                          - listitem:
+                            - radio
+                            - generic [aria-hidden]:
+                              - generic: Mist Blue
+                          - listitem:
+                            - radio
+                            - generic [aria-hidden]:
+                              - generic: White
+                          - listitem:
+                            - radio
+                            - generic [aria-hidden]:
+                              - generic: Black
+              - listitem:
+                - button:
+                  - generic: Display
+                - generic [aria-hidden]:
+                  - generic:
+                    - generic:
+                      - paragraph:
+                        - strong: Display.
+                        - text: 15.93 cm (6.3″) Super Retina XDR display
+                        - superscript:
+                          - link:
+                            - /url: "#footnote-5"
+                            - text: "5"
+                        - text: — our best ever. 3,000 nits peak brightness. ProMotion up to 120Hz. 33% fewer reflections.
+              - listitem:
+                - button:
+                  - generic: Ceramic Shield 2 front
+                - generic [aria-hidden]:
+                  - generic:
+                    - generic:
+                      - paragraph:
+                        - strong: Ceramic Shield 2 front.
+                        - text: Tougher than any smartphone glass with 3x better scratch resistance.
+                        - superscript:
+                          - link:
+                            - /url: "#footnote-1"
+                            - text: "1"
+              - listitem:
+                - button:
+                  - generic: Camera Control
+                - generic [aria-hidden]:
+                  - generic:
+                    - generic:
+                      - paragraph:
+                        - strong: Camera Control.
+                        - text: Instantly take a photo, record video, adjust settings and more. So you never miss a moment.
+              - listitem:
+                - button:
+                  - generic: Action button
+                - generic [aria-hidden]:
+                  - generic:
+                    - generic:
+                      - paragraph:
+                        - strong: Action button.
+                        - text: A customisable fast track to your favourite feature. Long press to launch the action you want — Silent mode, Translation, Shortcuts and more.
+              - listitem:
+                - button:
+                  - generic: Dynamic Island
+                - generic [aria-hidden]:
+                  - generic:
+                    - generic:
+                      - paragraph:
+                        - strong: Dynamic Island.
+                        - text: Bubbles up Live Activities and alerts.
+          - generic:
+            - button "Close"
+    - generic [ref=f8e215]:
+      - generic [ref=f8e217]:
+        - generic [ref=f8e219]:
+          - generic [ref=f8e220]:
+            - generic [ref=f8e221]:
+              - heading "Cameras." [level=2] [ref=f8e222]
+              - paragraph [ref=f8e223]:
+                - generic [ref=f8e224]: 18MP Center Stage front camera. It’s a total frame changer.
+            - generic [ref=f8e225]:
+              - text: The new front camera gives you flexible ways to frame your photos and videos — and so much more. Tap to expand the field of view and rotate from portrait to landscape
+              - strong [ref=f8e226]: without moving your iPhone
+              - text: . And when friends join the shot, the field of view expands so you get more friendsies in your selfies.
+          - img "iPhone 17 front exterior with Dual Fusion Camera System top centre, rear exterior, lavender colour, Fusion camera in top left corner, both iPhone devices spin and rear phone slides away leaving iPhone 17 front" [ref=f8e227]
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - tablist:
+                        - tab "Centre Stage for photos" [selected]:
+                          - generic: Centre Stagefor photos
+                        - tab "Dual Capture video" [selected]:
+                          - generic: Dual Capturevideo
+                        - tab "Ultra-stabilised video" [selected]:
+                          - generic: Ultra-stabilisedvideo
+                        - tab "Centre Stage for video calls" [selected]:
+                          - generic: Centre Stagefor video calls
+                    - generic:
+                      - button "Previous item"
+                      - button "Next item"
+              - generic:
+                - tabpanel "Centre Stage for photos":
+                  - generic:
+                    - img "iPhone 17 front screen showing group selfie in Center stage for photos feature"
+                  - generic:
+                    - generic:
+                      - paragraph: An all-new square sensor enables zoom and rotate options, for more flexible ways to frame selfies and videos. And it gets everyone in a group shot — automatically.
+                - tabpanel "Dual Capture video":
+                  - generic:
+                    - img "iPhone 17 screen using front and rear camera dual capture video of young girl running while man watches"
+                  - generic:
+                    - generic:
+                      - paragraph: Record yourself and the world around you with simultaneous front and rear video capture.
+                - tabpanel "Ultra-stabilised video":
+                  - generic:
+                    - img "iPhone 17 screen demonstrating stabilized video recording as man carries young girl on his shoulders"
+                  - generic:
+                    - generic:
+                      - paragraph: Capture stunningly smooth 4K 60 fps video in Dolby Vision, even when you’re in action.
+                - tabpanel "Centre Stage for video calls":
+                  - generic:
+                    - generic:
+                      - img "iPhone 17 front screen showing Center stage for video calls feature as two friends talk"
+                  - generic:
+                    - generic:
+                      - paragraph:
+                        - text: Artificial intelligence automatically adjusts the frame, so you’re front and centre for virtual meetings and FaceTime calls.
+                        - superscript:
+                          - link "Footnote 6":
+                            - /url: "#footnote-6"
+                            - text: "6"
+      - generic [ref=f8e234]:
+        - generic [ref=f8e238]:
+          - generic [ref=f8e241]:
+            - heading "All 48MP rear cameras. An evolution in resolution." [level=3] [ref=f8e242]
+            - paragraph [ref=f8e244]:
+              - text: iPhone 17 has a 48MP Fusion Main camera with a 2x optical-quality telephoto and a
+              - strong [ref=f8e245]: 48MP Fusion Ultra Wide camera with 4x the resolution
+              - text: of the Ultra Wide camera on iPhone 16. And now Ultra Wide photos are 24MP by default, the perfect file size for high‑quality storing and sharing. So you’ll get stunning, super-high-resolution shots — up close or far away, indoors and out, in conditions that go from bright to low light. And at 256GB, it has
+              - strong [ref=f8e246]: double the starting storage
+              - text: of the previous model.
+              - superscript [ref=f8e247]:
+                - link "Footnote 7" [ref=f8e248] [cursor=pointer]:
+                  - /url: "#footnote-7"
+                  - text: "7"
+              - text: So you can capture to your heart’s content — and beyond.
+          - 'img "Five iPhone 17 devices, rear exterior, top left corner, Dual Fusion Camera System, colours: black, white, sage, mist blue, lavender" [ref=f8e251]'
+        - generic [ref=f8e253]:
+          - heading "Smile. Snap. Share. Repeat." [level=3] [ref=f8e255]
+          - list "Camera Photo Gallery" [ref=f8e259]:
+            - listitem [ref=f8e260]:
+              - generic [ref=f8e261]:
+                - heading "2x Telephoto." [level=4] [ref=f8e262]
+                - paragraph [ref=f8e263]:
+                  - strong [ref=f8e264]: Close in or zoom out on your subjects with exceptional detail.
+              - img "Picture of a woman with 2x Telephoto camera feature" [ref=f8e268]
+            - listitem [ref=f8e269]:
+              - generic [ref=f8e270]:
+                - heading "Clean Up." [level=4] [ref=f8e271]
+                - paragraph [ref=f8e272]:
+                  - strong [ref=f8e273]:
+                    - text: Remove unwanted objects, people and background distractions from your photos.
+                    - superscript [ref=f8e274]:
+                      - link "Footnote 8" [ref=f8e275] [cursor=pointer]:
+                        - /url: "#footnote-8"
+                        - text: "8"
+                - paragraph [ref=f8e276]: Usage limits may apply.
+              - img "Apple Intelligence Clean Up tool highlighting a background object in a picture" [ref=f8e280]
+            - listitem [ref=f8e281]:
+              - generic [ref=f8e282]:
+                - heading "Low-light and Night mode photography." [level=4] [ref=f8e283]
+                - paragraph [ref=f8e284]:
+                  - strong [ref=f8e285]: Capture sharper, more detailed and brighter images with natural colours and reduced noise, even when it’s dark.
+              - img "Picture of a person taken with low-light camera feature" [ref=f8e289]
+            - listitem [ref=f8e290]:
+              - generic [ref=f8e291]:
+                - heading "Latest‑generation Photographic Styles." [level=4] [ref=f8e292]
+                - paragraph [ref=f8e293]:
+                  - strong [ref=f8e294]: Choose from different preset styles, including the new Bright option, to customise the tone, colour and look of your photos.
+              - img "Picture of a person taken with Photographic Styles camera feature" [ref=f8e298]
+            - listitem [ref=f8e299]:
+              - generic [ref=f8e300]:
+                - heading "Macro." [level=4] [ref=f8e301]
+                - paragraph [ref=f8e302]:
+                  - strong [ref=f8e303]: Take compelling close-ups and capture sharp details with incredible clarity.
+              - img "Picture of a dandelion taken with Macro camera feature" [ref=f8e307]
+            - listitem [ref=f8e308]:
+              - generic [ref=f8e309]:
+                - heading "Pro-level videos." [level=4] [ref=f8e310]
+                - paragraph [ref=f8e311]:
+                  - strong [ref=f8e312]: Record up to 4K 60 fps videos or enable Cinematic mode for theatre-quality results. And Audio Mix lets you adjust the way voices sound in your videos.
+              - img "iPhone 17, front exterior, video with Audio Mix feature in use child playing at a table with balloons" [ref=f8e316]
+    - generic [ref=f8e317]:
+      - generic [ref=f8e319]:
+        - heading [level=2] [ref=f8e320]:
+          - text: A19 chip. All‑day battery life.
+          - superscript [ref=f8e321]:
+            - link "Footnote 2" [ref=f8e322] [cursor=pointer]:
+              - /url: "#footnote-2"
+              - text: "2"
+        - paragraph [ref=f8e323]:
+          - generic [ref=f8e324]: Power player. Energy expert.
+      - img "iPhone 17 devices spinning end over end, stopping on screens showing iPhone features" [ref=f8e329]
+      - generic [ref=f8e330]:
+        - generic [ref=f8e332]:
+          - generic [ref=f8e333]:
+            - text: The A19 chip
+            - strong [ref=f8e334]: powers everything you do on iPhone
+            - text: ", including Apple Intelligence features like Live Translation and Image Playground, and ProMotion for playing advanced AAA games. And with"
+            - strong [ref=f8e335]: all-day battery life
+            - text: ", you can work, watch and wander with no worries. If you need a quick top-up, just"
+            - strong [ref=f8e336]: 10 minutes of charge gives you up to 8 hours of video playback
+            - text: with a high-wattage adapter.
+            - superscript [ref=f8e337]:
+              - link "Footnote 9" [ref=f8e338] [cursor=pointer]:
+                - /url: "#footnote-9"
+                - text: "9"
+          - paragraph [ref=f8e340]:
+            - generic [ref=f8e341]: Up to
+            - generic [ref=f8e342]: 50% charge in 20 minutes
+            - generic [ref=f8e343]:
+              - text: with a 40W power adapter or higher
+              - superscript [ref=f8e344]:
+                - link "Footnote 10" [ref=f8e345] [cursor=pointer]:
+                  - /url: "#footnote-10"
+                  - text: "10"
+        - generic [ref=f8e347]:
+          - generic [ref=f8e348]:
+            - generic [ref=f8e349]:
+              - text: Compare with
+              - generic [ref=f8e350]: iPhone 17
+            - generic [ref=f8e351]:
+              - combobox "Compare with iPhone 17" [ref=f8e352] [cursor=pointer]:
+                - tab "iPhone 13" [selected]
+                - tab "iPhone 13 mini"
+                - tab "iPhone 14"
+                - tab "iPhone 14 Plus"
+                - tab "iPhone 15"
+                - tab "iPhone 15 Plus"
+              - generic [aria-hidden]: 
+          - generic [ref=f8e354]:
+            - paragraph [ref=f8e356]:
+              - generic [ref=f8e357]: Up to
+              - generic [ref=f8e358]: 50% faster
+              - generic [ref=f8e359]: CPU
+            - paragraph [ref=f8e361]:
+              - generic [ref=f8e362]: Up to
+              - generic [ref=f8e363]: 2.1x faster
+              - generic [ref=f8e364]: 5‑core GPU
+            - paragraph [ref=f8e366]:
+              - generic [ref=f8e367]: Up to
+              - generic [ref=f8e368]: 11 more hours
+              - generic [ref=f8e369]:
+                - text: video playback
+                - superscript [ref=f8e370]:
+                  - link "Footnote 2" [ref=f8e371] [cursor=pointer]:
+                    - /url: "#footnote-2"
+                    - text: "2"
+    - generic [ref=f8e372]:
+      - generic [ref=f8e374]:
+        - heading "All in the family." [level=2] [ref=f8e375]
+        - paragraph [ref=f8e376]:
+          - generic [ref=f8e377]: All the must‑haves. All on iPhone.
+        - img "Three iPhone 17 devices. Each displays either Find My, a lock screen, or Genmoji" [ref=f8e378]
+        - paragraph [ref=f8e382]:
+          - text: The latest iPhone models come with tons to love. Helpful Apple Intelligence features such as Visual Intelligence and Writing Tools to make your every day easier.
+          - superscript [ref=f8e383]:
+            - link "Footnote 11" [ref=f8e384] [cursor=pointer]:
+              - /url: "#footnote-11"
+              - text: "11"
+          - text: Fast, secure connections with
+          - strong [ref=f8e385]:
+            - text: Wi-Fi 7
+            - superscript [ref=f8e386]:
+              - link "Footnote 12" [ref=f8e387] [cursor=pointer]:
+                - /url: "#footnote-12"
+                - text: "12"
+            - text: ", Bluetooth 6, 5G connectivity"
+            - superscript [ref=f8e388]:
+              - link "Footnote 13" [ref=f8e389] [cursor=pointer]:
+                - /url: "#footnote-13"
+                - text: "13"
+            - text: and eSIM.
+            - superscript [ref=f8e390]:
+              - link "Footnote 14" [ref=f8e391] [cursor=pointer]:
+                - /url: "#footnote-14"
+                - text: "14"
+      - generic [ref=f8e393]:
+        - generic [ref=f8e395]:
+          - heading "Siri AI. Your AI assistant. More personal. More powerful." [level=2] [ref=f8e396]
+          - paragraph [ref=f8e397]:
+            - text: Siri AI is available in English.
+            - superscript [ref=f8e398]:
+              - link "Footnote 3" [ref=f8e399] [cursor=pointer]:
+                - /url: "#footnote-3"
+                - text: "3"
+            - text: Usage limits may apply.
+          - list [ref=f8e401]:
+            - listitem [ref=f8e402]:
+              - link "Learn more about Siri AI" [ref=f8e403] [cursor=pointer]:
+                - /url: /in/apple-intelligence/
+                - text: Learn more about Siri AI
+                - generic [aria-hidden] [ref=f8e404]: 
+        - list "Siri AI Gallery" [ref=f8e408]:
+          - listitem [ref=f8e409]:
+            - generic [ref=f8e410]:
+              - heading "Just ask Siri AI." [level=3] [ref=f8e411]
+              - paragraph [ref=f8e412]: Powered by Apple Intelligence, Siri AI is your conversational AI assistant with entirely new capabilities on iPhone. Ask open-ended questions, brainstorm ideas for work or creative projects on the go and engage in natural, back-and-forth conversations.
+            - img "Top third of iPhone 17 showing Siri AI dialogue bubble" [ref=f8e416]
+          - listitem [ref=f8e417]:
+            - generic [ref=f8e418]:
+              - heading "Personal context." [level=3] [ref=f8e419]
+              - paragraph [ref=f8e420]: Siri AI can find relevant answers to what you’re looking for just by asking. Search for a photo from years ago, easily locate an email buried in your inbox or pull up a note you saved on your iPhone.
+            - 'img "Collage of photos from a trip, featuring multiple individuals in various settings. Overlay text reads: Show me photos from the last time I went to Spain" [ref=f8e424]'
+          - listitem [ref=f8e425]:
+            - generic [ref=f8e426]:
+              - heading "App actions." [level=3] [ref=f8e427]
+              - paragraph [ref=f8e428]: Siri AI can take actions in apps like Messages, Music, Reminders and more based on what you’re doing in the moment. Quickly edit a message you just sent or add a song you hear in the car to your workout playlist.
+            - img "Screen with requests for Siri AI to take action in apps, including Take a selfie, Create a reminder, Call Vicki, Create a new event, Send an email, Resume my podcast, Create a note, Add photo to album" [ref=f8e432]
+          - listitem [ref=f8e433]:
+            - generic [ref=f8e434]:
+              - heading "World knowledge." [level=3] [ref=f8e435]
+              - paragraph [ref=f8e436]: Ask about virtually any topic that’s on your mind, from important facts to recipes and travel recommendations. Siri AI can reference information online to give you detailed, up-to-date insights.
+            - img "Screen with starry night sky and overlay of text of query to Siri AI, Siri, why do stars twinkle in the sky?" [ref=f8e440]
+          - listitem [ref=f8e441]:
+            - generic [ref=f8e442]:
+              - heading "Siri app." [level=3] [ref=f8e443]
+              - paragraph [ref=f8e444]: A dedicated app brings together all your conversations in one place, so you can ask a question on your iPhone and pick up where you left off on your iPad. You can also pin conversations for easy access or start a new one.
+            - img "iPhone 17, screen shows Siri app displaying Siri AI conversations about healthy thirty-minute recipes, Mexico City largest park, social media launch email, history of motion pictures, and chanterelle mushrooms" [ref=f8e448]
+          - listitem [ref=f8e449]:
+            - generic [ref=f8e450]:
+              - heading "Siri mode in Camera." [level=3] [ref=f8e451]
+              - paragraph [ref=f8e452]: Siri mode and Visual Intelligence let you search, ask questions and take action based on what’s around you with just a tap.
+            - img "Siri mode in Camera interface, showing nutrition facts about a food item identified with Visual Intelligence, screen shows detailed information about chicken phở, including common ingredients and nutrition information" [ref=f8e456]
+          - listitem [ref=f8e457]:
+            - generic [ref=f8e458]:
+              - heading "Customise Siri." [level=3] [ref=f8e459]
+              - paragraph [ref=f8e460]:
+                - text: Pick a voice, then customise expressivity and pace until it clicks for you.
+                - superscript [ref=f8e461]:
+                  - link "Footnote 15" [ref=f8e462] [cursor=pointer]:
+                    - /url: "#footnote-15"
+                    - text: "15"
+            - 'img "Characteristics of voice written against a black background, text reads: Pitch, speed, tone, accent" [ref=f8e466]'
+            - paragraph [ref=f8e468]: Available in English.
+          - listitem [ref=f8e469]:
+            - generic [ref=f8e470]:
+              - heading "Write with Siri." [level=3] [ref=f8e471]
+              - paragraph [ref=f8e472]: Siri AI can now generate a draft from scratch or provide feedback on what you’ve written. Just describe what you need in your own words. And in Messages and Mail, Siri AI can match your writing style, punctuation and tone.
+            - img "iPhone 17 showing detailed typed prompt for Write with Siri to create a draft" [ref=f8e476]
+      - generic [ref=f8e478]:
+        - generic [ref=f8e480]:
+          - heading "iOS and Apple Intelligence. Helpful in all the right places." [level=2] [ref=f8e481]
+          - list [ref=f8e483]:
+            - listitem [ref=f8e484]:
+              - link "Learn more about iOS and Apple Intelligence" [ref=f8e485] [cursor=pointer]:
+                - /url: /in/os/ios/
+                - generic [aria-hidden] [ref=f8e487]: 
+        - list "iOS and Apple Intelligence Gallery" [ref=f8e491]:
+          - listitem [ref=f8e492]:
+            - generic [ref=f8e493]:
+              - heading "Call Context." [level=3] [ref=f8e494]
+              - paragraph [ref=f8e495]: Call Context can proactively surface relevant information from across your apps when you’re calling a business — like a confirmation code from Mail when you call an airline.
+            - img "iPhone 17, displaying Call Context feature powered by Apple Intelligence. Screen shows airline confirmation details while on a call" [ref=f8e499]
+          - listitem [ref=f8e500]:
+            - generic [ref=f8e501]:
+              - heading "Child safety features." [level=3] [ref=f8e502]
+              - paragraph [ref=f8e503]: New and expanded child safety features help make it easier for parents and guardians to keep kids safe online.
+            - img "Screen showing text message with cyberpetsgame.net screengrab, Decline and Approve buttons under graphic, message text, Dad, can I please check this out, all my friends are on it already" [ref=f8e507]
+          - listitem [ref=f8e508]:
+            - generic [ref=f8e509]:
+              - heading "Clean Up." [level=3] [ref=f8e510]
+              - paragraph [ref=f8e511]: Remove even larger objects with higher quality infill, and blend your background seamlessly so your photos look their best.
+              - paragraph [ref=f8e512]: Usage limits may apply.
+            - img "A picture of a person leaning against a wall. Clean Up removes a traffic cone from the final image" [ref=f8e516]
+          - listitem [ref=f8e517]:
+            - generic [ref=f8e518]:
+              - heading "Image Playground." [level=3] [ref=f8e519]
+              - paragraph [ref=f8e520]: Create unique, high-quality images in just about any style, including photorealistic. Modify and transform your images with just a description or using touch for endless possibilities.
+              - paragraph [ref=f8e521]: Usage limits may apply.
+            - img "Gallery of images in a range of styles created with Image Playground" [ref=f8e525]
+          - listitem [ref=f8e526]:
+            - generic [ref=f8e527]:
+              - heading "Suggestions." [level=3] [ref=f8e528]
+              - paragraph [ref=f8e529]: Messages and Mail offer suggestions to help you take quick actions based on context from your conversation — add a calendar event or search for a photo with just a tap.
+            - 'img "A received iMessage with two suggested action buttons below, text reads: Add to Reminders and Add to Notes" [ref=f8e533]'
+            - paragraph [ref=f8e535]: Available in English.
+          - listitem [ref=f8e536]:
+            - generic [ref=f8e537]:
+              - heading "Safari tabs." [level=3] [ref=f8e538]
+              - paragraph [ref=f8e539]: Now your tabs can be automatically grouped into topics, so related pages are easier to find. Safari Notify Me monitors pages for changes — for example, a price change or restock — and alerts you when it’s time to act. And you can create an extension that personalises website content and formatting or automates common Safari actions.
+            - img "iPhone Safari browser, displaying the Filter menu with categories like Writing Resources, Activewear, Jazz Community, Coffee, and Book Festival, with Automatically Organize option selected" [ref=f8e543]
+          - listitem [ref=f8e544]:
+            - generic [ref=f8e545]:
+              - heading "Shortcuts." [level=3] [ref=f8e546]
+              - paragraph [ref=f8e547]: Automate daily tasks with a simple description. Just describe what you need, and Shortcuts creates an automation that connects actions across apps.
+              - paragraph [ref=f8e548]: Usage limits may apply.
+            - 'img "Screen displays Apple Intelligence query and response from user about Shortcut intention, text reads: What do you want your shortcut to do? Reply, When I''m leaving work message Pedro I''m on my way with my ETA" [ref=f8e552]'
+      - generic [ref=f8e554]:
+        - heading "Helpful features. Just in case." [level=2] [ref=f8e557]: Helpful features.Just in case.
+        - list "Connectivity Gallery" [ref=f8e561]:
+          - listitem [ref=f8e562]:
+            - generic [ref=f8e563]:
+              - heading "eSIM." [level=3] [ref=f8e564]
+              - paragraph [ref=f8e565]:
+                - strong [ref=f8e566]:
+                  - text: A built-in eSIM provides seamless connectivity, flexibility, convenience and better security — perfect for travel.
+                  - superscript [ref=f8e567]:
+                    - link "Footnote 14" [ref=f8e568] [cursor=pointer]:
+                      - /url: "#footnote-14"
+                      - text: "14"
+            - img "iPhone 17, front exterior, using the Set Up Cellular feature to easily transfer a phone number with eSIM" [ref=f8e572]
+            - link "Learn more about eSIM" [ref=f8e574] [cursor=pointer]:
+              - /url: https://support.apple.com/en-in/118669
+              - strong [ref=f8e576]: Learn more about eSIM
+              - generic [aria-hidden] [ref=f8e577]: 
+          - listitem [ref=f8e578]:
+            - generic [ref=f8e579]:
+              - heading "Crash Detection." [level=3] [ref=f8e580]
+              - paragraph [ref=f8e581]:
+                - strong [ref=f8e582]:
+                  - text: Hardware sensors and advanced motion algorithms can detect a severe car crash and call for help if you can’t.
+                  - superscript [ref=f8e583]:
+                    - link "Footnote 16" [ref=f8e584] [cursor=pointer]:
+                      - /url: "#footnote-16"
+                      - text: "16"
+            - img "iPhone 17, front exterior, rounded corners, crash detection feature in use" [ref=f8e588]
+          - listitem [ref=f8e589]:
+            - generic [ref=f8e590]:
+              - heading "Find My." [level=3] [ref=f8e591]
+              - paragraph [ref=f8e592]:
+                - strong [ref=f8e593]: Track items with AirTag, securely share your location with friends and family, and find your devices — even if they’re offline.
+            - img "Find My via satellite feature in use, showing a person's location on a mountain" [ref=f8e597]
+    - generic [ref=f8e601]:
+      - generic [ref=f8e603]:
+        - heading "Worth the upgrade? See for yourself." [level=2] [ref=f8e604]: Worth the upgrade?See for yourself.
+        - generic [ref=f8e606]:
+          - generic [ref=f8e607]:
+            - text: Select an iPhone to
+            - generic [ref=f8e608]: "compare to iPhone 17:"
+          - generic [ref=f8e609]:
+            - combobox "Select an iPhone to compare to iPhone 17:" [ref=f8e610] [cursor=pointer]:
+              - option "iPhone 13" [selected]
+              - option "iPhone 13 mini"
+              - option "iPhone 14"
+              - option "iPhone 14 Plus"
+              - option "iPhone 15"
+              - option "iPhone 15 Plus"
+            - generic [aria-hidden]: 
+        - paragraph [ref=f8e611]:
+          - text: A few ways
+          - strong [ref=f8e612]: iPhone 17
+          - text: gives you more.
+        - list "iPhone 17 features" [ref=f8e615]:
+          - listitem [ref=f8e616]:
+            - paragraph [ref=f8e617]: 48MP Dual Fusion camera system
+            - img "iPhone 17, back exterior, sage colour, top left corner, Dual Fusion Camera System" [ref=f8e619]
+          - listitem [ref=f8e620]:
+            - paragraph [ref=f8e621]: 18MP Center Stage front camera
+            - img "iPhone 17 front screen showing group selfie in Center stage for photos feature" [ref=f8e623]
+          - listitem [ref=f8e624]:
+            - paragraph [ref=f8e625]:
+              - text: 15.93 cm (6.3″) display with ProMotion up to 120Hz
+              - superscript [ref=f8e626]:
+                - link "Footnote 5" [ref=f8e627] [cursor=pointer]:
+                  - /url: "#footnote-5"
+                  - text: "5"
+            - img "iPhone 17, front exterior, mist blue color, Home Screen with various apps displayed" [ref=f8e629]
+          - listitem [ref=f8e630]:
+            - paragraph [ref=f8e631]:
+              - text: Ceramic Shield 2 3x better scratch resistance
+              - superscript [ref=f8e632]:
+                - link "Footnote 1" [ref=f8e633] [cursor=pointer]:
+                  - /url: "#footnote-1"
+                  - text: "1"
+            - generic [ref=f8e634]:
+              - img "Partial view of iPhone 17 with Ceramic Shield 2"
+          - listitem [ref=f8e635]:
+            - paragraph [ref=f8e636]:
+              - generic [ref=f8e637]: Up to
+              - generic [ref=f8e638]:
+                - text: 11 more
+                - generic [ref=f8e639]:
+                  - generic [ref=f8e640]: hours
+                  - generic [ref=f8e641]: battery
+              - generic [ref=f8e643]:
+                - text: video playback
+                - superscript [ref=f8e644]:
+                  - link "Footnote 2" [ref=f8e645] [cursor=pointer]:
+                    - /url: "#footnote-2"
+                    - text: "2"
+          - listitem [ref=f8e646]:
+            - paragraph [ref=f8e647]:
+              - generic [ref=f8e648]: Up to
+              - generic [ref=f8e649]: 2.1x faster
+              - generic [ref=f8e650]: GPU performance
+      - generic [ref=f8e652]:
+        - heading [level=3] [ref=f8e653]:
+          - img "Apple Trade In" [ref=f8e655]
+        - paragraph [ref=f8e656]: Get credit towards a new iPhone when you trade in an eligible device.
+        - link "Find your trade‑in value" [ref=f8e657] [cursor=pointer]:
+          - /url: /in/shop/goto/trade_in
+          - text: Find your trade‑in value
+          - generic [ref=f8e658]: 
+    - generic [ref=f8e660]:
+      - generic [ref=f8e661]:
+        - heading "Accessories." [level=2] [ref=f8e662]
+        - generic [ref=f8e663]:
+          - paragraph [ref=f8e665]:
+            - generic [ref=f8e666]: Snap it on. Show it off.
+          - link "Shop iPhone accessories" [ref=f8e668] [cursor=pointer]:
+            - /url: /in/shop/goto/iphone/accessories
+            - text: Shop iPhone accessories
+            - generic [ref=f8e669]: 
+      - list "iPhone accessories" [ref=f8e670]:
+        - listitem [ref=f8e671]:
+          - img "iPhone 17, back exterior, green case, green CrossBody strap attached" [ref=f8e675]
+          - generic [ref=f8e676]:
+            - heading "Get carried away." [level=3] [ref=f8e677]
+            - paragraph [ref=f8e678]: Pair the new Crossbody Strap with Apple Silicone Cases and wear your iPhone everywhere you go, hands-free.
+        - listitem [ref=f8e679]:
+          - img "iPhone 17, back exterior with silicone case in Bright Guava, Dual Fusion Camera System in top left corner, Apple logo centred" [ref=f8e683]
+          - generic [ref=f8e684]:
+            - heading "Deck it out." [level=3] [ref=f8e685]
+            - paragraph [ref=f8e686]: Protect your iPhone by snapping on a Silicone Case with MagSafe in a beautiful colour.
+        - listitem [ref=f8e687]:
+          - img "iPhone 17, back exterior, Clear case with MagSafe, Dual Fusion Camera System top left corner" [ref=f8e691]
+          - generic [ref=f8e692]:
+            - heading "Show your true colours." [level=3] [ref=f8e693]
+            - paragraph [ref=f8e694]: Pop on a Clear Case with MagSafe and let the gorgeous colour of your iPhone shine through.
+    - generic [ref=f8e695]:
+      - generic [ref=f8e697]:
+        - heading "Why Apple is the best place to buy iPhone." [level=2] [ref=f8e698]: Why Apple is the bestplace to buy iPhone.
+        - list [ref=f8e700]:
+          - listitem [ref=f8e701]:
+            - link "Shop iPhone" [ref=f8e702] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone
+              - text: Shop iPhone
+              - generic [aria-hidden] [ref=f8e703]: 
+      - list "Why Apple is the best place to buy iPhone." [ref=f8e707]:
+        - listitem [ref=f8e708]:
+          - generic [ref=f8e709]:
+            - generic:
+              - generic:
+                - heading "Apple Trade In" [level=3]
+                - generic:
+                  - paragraph: Save on a new iPhone with a trade‑in.
+                  - paragraph:
+                    - generic:
+                      - text: Get credit towards your next iPhone when you trade in an eligible device.
+                      - link "Footnote ** symbol" [ref=f8e710] [cursor=pointer]:
+                        - /url: "#footnote-**"
+                        - text: "**"
+              - figure:
+                - generic:
+                  - img "Hands exchanging trade-in iPhone 13 with Silicon cover, stickers on back exterior, for new iPhone 17 in the box."
+            - text: 
+            - button "Learn more about trade in" [ref=f8e711] [cursor=pointer]
+        - listitem [ref=f8e716]:
+          - generic [ref=f8e717]:
+            - generic:
+              - generic:
+                - heading "Ways to Buy" [level=3]
+                - generic:
+                  - paragraph: Monthly payment options are available.
+                  - paragraph: Choose the easy way to finance with convenient monthly payment options.
+              - figure:
+                - generic:
+                  - img "A generic credit or debit card with a partially hidden card number on the bottom left and contactless payment symbol on the top right."
+            - text: 
+            - button "Learn more about Apple Card Monthly Installments" [ref=f8e718] [cursor=pointer]
+        - listitem [ref=f8e723]:
+          - generic [ref=f8e724]:
+            - generic:
+              - generic:
+                - heading "Personal Setup" [level=3]
+                - generic:
+                  - paragraph: Meet your new iPhone with Personal Setup.
+                  - paragraph: Jump into online sessions with a Specialist to set up your iPhone and discover new features.
+              - figure:
+                - generic:
+                  - img "Apple devices and features, iCloud, iPhone with Face ID and charging cable, Camera, messaging, Messages."
+            - text: 
+            - button "Learn more about personal setup" [ref=f8e725] [cursor=pointer]
+        - listitem [ref=f8e730]:
+          - generic [ref=f8e731]:
+            - generic:
+              - generic:
+                - heading "Delivery and Pickup" [level=3]
+                - generic:
+                  - paragraph: Get flexible delivery and easy pickup.
+                  - paragraph: Get free delivery or pickup at your Apple Store.
+              - figure:
+                - generic:
+                  - img "Apple shopping bag in white color with Apple Logo near top"
+            - text: 
+            - button "Learn more about delivery and pickup" [ref=f8e732] [cursor=pointer]
+        - listitem [ref=f8e737]:
+          - generic [ref=f8e738]:
+            - generic:
+              - generic:
+                - heading "Guided Shopping" [level=3]
+                - generic:
+                  - paragraph: Shop live with a Specialist.
+                  - paragraph: Let us help you find what you need and answer all of your questions, one-to-one, at an Apple Store or online.
+              - figure:
+                - generic:
+                  - img "Smiling Apple Specialist with an approachable demeanor"
+            - text: 
+            - button "Read more about guided video shopping" [ref=f8e739] [cursor=pointer]
+        - listitem [ref=f8e744]:
+          - generic [ref=f8e745]:
+            - generic:
+              - generic:
+                - heading "Apple Store App" [level=3]
+                - generic:
+                  - paragraph: Explore a shopping experience designed around you.
+                  - paragraph: Use the app to get a more personal way to shop.
+              - figure:
+                - generic:
+                  - img "Apple Store App, shopping bag icon, blue"
+            - text: 
+            - button "Learn more about Apple Store App" [ref=f8e746] [cursor=pointer]
+    - text:       
+    - generic [ref=f8e752]:
+      - generic [ref=f8e753]:
+        - heading "Keep exploring iPhone." [level=2] [ref=f8e754]
+        - list [ref=f8e756]:
+          - listitem [ref=f8e757]:
+            - link "Explore all iPhone" [ref=f8e758] [cursor=pointer]:
+              - /url: /in/iphone/
+              - text: Explore all iPhone
+              - generic [aria-hidden] [ref=f8e759]: 
+      - list [ref=f8e763]:
+        - listitem [ref=f8e764]:
+          - heading "iPhone 17" [level=3] [ref=f8e765]:
+            - generic [ref=f8e766]:
+              - generic [ref=f8e767]: iPhone 17
+              - generic [aria-hidden] [ref=f8e768]: iPhone 17
+          - img "iPhone 17, back exterior, lavender colour, Dual Fusion camera system at top left, centred Apple logo, front exterior, lavender colour, Dynamic Island centred at top" [ref=f8e771]
+          - list "Available colours" [ref=f8e773]:
+            - listitem [ref=f8e774]:
+              - generic [ref=f8e775]: Lavender
+            - listitem [ref=f8e776]:
+              - generic [ref=f8e777]: Sage
+            - listitem [ref=f8e778]:
+              - generic [ref=f8e779]: Mist Blue
+            - listitem [ref=f8e780]:
+              - generic [ref=f8e781]: White
+            - listitem [ref=f8e782]:
+              - generic [ref=f8e783]: Black
+          - paragraph [ref=f8e784]: Powerful, durable and delightful.
+          - paragraph [ref=f8e785]:
+            - link "Footnote * symbol" [ref=f8e787] [cursor=pointer]:
+              - /url: "#footnote-*"
+              - text: "*"
+            - link "Footnote ‡ symbol" [ref=f8e790] [cursor=pointer]:
+              - /url: "#footnote-‡"
+              - text: ‡
+          - generic [ref=f8e791]:
+            - generic [ref=f8e793]:
+              - text: Currently viewing
+              - generic [ref=f8e794]: ", iPhone 17"
+            - link "Buy, iPhone 17" [ref=f8e795] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone/iphone_17
+              - text: Buy
+              - generic [aria-hidden] [ref=f8e796]: 
+          - generic [ref=f8e797]:
+            - generic [ref=f8e798]:
+              - paragraph [ref=f8e799]:
+                - text: 15.93 cm
+                - generic [ref=f8e800]: 15.93 cm (6.3″)
+              - paragraph [ref=f8e802]:
+                - text: (6.3″) Super Retina XDR display
+                - superscript [ref=f8e803]:
+                  - link "Footnote 5" [ref=f8e804] [cursor=pointer]:
+                    - /url: "#footnote-5"
+                    - text: "5"
+            - list [ref=f8e808]:
+              - listitem [ref=f8e809]:
+                - paragraph [ref=f8e810]: 48MP Dual Fusion camera system
+              - listitem [ref=f8e811]:
+                - paragraph [ref=f8e812]: 48MP Fusion Main
+              - listitem [ref=f8e813]:
+                - paragraph [ref=f8e814]: 48MP Fusion Ultra Wide
+            - list [ref=f8e818]:
+              - listitem [ref=f8e819]:
+                - paragraph [ref=f8e820]: A19 chip
+              - listitem [ref=f8e821]:
+                - paragraph [ref=f8e822]: 5-core GPU with Neural Accelerators
+            - generic [ref=f8e826]:
+              - paragraph [ref=f8e827]:
+                - text: Up to 30 hours video playback
+                - superscript [ref=f8e828]:
+                  - link "Footnote 2" [ref=f8e829] [cursor=pointer]:
+                    - /url: "#footnote-2"
+                    - text: "2"
+              - paragraph [ref=f8e830]
+            - list [ref=f8e834]:
+              - listitem [ref=f8e835]:
+                - paragraph [ref=f8e836]:
+                  - text: Apple Intelligence
+                  - superscript [ref=f8e837]:
+                    - link "Footnote 3" [ref=f8e838] [cursor=pointer]:
+                      - /url: "#footnote-3"
+                      - text: "3"
+              - listitem [ref=f8e839]:
+                - paragraph [ref=f8e840]:
+                  - text: Siri AI
+                  - superscript [ref=f8e841]:
+                    - link "Footnote 3" [ref=f8e842] [cursor=pointer]:
+                      - /url: "#footnote-3"
+                      - text: "3"
+        - listitem [ref=f8e843]:
+          - heading "iPhone Air" [level=3] [ref=f8e844]:
+            - generic [ref=f8e845]:
+              - generic [ref=f8e846]: iPhone Air
+              - generic [aria-hidden] [ref=f8e847]: iPhone Air
+          - link [ref=f8e848] [cursor=pointer]:
+            - /url: /in/iphone-air/
+            - img "iPhone Air, back exterior, Sky Blue colour, Fusion Camera System at top, centred Apple logo, front exterior, Sky Blue colour, Dynamic Island centred at top" [ref=f8e850]
+          - list "Available colours" [ref=f8e852]:
+            - listitem [ref=f8e853]:
+              - generic [ref=f8e854]: Sky Blue
+            - listitem [ref=f8e855]:
+              - generic [ref=f8e856]: Light Gold
+            - listitem [ref=f8e857]:
+              - generic [ref=f8e858]: Cloud White
+            - listitem [ref=f8e859]:
+              - generic [ref=f8e860]: Space Black
+          - paragraph [ref=f8e861]: Incredibly light and thin with pro performance.
+          - paragraph [ref=f8e862]:
+            - link "Footnote * symbol" [ref=f8e864] [cursor=pointer]:
+              - /url: "#footnote-*"
+              - text: "*"
+            - link "Footnote ‡ symbol" [ref=f8e867] [cursor=pointer]:
+              - /url: "#footnote-‡"
+              - text: ‡
+          - generic [ref=f8e868]:
+            - link "Learn more, iPhone Air" [ref=f8e869] [cursor=pointer]:
+              - /url: /in/iphone-air/
+              - text: Learn more
+            - link "Buy, iPhone Air" [ref=f8e870] [cursor=pointer]:
+              - /url: /in/shop/goto/buy_iphone/iphone_air
+              - text: Buy
+              - generic [aria-hidden] [ref=f8e871]: 
+          - generic [ref=f8e872]:
+            - generic [ref=f8e873]:
+              - paragraph [ref=f8e874]:
+                - text: 16.63 cm
+                - generic [ref=f8e875]: 16.63 cm (6.5″)
+              - paragraph [ref=f8e877]:
+                - text: (6.5″) Super Retina XDR display
+                - superscript [ref=f8e878]:
+                  - link "Footnote 5" [ref=f8e879] [cursor=pointer]:
+                    - /url: "#footnote-5"
+                    - text: "5"
+            - list [ref=f8e883]:
+              - listitem [ref=f8e884]:
+                - paragraph [ref=f8e885]: 48MP Fusion camera system
+              - listitem [ref=f8e886]:
+                - paragraph [ref=f8e887]: 48MP Fusion Main
+              - listitem [ref=f8e888]:
+                - paragraph [ref=f8e889]:
+                  - text: —
+                  - generic [ref=f8e890]: not applicable
+            - list [ref=f8e894]:
+              - listitem [ref=f8e895]:
+                - paragraph [ref=f8e896]: A19 Pro chip
+              - listitem [ref=f8e897]:
+                - paragraph [ref=f8e898]: 5-core GPU with Neural Accelerators
+            - paragraph [ref=f8e903]:
+              - text: Up to 27 hours video playback
+              - superscript [ref=f8e904]:
+                - link "Footnote 2" [ref=f8e905] [cursor=pointer]:
+                  - /url: "#footnote-2"
+                  - text: "2"
+            - list [ref=f8e909]:
+              - listitem [ref=f8e910]:
+                - paragraph [ref=f8e911]:
+                  - text: Apple Intelligence
+                  - superscript [ref=f8e912]:
+                    - link "Footnote 3" [ref=f8e913] [cursor=pointer]:
+                      - /url: "#footnote-3"
+                      - text: "3"
+              - listitem [ref=f8e914]:
+                - paragraph [ref=f8e915]:
+                  - text: Siri AI
+                  - superscript [ref=f8e916]:
+                    - link "Footnote 3" [ref=f8e917] [cursor=pointer]:
+                      - /url: "#footnote-3"
+                      - text: "3"
+      - link "Compare all iPhone models" [ref=f8e922] [cursor=pointer]:
+        - /url: /in/iphone/compare/
+    - generic [ref=f8e927]:
+      - generic [ref=f8e929]:
+        - heading "iPhone 17 and the environment." [level=2] [ref=f8e930]
+        - list [ref=f8e932]:
+          - listitem [ref=f8e933]:
+            - link "Learn more in our Product Environmental Report (PDF)" [ref=f8e934] [cursor=pointer]:
+              - /url: /in/environment/pdf/products/iphone/iPhone_17_PER_Sept2025.pdf
+              - text: Learn more in our Product Environmental Report (PDF)
+              - generic [aria-hidden] [ref=f8e935]: 
+      - generic "Environment gallery" [ref=f8e936]:
+        - list "iPhone 17 and the environment." [ref=f8e939]:
+          - listitem [ref=f8e940]:
+            - generic [ref=f8e941]:
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Made with 30% recycled material by weight." [level=3]:
+                      - text: Made with
+                      - strong:
+                        - strong: 30% recycled material
+                      - text: by weight.
+                    - generic:
+                      - paragraph
+              - text: 
+              - button "Learn more about Apple’s approach to recycled material" [ref=f8e942] [cursor=pointer]
+          - listitem [ref=f8e947]:
+            - generic [ref=f8e948]:
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Manufactured with 35% renewable electricity." [level=3]:
+                      - text: Manufactured with
+                      - strong:
+                        - strong: 35% renewable electricity
+                        - text: .
+                    - generic:
+                      - paragraph
+              - text: 
+              - button "Learn more about Apple’s approach to renewable electricity" [ref=f8e949] [cursor=pointer]
+          - listitem [ref=f8e954]:
+            - generic [ref=f8e955]:
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Ships in compact packaging for 35% more units per trip." [level=3]:
+                      - text: Ships in compact packaging for
+                      - strong:
+                        - strong: 35% more units
+                      - text: per trip.
+                    - generic:
+                      - paragraph
+              - text: 
+              - button "Learn more about Apple’s approach to packaging" [ref=f8e956] [cursor=pointer]
+    - generic [ref=f8e961]:
+      - heading "Our values lead the way." [level=2] [ref=f8e964]
+      - generic "Values gallery" [ref=f8e965]:
+        - list "Our values lead the way." [ref=f8e968]:
+          - listitem [ref=f8e969]:
+            - generic [ref=f8e970]:
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "A plan as innovative as our products." [level=3]
+                    - generic:
+                      - paragraph: We’re committed to bringing net emissions to zero across our entire carbon footprint by 2030.
+                      - paragraph:
+                        - link "Learn more about environment" [ref=f8e971] [cursor=pointer]:
+                          - /url: /in/environment/
+                          - text: Learn more about environment
+                          - generic [aria-hidden] [ref=f8e972]: 
+              - link [aria-hidden] [ref=f8e973] [cursor=pointer]:
+                - /url: /in/environment/
+          - listitem [ref=f8e974]:
+            - generic [ref=f8e975]:
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Privacy. That’s Apple." [level=3]
+                    - generic:
+                      - paragraph: Privacy is a fundamental human right. Every product and service is designed to help keep your data safe and secure.
+                      - paragraph:
+                        - link "Learn more about privacy" [ref=f8e976] [cursor=pointer]:
+                          - /url: /in/privacy/
+                          - text: Learn more about privacy
+                          - generic [aria-hidden] [ref=f8e977]: 
+              - link [aria-hidden] [ref=f8e978] [cursor=pointer]:
+                - /url: /in/privacy/
+          - listitem [ref=f8e979]:
+            - generic [ref=f8e980]:
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Innovation that’s accessible by design." [level=3]
+                    - generic:
+                      - paragraph: Our products and services are designed for everyone, with built-in features to help you do what you love, your way.
+                      - paragraph:
+                        - link "Learn more about accessibility" [ref=f8e981] [cursor=pointer]:
+                          - /url: /in/accessibility/
+                          - text: Learn more about accessibility
+                          - generic [aria-hidden] [ref=f8e982]: 
+              - link [aria-hidden] [ref=f8e983] [cursor=pointer]:
+                - /url: /in/accessibility/
+    - generic [ref=f8e985]:
+      - heading "Questions? Answers." [level=2] [ref=f8e987]
+      - list [ref=f8e989]:
+        - listitem [ref=f8e990]:
+          - heading [level=3] [ref=f8e991]:
+            - button "Where can I buy iPhone 17?" [ref=f8e992] [cursor=pointer]
+          - generic "Where can I buy iPhone 17?" [ref=f8e994]:
+            - generic [ref=f8e996]:
+              - paragraph [ref=f8e997]:
+                - text: You can buy iPhone 17 at an Apple Store and
+                - link "apple.com/in" [ref=f8e998] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/
+                - text: or from selected partners.
+              - paragraph [ref=f8e999]:
+                - text: You can also get credit towards a new iPhone when you trade in an eligible device with
+                - link "Apple Trade In" [ref=f8e1000] [cursor=pointer]:
+                  - /url: /in/shop/goto/trade_in
+                - text: . Terms Apply.
+        - listitem [ref=f8e1001]:
+          - heading [level=3] [ref=f8e1002]:
+            - button "Can I trade in my current iPhone for a new iPhone 17?" [ref=f8e1003] [cursor=pointer]
+          - generic "Can I trade in my current iPhone for a new iPhone 17?" [ref=f8e1005]:
+            - generic [ref=f8e1007]:
+              - paragraph [ref=f8e1008]:
+                - text: Yes. You can get credit towards a new iPhone 17 when you trade in an eligible device with
+                - link "Apple Trade In" [ref=f8e1009] [cursor=pointer]:
+                  - /url: /in/shop/goto/trade_in
+                - text: .
+              - paragraph [ref=f8e1010]: With Apple Trade In, you can get great value for your current device and easily apply it towards a new one, online or at an Apple Store. If your device isn’t eligible for credit, Apple will recycle it — and any accessories you no longer use — securely and for free. It’s a great deal for you and a great way to protect the earth’s precious resources. Terms Apply.
+        - listitem [ref=f8e1011]:
+          - heading [level=3] [ref=f8e1012]:
+            - button "What are the key similarities and differences between iPhone 17 and iPhone 17 Pro?" [ref=f8e1013] [cursor=pointer]
+          - generic "What are the key similarities and differences between iPhone 17 and iPhone 17 Pro?" [ref=f8e1015]:
+            - generic [ref=f8e1017]:
+              - paragraph [ref=f8e1018]: Both iPhone 17 and iPhone 17 Pro have the same brilliant 15.93 cm (6.3″) Super Retina XDR display with ProMotion up to 120Hz, the new 18MP Center Stage front camera for incredible selfies, simultaneous front and rear video capture with Dual Capture, a durable Ceramic Shield 2 front with 3x better scratch resistance than iPhone 16, iOS and Apple Intelligence with tools like Visual Intelligence.
+              - paragraph [ref=f8e1019]: The key differences between iPhone 17 and iPhone 17 Pro are that iPhone 17 Pro has the faster A19 Pro chip with an extra GPU core for enhanced graphics performance while gaming, a dedicated Fusion Telephoto camera offering 4x and 8x optical zoom options, and a cooling vapour chamber that dissipates heat to maintain peak performance. iPhone 17 Pro Max also has a larger 17.42 cm (6.9″) display and gets up to 9 more hours of video playback than iPhone 17.
+              - paragraph [ref=f8e1020]:
+                - link "Compare iPhone models" [ref=f8e1021] [cursor=pointer]:
+                  - /url: /in/iphone/compare/
+                  - text: Compare iPhone models
+                  - generic [aria-hidden] [ref=f8e1022]: 
+        - listitem [ref=f8e1023]:
+          - heading [level=3] [ref=f8e1024]:
+            - button "How is iPhone 17 an upgrade from iPhone 16?" [ref=f8e1025] [cursor=pointer]
+          - generic "How is iPhone 17 an upgrade from iPhone 16?" [ref=f8e1027]:
+            - generic [ref=f8e1029]:
+              - paragraph [ref=f8e1030]: iPhone 17 offers multiple feature upgrades from iPhone 16. iPhone 17 has a larger 15.93 cm (6.3″) display and 3x better scratch resistance with the new Ceramic Shield 2 on the front. The A19 chip delivers faster performance for daily tasks and up to 30 hours of video playback — up to 8 hours more than iPhone 16. iPhone 17 also features the new 18MP Center Stage front camera that lets you shoot vertically or horizontally no matter how you hold the phone, a 48MP Fusion Ultra Wide rear camera with much higher resolution than the iPhone 16 12MP Ultra Wide camera, and twice the starting storage of iPhone 16.
+              - paragraph [ref=f8e1031]:
+                - link "Compare iPhone models" [ref=f8e1032] [cursor=pointer]:
+                  - /url: /in/iphone/compare/
+                  - text: Compare iPhone models
+                  - generic [aria-hidden] [ref=f8e1033]: 
+        - listitem [ref=f8e1034]:
+          - heading [level=3] [ref=f8e1035]:
+            - button "What are the key similarities and differences between iPhone 17 and iPhone 17 Pro cameras?" [ref=f8e1036] [cursor=pointer]
+          - generic "What are the key similarities and differences between iPhone 17 and iPhone 17 Pro cameras?" [ref=f8e1038]:
+            - generic [ref=f8e1040]:
+              - paragraph [ref=f8e1041]: iPhone 17 and iPhone 17 Pro both have the same all‑new 18MP Center Stage front camera, which allows you to shoot landscape selfies in portrait orientation and enables Dual Capture, and they offer the same 48MP Fusion Ultra Wide camera on the back. iPhone 17 Pro models feature an improved Fusion Main camera with support for up to 4K at 120 fps and a 48MP Fusion Telephoto camera with support for 4x and 8x zoom levels. iPhone 17 Pro models are also the only iPhone models that support professional photo and video formats, including ProRAW, ProRes, Log and more.
+              - paragraph [ref=f8e1042]:
+                - link "Compare iPhone cameras" [ref=f8e1043] [cursor=pointer]:
+                  - /url: /in/iphone/compare/
+                  - text: Compare iPhone cameras
+                  - generic [aria-hidden] [ref=f8e1044]: 
+        - listitem [ref=f8e1045]:
+          - heading [level=3] [ref=f8e1046]:
+            - button "Which cases are compatible with iPhone 17?" [ref=f8e1047] [cursor=pointer]
+          - generic "Which cases are compatible with iPhone 17?" [ref=f8e1049]:
+            - generic [ref=f8e1051]:
+              - paragraph [ref=f8e1052]:
+                - text: iPhone 17 is compatible with the Apple iPhone 17 Silicone Case with MagSafe, Apple iPhone 17 Clear Case with MagSafe and Beats iPhone 17 Case with MagSafe. You can find all iPhone cases and accessories on the
+                - link "iPhone Accessories" [ref=f8e1053] [cursor=pointer]:
+                  - /url: /in/shop/goto/iphone/accessories
+                - text: page of the Apple website.
+              - paragraph [ref=f8e1054]:
+                - text: iPhone 17 Apple Silicone Cases are compatible with the Crossbody Strap. Learn how to
+                - link "attach and adjust the Crossbody Strap" [ref=f8e1055] [cursor=pointer]:
+                  - /url: https://support.apple.com/en-in/124955
+                - text: for your iPhone case.
+        - listitem [ref=f8e1056]:
+          - heading [level=3] [ref=f8e1057]:
+            - button "Does iPhone 17 support fast MagSafe wireless charging?" [ref=f8e1058] [cursor=pointer]
+          - generic "Does iPhone 17 support fast MagSafe wireless charging?" [ref=f8e1060]:
+            - paragraph [ref=f8e1063]: Yes. iPhone 17 supports MagSafe wireless charging up to 25W with the latest Apple MagSafe Charger paired with a 30W power adapter or higher — it can charge up to 50% in around 30 minutes.
+        - listitem [ref=f8e1064]:
+          - heading [level=3] [ref=f8e1065]:
+            - button "Does iPhone 17 support fast wired charging?" [ref=f8e1066] [cursor=pointer]
+          - generic "Does iPhone 17 support fast wired charging?" [ref=f8e1068]:
+            - paragraph [ref=f8e1071]: Yes. iPhone 17 supports fast wired charging up to 50% in 20 minutes with a 40W power adapter or higher paired with a USB‑C charge cable.
+        - listitem [ref=f8e1072]:
+          - heading [level=3] [ref=f8e1073]:
+            - button "Can I use AI to edit a photo on iPhone 17?" [ref=f8e1074] [cursor=pointer]
+          - generic "Can I use AI to edit a photo on iPhone 17?" [ref=f8e1076]:
+            - generic [ref=f8e1078]:
+              - paragraph [ref=f8e1079]: Yes. You can use artificial intelligence–powered tools like Clean Up to edit photos in the Photos app on iPhone 17. Clean Up lets you remove unwanted background objects with a tap.
+              - paragraph [ref=f8e1080]:
+                - text: To learn more, check out how to
+                - link "use Apple Intelligence in Photos on iPhone" [ref=f8e1081] [cursor=pointer]:
+                  - /url: https://support.apple.com/en-in/guide/iphone/use-apple-intelligence-in-photos-iphf7de217f0/ios
+                - text: .
+    - generic [ref=f8e1084]:
+      - heading "iPhone" [level=2] [ref=f8e1085]
+      - navigation "iPhone"
+  - contentinfo "Apple Footer" [ref=f8e1086]:
+    - generic [ref=f8e1087]:
+      - heading "Apple Footer" [level=2] [ref=f8e1088]
+      - region "Footnotes" [ref=f8e1089]:
+        - list [ref=f8e1090]:
+          - listitem [ref=f8e1091]: "*Listed pricing is Maximum Retail Price (inclusive of all taxes)."
+          - listitem [ref=f8e1092]: ‡Includes instant cashback and No Cost EMI.
+          - listitem [ref=f8e1093]:
+            - text: No Cost EMI is available with the purchase of an
+            - link "eligible product" [ref=f8e1094] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: made using qualifying cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions. Minimum order spend applies as per your card issuer’s threshold. No Cost EMI is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is subject to terms and conditions between you and your card issuer. Offer may be revised or withdrawn at any time without any prior notice.
+            - link "Terms apply" [ref=f8e1095] [cursor=pointer]:
+              - /url: /in/shop/browse/financing/terms
+            - text: .
+          - listitem [ref=f8e1096]:
+            - text: Instant cashback is available with the purchase of an
+            - link "eligible product" [ref=f8e1097] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: with qualifying American Express, Axis Bank and ICICI Bank cards only. Minimum transaction value of ₹10001 applies.
+            - link "Click here" [ref=f8e1098] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: to see instant cashback amounts and eligible devices. Instant cashback is available for up to two orders per rolling 90-day period with an eligible card. Card eligibility is subject to terms and conditions between you and your card issuer. Total transaction value is calculated after any trade-in credit or eligible discount is applied. Any subsequent order adjustment(s) or cancellation(s) may result in instant cashback being recalculated, and any refund may be adjusted to account for instant cashback clawback; this may result in no refund being made to you. Offer may be revised or withdrawn at any time without any prior notice.
+            - link "Additional terms apply" [ref=f8e1099] [cursor=pointer]:
+              - /url: /in/shop/browse/financing/terms
+            - text: . Instant cashback is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Multiple separate orders cannot be combined for instant cashback.
+          - listitem [ref=f8e1100]:
+            - text: ◊No Cost EMI is available with the purchase of an
+            - link "eligible product" [ref=f8e1101] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: made using qualifying cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions. Minimum order spend applies as per your card issuer’s threshold. No Cost EMI is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is subject to terms and conditions between you and your card issuer. Offer may be revised or withdrawn at any time without any prior notice.
+            - link "Terms apply" [ref=f8e1102] [cursor=pointer]:
+              - /url: /in/shop/browse/financing/terms
+            - text: .
+          - listitem [ref=f8e1103]:
+            - text: "**Mac, iPad and Apple Watch trade-in is available only in-store in India. Apple Retail Online in India does not offer trade-in for Mac, iPad and Apple Watch. Trade‑in values will vary based on the condition, year and configuration of your eligible trade‑in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit. Trade‑in value may be applied towards a qualifying new device purchase. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. In-store trade‑in requires presentation of a valid photo ID (local law may require saving this information). Some stores may have additional requirements. Apple or its trade‑in partners reserve the right to refuse, cancel or limit the quantity of any trade‑in transaction for any reason. More details are available from Apple’s"
+            - link "trade‑in partner" [ref=f8e1104] [cursor=pointer]:
+              - /url: /in/legal/sales-support/trade-in/in/
+            - text: for trade‑in and recycling of eligible devices. Restrictions and limitations may apply.
+        - list [ref=f8e1105]:
+          - listitem [ref=f8e1106]: Compared with previous‑generation iPhone.
+          - listitem [ref=f8e1107]:
+            - text: All battery claims depend on network configuration and many other factors; actual results will vary. Battery has limited recharge cycles and may eventually need to be replaced. Battery life and charge cycles vary by use and settings. See
+            - link "apple.com/in/batteries" [ref=f8e1108] [cursor=pointer]:
+              - /url: /in/batteries/
+            - text: and
+            - link "apple.com/in/iphone/battery.html" [ref=f8e1109] [cursor=pointer]:
+              - /url: /in/iphone/battery.html
+            - text: for more information.
+          - listitem [ref=f8e1110]:
+            - text: Apple Intelligence is available with Siri and device language set to Chinese (Simplified), Chinese (Traditional), Danish, Dutch, English, French, German, Italian, Japanese, Korean, Norwegian, Portuguese, Spanish, Swedish, Turkish or Vietnamese. Some features may not be available in all regions or languages. Some devices may not be available in all regions. Siri AI is available in beta in iOS 27 and requires an Apple Intelligence–enabled device set to a supported language. Available in English to start. Siri AI will not initially be available in the EU on iOS. Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, Intelligent Photo Editing Tools, Image Playground and AFM 3 Cloud models in Shortcuts. Daily limits may vary by feature, request complexity, system demand, system policies and other factors. Expanded access to such features will be available for a fee in the future. Use of these features is subject to the Apple Intelligence Terms and Conditions. Learn more at
+            - link "apple.com/in/apple-intelligence" [ref=f8e1111] [cursor=pointer]:
+              - /url: /in/apple-intelligence/
+            - text: .
+          - listitem [ref=f8e1112]: Live Translation in Phone and FaceTime is available for one-to-one calls in Chinese (Mandarin, Simplified), Chinese (Mandarin, Traditional), English (UK, US), French (France), German, Italian, Japanese, Korean, Portuguese (Brazil) and Spanish (Spain) when Apple Intelligence is enabled on a compatible iPhone, iPad or Mac.
+          - listitem [ref=f8e1113]: The display has rounded corners that follow a beautiful curved design, and these corners are within a standard rectangle. When measured as a standard rectangular shape, the screen is 15.40 cm / 6.06″ (iPhone 17e), 15.93 cm / 6.27″ (iPhone 17, iPhone 17 Pro), 16.63 cm / 6.55″ (iPhone Air) or 17.42 cm / 6.86″ (iPhone 17 Pro Max) diagonally. Actual viewable area is less.
+          - listitem [ref=f8e1114]: FaceTime calling requires a FaceTime-enabled device for the caller and recipient, and a Wi‑Fi connection. Availability over a cellular network depends on carrier policies; data charges may apply.
+          - listitem [ref=f8e1115]: Available space is less and varies due to many factors. A standard configuration uses approximately 12GB to 24GB of space, including iOS 27 with its latest features and Apple apps that can be deleted. Apple Intelligence on-device models use approximately 7GB of space and can be deleted if Apple Intelligence is turned off. Turning on Apple Intelligence will download the models again. Apple apps that can be deleted use about 4.5GB of space, and you can download them back from the App Store. Storage capacity is subject to change based on software version, settings and iPhone model.
+          - listitem [ref=f8e1116]:
+            - text: Clean Up is available in beta. For compatible devices and system requirements, see
+            - link "support.apple.com/en-in/121429" [ref=f8e1117] [cursor=pointer]:
+              - /url: https://support.apple.com/en-in/121429?cid=general-phone-marcom-08062025
+            - text: .
+          - listitem [ref=f8e1118]: "Testing conducted by Apple in July 2025 using pre-production iPhone 17 units and software, subscribed to LTE and 5G carrier networks, with USB‑C Charge Cable with Apple 40W Dynamic Power Adapter with 60W Max (Model A3351). Video playback consisted of a repeated 2‑hour 23‑minute HDR movie purchased from the iTunes Store. All settings were default except: Bluetooth was paired with headphones; Wi‑Fi was associated with a network; the Wi‑Fi feature Ask to Join Networks, Auto‑Brightness and True Tone were turned off. Fast‑charge testing conducted with drained iPhone units. All battery claims depend on adapter, settings, usage, environmental conditions, initial battery levels, network configuration and many other factors; actual results will vary."
+          - listitem [ref=f8e1119]:
+            - text: Testing conducted by Apple in July 2025 using pre-production iPhone 17, iPhone Air, iPhone 17 Pro and iPhone 17 Pro Max units and software, USB‑C Charge Cable with Apple 40W Dynamic Power Adapter with 60W Max (Model A3351), and Apple MagSafe Chargers (1-metre Model A3502 and 2-metre Model A3503) with Apple 30W
+            - generic [ref=f8e1120]: USB-C
+            - text: Power Adapter (Model A2164) or Apple 40W Dynamic Power Adapter with 60W Max (Model A3351). Fast-charge testing conducted with drained iPhone units. Times measured from the appearance of the Apple logo as the unit started up. Charge time varies with adapter, settings, usage and environmental factors; actual results will vary.
+          - listitem [ref=f8e1121]:
+            - text: Visual Intelligence is available on any Apple Intelligence–enabled iPhone. Some capabilities may not be available in all languages and regions. For more details, see
+            - link "support.apple.com/en-in/121115#visual-intelligence" [ref=f8e1122] [cursor=pointer]:
+              - /url: https://support.apple.com/en-in/121115?cid=general-iphone-marcom-08062025#visual-intelligence
+            - text: .
+          - listitem [ref=f8e1123]: Wi-Fi 7 is available in countries and regions where supported.
+          - listitem [ref=f8e1124]:
+            - text: Data plan is required. 5G is available in selected markets and through selected carriers. For details on 5G support, contact your carrier and see
+            - link "apple.com/in/iphone/cellular" [ref=f8e1125] [cursor=pointer]:
+              - /url: /in/iphone/cellular/
+            - text: .
+          - listitem [ref=f8e1126]:
+            - text: Use of an eSIM requires a carrier that supports eSIM and a wireless service plan. See your carrier for details. To learn more, visit
+            - link "apple.com/in/esim" [ref=f8e1127] [cursor=pointer]:
+              - /url: /in/esim/
+            - text: .
+          - listitem [ref=f8e1128]: Available on iPhone 18 Pro, iPhone 18 Pro Max, iPhone Duo, iPhone 17 Pro, iPhone 17 Pro Max, iPhone Air, iPad models with M4 and later and at least 12GB of unified memory, Mac models with M3 and later and at least 12GB of unified memory.
+          - listitem [ref=f8e1129]: iPhone 17e, iPhone 17, iPhone Air and iPhone 17 Pro can detect a severe car crash and call for help. Requires a cellular connection or Wi-Fi calling.
+      - navigation "Breadcrumbs" [ref=f8e1130]:
+        - link "Apple" [ref=f8e1131] [cursor=pointer]:
+          - /url: /in/
+          - generic [aria-hidden] [ref=f8e1132]: 
+        - generic [ref=f8e1134]:
+          - list:
+            - listitem [ref=f8e1135]:
+              - link "iPhone" [ref=f8e1136] [cursor=pointer]:
+                - /url: /in/iphone/
+            - listitem [ref=f8e1137]: iPhone 17
+      - navigation "Apple Directory" [ref=f8e1138]:
+        - generic [ref=f8e1139]:
+          - generic:
+            - heading "Shop and Learn" [level=3] [ref=f8e1140]
+            - list [ref=f8e1142]:
+              - listitem [ref=f8e1143]:
+                - link "Store" [ref=f8e1144] [cursor=pointer]:
+                  - /url: /in/shop/goto/store
+              - listitem [ref=f8e1145]:
+                - link "Mac" [ref=f8e1146] [cursor=pointer]:
+                  - /url: /in/mac/
+              - listitem [ref=f8e1147]:
+                - link "iPad" [ref=f8e1148] [cursor=pointer]:
+                  - /url: /in/ipad/
+              - listitem [ref=f8e1149]:
+                - link "iPhone" [ref=f8e1150] [cursor=pointer]:
+                  - /url: /in/iphone/
+              - listitem [ref=f8e1151]:
+                - link "Watch" [ref=f8e1152] [cursor=pointer]:
+                  - /url: /in/watch/
+              - listitem [ref=f8e1153]:
+                - link "AirPods" [ref=f8e1154] [cursor=pointer]:
+                  - /url: /in/airpods/
+              - listitem [ref=f8e1155]:
+                - link "Home" [ref=f8e1156] [cursor=pointer]:
+                  - /url: /in/home/
+              - listitem [ref=f8e1157]:
+                - link "AirTag" [ref=f8e1158] [cursor=pointer]:
+                  - /url: /in/airtag/
+              - listitem [ref=f8e1159]:
+                - link "Accessories" [ref=f8e1160] [cursor=pointer]:
+                  - /url: /in/shop/goto/buy_accessories
+              - listitem [ref=f8e1161]:
+                - link "Gift Cards" [ref=f8e1162] [cursor=pointer]:
+                  - /url: /in/shop/goto/giftcards
+          - generic:
+            - heading "Apple Wallet" [level=3] [ref=f8e1163]
+            - list [ref=f8e1165]:
+              - listitem [ref=f8e1166]:
+                - link "Wallet" [ref=f8e1167] [cursor=pointer]:
+                  - /url: /in/wallet/
+              - listitem [ref=f8e1168]:
+                - link "Apple Pay" [ref=f8e1169] [cursor=pointer]:
+                  - /url: /in/apple-pay/
+        - generic [ref=f8e1170]:
+          - generic:
+            - heading "Account" [level=3] [ref=f8e1171]
+            - list [ref=f8e1173]:
+              - listitem [ref=f8e1174]:
+                - link "Manage Your Apple Account" [ref=f8e1175] [cursor=pointer]:
+                  - /url: https://account.apple.com/in/
+              - listitem [ref=f8e1176]:
+                - link "Apple Store Account" [ref=f8e1177] [cursor=pointer]:
+                  - /url: /in/shop/goto/account
+              - listitem [ref=f8e1178]:
+                - link "iCloud.com" [ref=f8e1179] [cursor=pointer]:
+                  - /url: https://www.icloud.com
+          - generic:
+            - heading "Entertainment" [level=3] [ref=f8e1180]
+            - list [ref=f8e1182]:
+              - listitem [ref=f8e1183]:
+                - link "Apple TV" [ref=f8e1184] [cursor=pointer]:
+                  - /url: /in/apple-tv/
+              - listitem [ref=f8e1185]:
+                - link "Apple Music" [ref=f8e1186] [cursor=pointer]:
+                  - /url: /in/apple-music/
+              - listitem [ref=f8e1187]:
+                - link "Apple Arcade" [ref=f8e1188] [cursor=pointer]:
+                  - /url: /in/apple-arcade/
+              - listitem [ref=f8e1189]:
+                - link "Apple Fitness+" [ref=f8e1190] [cursor=pointer]:
+                  - /url: /in/apple-fitness-plus/
+              - listitem [ref=f8e1191]:
+                - link "Apple Podcasts" [ref=f8e1192] [cursor=pointer]:
+                  - /url: /in/apple-podcasts/
+              - listitem [ref=f8e1193]:
+                - link "Apple Books" [ref=f8e1194] [cursor=pointer]:
+                  - /url: /in/apple-books/
+              - listitem [ref=f8e1195]:
+                - link "App Store" [ref=f8e1196] [cursor=pointer]:
+                  - /url: /in/app-store/
+        - generic [ref=f8e1197]:
+          - generic:
+            - heading "Apple Store" [level=3] [ref=f8e1198]
+            - list [ref=f8e1200]:
+              - listitem [ref=f8e1201]:
+                - link "Find a Store" [ref=f8e1202] [cursor=pointer]:
+                  - /url: /in/retail/
+              - listitem [ref=f8e1203]:
+                - link "Genius Bar" [ref=f8e1204] [cursor=pointer]:
+                  - /url: /in/retail/geniusbar/
+              - listitem [ref=f8e1205]:
+                - link "Today at Apple" [ref=f8e1206] [cursor=pointer]:
+                  - /url: /in/today/
+              - listitem [ref=f8e1207]:
+                - link "Group Reservations" [ref=f8e1208] [cursor=pointer]:
+                  - /url: /in/today/groups/
+              - listitem [ref=f8e1209]:
+                - link "Apple Camp" [ref=f8e1210] [cursor=pointer]:
+                  - /url: /in/today/camp/
+              - listitem [ref=f8e1211]:
+                - link "Apple Trade In" [ref=f8e1212] [cursor=pointer]:
+                  - /url: /in/shop/goto/trade_in
+              - listitem [ref=f8e1213]:
+                - link "Ways to Buy" [ref=f8e1214] [cursor=pointer]:
+                  - /url: /in/shop/goto/ways_to_buy
+              - listitem [ref=f8e1215]:
+                - link "Recycling Programme" [ref=f8e1216] [cursor=pointer]:
+                  - /url: /in/recycling/
+              - listitem [ref=f8e1217]:
+                - link "Order Status" [ref=f8e1218] [cursor=pointer]:
+                  - /url: /in/shop/goto/order/list
+              - listitem [ref=f8e1219]:
+                - link "Shopping Help" [ref=f8e1220] [cursor=pointer]:
+                  - /url: /in/shop/goto/help
+        - generic [ref=f8e1221]:
+          - generic:
+            - heading "For Business" [level=3] [ref=f8e1222]
+            - list [ref=f8e1224]:
+              - listitem [ref=f8e1225]:
+                - link "Apple and Business" [ref=f8e1226] [cursor=pointer]:
+                  - /url: /in/business/
+              - listitem [ref=f8e1227]:
+                - link "Shop for Business" [ref=f8e1228] [cursor=pointer]:
+                  - /url: /in/retail/business/
+          - generic:
+            - heading "For Education" [level=3] [ref=f8e1229]
+            - list [ref=f8e1231]:
+              - listitem [ref=f8e1232]:
+                - link "Apple and Education" [ref=f8e1233] [cursor=pointer]:
+                  - /url: /in/education/
+              - listitem [ref=f8e1234]:
+                - link "Shop for Education" [ref=f8e1235] [cursor=pointer]:
+                  - /url: /in/education/k12/how-to-buy/
+              - listitem [ref=f8e1236]:
+                - link "Shop for University" [ref=f8e1237] [cursor=pointer]:
+                  - /url: /in/shop/goto/educationrouting
+          - generic:
+            - heading "For Healthcare" [level=3] [ref=f8e1238]
+            - list [ref=f8e1240]:
+              - listitem [ref=f8e1241]:
+                - link "Apple and Healthcare" [ref=f8e1242] [cursor=pointer]:
+                  - /url: /in/healthcare/
+          - generic:
+            - heading "For Government" [level=3] [ref=f8e1243]
+            - list [ref=f8e1245]:
+              - listitem [ref=f8e1246]:
+                - link "Apple and Government" [ref=f8e1247] [cursor=pointer]:
+                  - /url: /in/government/
+        - generic [ref=f8e1248]:
+          - generic:
+            - heading "Apple Values" [level=3] [ref=f8e1249]
+            - list [ref=f8e1251]:
+              - listitem [ref=f8e1252]:
+                - link "Accessibility" [ref=f8e1253] [cursor=pointer]:
+                  - /url: /in/accessibility/
+              - listitem [ref=f8e1254]:
+                - link "Education" [ref=f8e1255] [cursor=pointer]:
+                  - /url: /in/education-initiative/
+              - listitem [ref=f8e1256]:
+                - link "Environment" [ref=f8e1257] [cursor=pointer]:
+                  - /url: /in/environment/
+              - listitem [ref=f8e1258]:
+                - link "Privacy" [ref=f8e1259] [cursor=pointer]:
+                  - /url: /in/privacy/
+              - listitem [ref=f8e1260]:
+                - link "Supply Chain Innovation" [ref=f8e1261] [cursor=pointer]:
+                  - /url: /in/supply-chain/
+          - generic:
+            - heading "About Apple" [level=3] [ref=f8e1262]
+            - list [ref=f8e1264]:
+              - listitem [ref=f8e1265]:
+                - link "Newsroom" [ref=f8e1266] [cursor=pointer]:
+                  - /url: /in/newsroom/
+              - listitem [ref=f8e1267]:
+                - link "Apple Leadership" [ref=f8e1268] [cursor=pointer]:
+                  - /url: /in/leadership/
+              - listitem [ref=f8e1269]:
+                - link "Career Opportunities" [ref=f8e1270] [cursor=pointer]:
+                  - /url: /careers/in/
+              - listitem [ref=f8e1271]:
+                - link "Investors" [ref=f8e1272] [cursor=pointer]:
+                  - /url: https://investor.apple.com/
+              - listitem [ref=f8e1273]:
+                - link "Ethics & Compliance" [ref=f8e1274] [cursor=pointer]:
+                  - /url: /compliance/
+              - listitem [ref=f8e1275]:
+                - link "Events" [ref=f8e1276] [cursor=pointer]:
+                  - /url: /in/apple-events/
+              - listitem [ref=f8e1277]:
+                - link "Contact Apple" [ref=f8e1278] [cursor=pointer]:
+                  - /url: /in/contact/
+      - generic [ref=f8e1279]:
+        - generic [ref=f8e1280]:
+          - text: "More ways to shop:"
+          - link "Find an Apple Store" [ref=f8e1281] [cursor=pointer]:
+            - /url: /in/retail/
+          - text: or
+          - link "other retailer" [ref=f8e1282] [cursor=pointer]:
+            - /url: https://locate.apple.com/in/en/
+          - text: near you.
+          - generic [ref=f8e1283]:
+            - text: Or call
+            - link "000800 040 1966" [ref=f8e1284] [cursor=pointer]:
+              - /url: tel:000800 040 1966
+            - text: .
+        - generic [ref=f8e1285]:
+          - generic [ref=f8e1286]:
+            - generic [ref=f8e1287]: Copyright © 2026 Apple Inc. All rights reserved.
+            - list [ref=f8e1288]:
+              - listitem [ref=f8e1289]:
+                - link "Privacy Policy" [ref=f8e1290] [cursor=pointer]:
+                  - /url: /in/legal/privacy/
+              - listitem [ref=f8e1291]:
+                - link "Terms of Use" [ref=f8e1292] [cursor=pointer]:
+                  - /url: /in/legal/terms/site.html
+              - listitem [ref=f8e1293]:
+                - link "Sales Policy" [ref=f8e1294] [cursor=pointer]:
+                  - /url: /in/shop/goto/help/sales_refunds
+              - listitem [ref=f8e1295]:
+                - link "Legal" [ref=f8e1296] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/legal/
+              - listitem [ref=f8e1297]:
+                - link "Site Map" [ref=f8e1298] [cursor=pointer]:
+                  - /url: /in/sitemap/
+          - link "India. Choose your country or region" [ref=f8e1300] [cursor=pointer]:
+            - /url: /choose-country-region/
+            - text: India

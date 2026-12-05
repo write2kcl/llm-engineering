@@ -1,0 +1,652 @@
+- generic [active] [ref=f2e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f2e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f2e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f2e6]:
+    - generic [ref=f2e7]:
+      - button "Open sidebar"
+      - button "New thread" [ref=f2e8] [cursor=pointer]
+    - button "Settings" [ref=f2e13] [cursor=pointer]
+  - generic:
+    - generic:
+      - generic:
+        - link "Go to Google Home":
+          - /url: https://www.google.com/webhp?hl=en&ictx=0&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQPHoECAcQBA
+  - generic [ref=f2e27]:
+    - search [ref=f2e28]:
+      - generic [ref=f2e31]:
+        - generic [ref=f2e33]:
+          - status [ref=f2e34]
+          - alert [ref=f2e35]
+        - generic [ref=f2e36]:
+          - combobox "Search" [ref=f2e38]: banana fritters recipe banana fritters recipe
+          - generic [ref=f2e39]:
+            - button "Clear" [ref=f2e43] [cursor=pointer]
+            - generic [ref=f2e48]:
+              - button "Search by voice" [ref=f2e51] [cursor=pointer]
+              - button "Search by image" [ref=f2e56] [cursor=pointer]
+    - generic [ref=f2e59]:
+      - button "Settings" [ref=f2e61] [cursor=pointer]
+      - button "Share" [ref=f2e66] [cursor=pointer]
+      - generic [ref=f2e72]:
+        - button "Google apps" [ref=f2e74] [cursor=pointer]
+        - link "Sign in" [ref=f2e79] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dbanana%2Bfritters%2Brecipe%26sei%3Dj0ESa5_rJqi1hvcPqPby4A4&ec=futura_srp_og_si_72236_p
+  - generic [ref=f2e81]:
+    - navigation [ref=f2e87]:
+      - generic [ref=f2e93]:
+        - list [ref=f2e94]:
+          - listitem [ref=f2e95]:
+            - link "AI Mode" [ref=f2e98] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw%3A1796358543859&udm=50&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_ktMtvkASABQlA7v7lCpSntsDHTMtD4ZMAG1_Fvn9uTk091P1XOpe20IhX4RepcUBwCETeSZWjWxmQwbxqRCap59Dwj2Hv3Q36EDhpOQppAmUyxvWy1DfrfVevxnPwLvMNE2m5kfwP18MP01qqBp_S7h3e9Pt_khF4ODkYxX9DXM1yMMhc6ScACb4IcZOICyDJ2-Mxsg&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ2J8OegQIFRAD&atvm=2
+          - listitem [ref=f2e102]:
+            - link "All" [disabled] [ref=f2e103]
+          - listitem [ref=f2e106]:
+            - link "Short videos" [ref=f2e107] [cursor=pointer]:
+              - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&udm=short_vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_ktMtvkASABQlA7v7lCpSntsDHTMtD4ZMAG1_Fvn9uTk091P1XOpe20IhX4RepcUBwCETeSZWjWxmQwbxqRCap59Dwj2Hv3Q36EDhpOQppAmUyxvWy1DfrfVevxnPwLvMNE2m5kfwP18MP01qqBp_S7h3e9Pt_khF4ODkYxX9DXM1yMMhc6ScACb4IcZOICyDJ2-Mxsg&q=banana+fritters+recipe&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQs6gLegQIGRAB
+          - listitem [ref=f2e110]:
+            - link "Videos" [ref=f2e111] [cursor=pointer]:
+              - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&udm=vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_ktMtvkASABQlA7v7lCpSntsDHTMtD4ZMAG1_Fvn9uTk091P1XOpe20IhX4RepcUBwCETeSZWjWxmQwbxqRCap59Dwj2Hv3Q36EDhpOQppAmUyxvWy1DfrfVevxnPwLvMNE2m5kfwP18MP01qqBp_S7h3e9Pt_khF4ODkYxX9DXM1yMMhc6ScACb4IcZOICyDJ2-Mxsg&q=banana+fritters+recipe&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQtKgLegQIGhAB
+          - listitem [ref=f2e114]:
+            - link "Images" [ref=f2e115] [cursor=pointer]:
+              - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_ktMtvkASABQlA7v7lCpSntsDHTMtD4ZMAG1_Fvn9uTk091P1XOpe20IhX4RepcUBwCETeSZWjWxmQwbxqRCap59Dwj2Hv3Q36EDhpOQppAmUyxvWy1DfrfVevxnPwLvMNE2m5kfwP18MP01qqBp_S7h3e9Pt_khF4ODkYxX9DXM1yMMhc6ScACb4IcZOICyDJ2-Mxsg&q=banana+fritters+recipe&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQtKgLegQIGxAB
+          - listitem [ref=f2e118]:
+            - link "Forums" [ref=f2e119] [cursor=pointer]:
+              - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&udm=forums&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_ktMtvkASABQlA7v7lCpSntsDHTMtD4ZMAG1_Fvn9uTk091P1XOpe20IhX4RepcUBwCETeSZWjWxmQwbxqRCap59Dwj2Hv3Q36EDhpOQppAmUyxvWy1DfrfVevxnPwLvMNE2m5kfwP18MP01qqBp_S7h3e9Pt_khF4ODkYxX9DXM1yMMhc6ScACb4IcZOICyDJ2-Mxsg&q=banana+fritters+recipe&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQs6gLegQIHBAB
+          - listitem [ref=f2e122]:
+            - link "Shopping" [ref=f2e123] [cursor=pointer]:
+              - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&udm=28&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_ktMtvkASABQlA7v7lCpSntsDHTMtD4ZMAG1_Fvn9uTk091P1XOpe20IhX4RepcUBwCETeSZWjWxmQwbxqRCap59Dwj2Hv3Q36EDhpOQppAmUyxvWy1DfrfVevxnPwLvMNE2m5kfwP18MP01qqBp_S7h3e9Pt_khF4ODkYxX9DXM1yMMhc6ScACb4IcZOICyDJ2-Mxsg&q=banana+fritters+recipe&ved=1t:220175&ictx=111
+          - listitem [ref=f2e126]:
+            - button [ref=f2e127] [cursor=pointer]:
+              - generic "More filters" [ref=f2e128]: More
+        - button "Tools" [ref=f2e135] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f2e142]
+    - main [ref=f2e148]:
+      - generic [ref=f2e163]:
+        - generic [ref=f2e180]:
+          - generic [ref=f2e182]:
+            - heading [level=2] [ref=f2e185]:
+              - strong [ref=f2e186]: AI Overview
+            - button "Play audio" [ref=f2e191] [cursor=pointer]
+          - generic [ref=f2e197]:
+            - generic [ref=f2e198]:
+              - generic [ref=f2e199]:
+                - button [ref=f2e201] [cursor=pointer]:
+                  - img "Recipe for Banana Fritters (Pisang Goreng) - bananas in batter" [ref=f2e203]
+                - mark [ref=f2e204]:
+                  - generic [ref=f2e205]: "[Highlight start]"
+                  - text: Mash 3 ripe bananas with sugar, warm spices, and flour, then pan-fry spoonfuls in hot oil until golden brown
+                  - generic [ref=f2e206]: "[Highlight end]"
+                - text: .
+                - button "Related results" [ref=f2e211] [cursor=pointer]
+              - heading "Ingredients" [level=3] [ref=f2e216]
+              - list [ref=f2e217]:
+                - listitem [ref=f2e219]:
+                  - generic [ref=f2e220]:
+                    - strong [ref=f2e221]: 3 medium ripe bananas
+                    - text: ", peeled"
+                - listitem [ref=f2e223]:
+                  - generic [ref=f2e224]:
+                    - strong [ref=f2e225]: 1 cup all-purpose flour
+                    - text: (maida)
+                - listitem [ref=f2e227]:
+                  - generic [ref=f2e228]:
+                    - strong [ref=f2e229]: 2–3 tablespoons sugar
+                    - text: (brown or granulated, to taste)
+                - listitem [ref=f2e231]:
+                  - strong [ref=f2e233]: 1/2 teaspoon ground cinnamon
+                - listitem [ref=f2e235]:
+                  - generic [ref=f2e236]:
+                    - strong [ref=f2e237]: 1/4 teaspoon ground nutmeg
+                    - text: (or cardamom powder for an Indian twist)
+                - listitem [ref=f2e239]:
+                  - generic [ref=f2e240]:
+                    - strong [ref=f2e241]: 1 teaspoon vanilla extract
+                    - text: (optional)
+                - listitem [ref=f2e243]:
+                  - strong [ref=f2e245]: Pinch of salt
+                - listitem [ref=f2e248]:
+                  - generic [ref=f2e249]:
+                    - strong [ref=f2e250]: Oil for frying
+                    - text: (neutral oil, coconut oil, or ghee)
+                  - generic [ref=f2e254]:
+                    - link [ref=f2e255] [cursor=pointer]:
+                      - /url: /goto?url=CAESawHEIkXX33T-BBCF0qssidviwuc9qsWb2i3JpWhOO6DCTL-xoW6eV8KU9hGtufCN0Opr1islTEJiqfJwwpSGHR7AN4rsgeoEcx6mMwDfWtypudPGf5zjYpKJ8R4GXpGJ-W0s4Gh7a8CuHSuG
+                    - button [ref=f2e256] [cursor=pointer]:
+                      - generic [ref=f2e258]:
+                        - generic [ref=f2e259]: YouTube
+                        - generic [ref=f2e260]: ·Yummy
+                        - generic [ref=f2e261]: "+6"
+              - generic [ref=f2e262]:
+                - heading [level=3] [ref=f2e264]: How to Make Them
+                - list [aria-hidden] [ref=f2e265]:
+                  - listitem [ref=f2e267]:
+                    - generic [ref=f2e268]:
+                      - strong [ref=f2e269]: "Mash the bananas:"
+                      - text: Mash the peeled bananas in a bowl with a fork until mostly smooth with a little texture.
+                  - listitem [ref=f2e271]:
+                    - generic [ref=f2e272]:
+                      - strong [ref=f2e273]: "Mix the batter:"
+                      - text: Stir in the sugar, cinnamon, nutmeg, vanilla, and salt. Fold in the flour until just combined into a thick spoonable batter.
+                  - listitem [ref=f2e275]:
+                    - generic [ref=f2e276]:
+                      - strong [ref=f2e277]: "Heat the oil:"
+                      - text: Warm oil in a skillet or frying pan over medium heat.
+                  - listitem [ref=f2e279]:
+                    - generic [ref=f2e280]:
+                      - strong [ref=f2e281]: "Fry:"
+                      - text: Drop tablespoon-sized scoops of batter into the oil without crowding the pan. Fry for 2–3 minutes per side until golden brown and cooked through, then drain on paper towels.
+                    - generic [ref=f2e285]:
+                      - link [ref=f2e286] [cursor=pointer]:
+                        - /url: /goto?url=CAESZgHEIkXXr5suQzCGJx_JBPGhZjZN6S5GG9bN-wENTEnVtm7XJ5n0BwytfIZciRESSBWUJwEs-Yitq8Arnx0SxGuga-fApBD3kdJDl3NpsvvTsz0nGMNPdrPJEUsel2PBwuhlfp8wIA
+                      - button [ref=f2e287] [cursor=pointer]:
+                        - generic [ref=f2e289]:
+                          - generic [ref=f2e290]: YouTube
+                          - generic [ref=f2e291]: ·Racquel’s Caribbean Cuisine
+                          - generic [ref=f2e292]: "+3"
+                - generic [ref=f2e294]:
+                  - generic [ref=f2e295]: "Watch a quick walkthrough for mashing, mixing, and pan-frying the batter:"
+                  - generic [ref=f2e298]:
+                    - button [ref=f2e302] [cursor=pointer]:
+                      - generic [ref=f2e303]: 2:53
+                    - generic [ref=f2e314]:
+                      - link [ref=f2e315] [cursor=pointer]:
+                        - /url: /goto?url=CAESZgHEIkXXr5suQzCGJx_JBPGhZjZN6S5GG9bN-wENTEnVtm7XJ5n0BwytfIZciRESSBWUJwEs-Yitq8Arnx0SxGuga-fApBD3kdJDl3NpsvvTsz0nGMNPdrPJEUsel2PBwuhlfp8wIA
+                      - generic [ref=f2e316]:
+                        - generic [ref=f2e317]: BANANA FRITTERS \\ Don't throw out overripe bananas 🍌
+                        - generic [ref=f2e318]:
+                          - generic [ref=f2e319]:
+                            - generic [ref=f2e320]:
+                              - generic [ref=f2e321]: 1.4L views
+                              - text: · 4 years ago
+                            - generic [ref=f2e322]: YouTube · Racquel’s Caribbean Cuisine
+                          - button [ref=f2e328] [cursor=pointer]
+                - heading [level=3] [ref=f2e334]: Local Variations
+                - generic [ref=f2e336]:
+                  - text: If you want a South Indian style instead of classic drop fritters, try
+                  - link [ref=f2e339] [cursor=pointer]:
+                    - /url: /goto?url=CAESfAHEIkXXxlVdoBz6Kzw_RTr1GrYMUudWaupYttVwdWuPexHrNDup2MUrFvc2fn2i_VvzIk6CpmezpeSkhHk-IisXxQfey2VkR8Uh8QFj1AdlLUJ44AbdEu4BeDBn7GkwKmBAzmjHmXMgn6dSbGkf_K85nDotHP7DbZPL3Iw
+                    - text: Annika Eats's Kerala Pazham Pori recipe
+                  - text: using sliced ripe plantain coated in a flour and rice-flour batter, or
+                  - link [ref=f2e342] [cursor=pointer]:
+                    - /url: /goto?url=CAEScQHEIkXX24PXlAOiaCW0a1lJZMg01ppgaO06oznIQ-E4-XEfl-7qYCDiYBnUDnnGJMnh57MXcAnUFFMA78Xfq-D_FZ6MQW7bpgLl_5_GkrffPuleLhuWdFac1CBLrv8U5VEflrbIopkzfXi4LEdB3_6b
+                    - text: Ginger Skillet's Inippu Bonda recipe
+                  - text: for sweet, chewy fritters.
+                  - generic [ref=f2e346]:
+                    - link [ref=f2e347] [cursor=pointer]:
+                      - /url: /goto?url=CAEScQHEIkXX24PXlAOiaCW0a1lJZMg01ppgaO06oznIQ-E4-XEfl-7qYCDiYBnUDnnGJMnh57MXcAnUFFMA78Xfq-D_FZ6MQW7bpgLl_5_GkrffPuleLhuWdFac1CBLrv8U5VEflrbIopkzfXi4LEdB3_6b
+                    - button [ref=f2e348] [cursor=pointer]:
+                      - generic [ref=f2e350]:
+                        - generic [ref=f2e351]: Ginger Skillet
+                        - generic [ref=f2e352]: "+1"
+                - generic [ref=f2e355]:
+                  - text: Would you like a
+                  - link [ref=f2e358] [cursor=pointer]:
+                    - strong [ref=f2e363]: crispy South Indian pazham pori
+                  - text: version, an
+                  - link [ref=f2e366] [cursor=pointer]:
+                    - strong [ref=f2e371]: eggless or vegan
+                  - text: swap, or
+                  - link [ref=f2e374] [cursor=pointer]:
+                    - strong [ref=f2e379]: air-fryer
+                  - text: instructions?
+            - generic [ref=f2e385]:
+              - generic [ref=f2e386]:
+                - status [ref=f2e387]
+                - button [ref=f2e389] [cursor=pointer]
+              - button [ref=f2e399] [cursor=pointer]
+              - generic [ref=f2e405]:
+                - button [ref=f2e407] [cursor=pointer]
+                - button [ref=f2e412] [cursor=pointer]
+              - button [ref=f2e419] [cursor=pointer]
+              - button [ref=f2e425] [cursor=pointer]:
+                - generic [ref=f2e426]: "+7"
+        - button "Show more AI Overview" [ref=f2e436]:
+          - generic [ref=f2e437] [cursor=pointer]: Show more
+      - generic [ref=f2e444]:
+        - generic [ref=f2e448]:
+          - generic [ref=f2e451]:
+            - heading "Web results" [level=2] [ref=f2e452]
+            - generic [ref=f2e453]:
+              - generic [ref=f2e456]:
+                - link "Easy Banana Fritters Recipe Allrecipes https://www.allrecipes.com › ... › Quick Bread Recipes" [ref=f2e458] [cursor=pointer]:
+                  - /url: /goto?url=CAESeAHEIkXXAU_ikYADnrk-gDzRXHLz-PYJynIPD7Qd1L0ZiF3y74W0Lli5LukzgNrijpm3LpoYKMlD46XVnfFf6vQdTZkLORBVcYbTqnv02OztxSVkxmnI3QsEnvIYPBXztDfDvdTnMTutxRIkE1q6AjLw28xrxqzSYA&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                  - heading "Easy Banana Fritters Recipe" [level=3] [ref=f2e459]
+                  - generic [ref=f2e465]:
+                    - generic [ref=f2e466]: Allrecipes
+                    - generic [ref=f2e468]: https://www.allrecipes.com › ... › Quick Bread Recipes
+                - button "About this result" [ref=f2e474] [cursor=pointer]
+              - generic [ref=f2e480]:
+                - generic [ref=f2e481]: 5 Oct 2026 —
+                - generic [ref=f2e482]:
+                  - emphasis [ref=f2e483]: In a large bowl, mash bananas
+                  - text: . Mix in eggs, milk, and margarine until smooth. Stir in flour mixture. Heat 1/2 inch oil ...
+                - link "Read more" [ref=f2e484] [cursor=pointer]:
+                  - /url: /goto?url=CAESxAEBxCJF1-QJyT6Za468P_45-zk3rLzxtIBV18h5SDiVy_LtUbVtkQgvLjxT00Dm-TRK4jvA5l2kAc37SW2RsT9Y6IU5-nkRgJbfoCx3hC_geLW7jO2w9wIn44yYibSk4WamcE6k6yg_4X_D7eSWhkZyLfUqcY5y_WIgj3eqrZb3fhZR6M4mOpn_Bz7yNbg-mkPfuYuH3GweVqfrgBbc1k6thTg4egOg9LZAGiiHGW-NbEnpvHasz9Ian0HSAsYqGcse5ejM&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+              - link [aria-hidden] [ref=f2e487] [cursor=pointer]:
+                - /url: /goto?url=CAESeAHEIkXX9NwnUjhNfNecqT61H5210rsL2F5mRrer6ynHkMNKowVTyet3rtdTBd2f3zohsoCk_Xe7zU7rNr6gsfjZQ1KMW3v_zPTp1V7qRQeN9de2vUf9VhGawEXXLXnkKA_hA4q_J46JU24664B9oa7acK8BXXQxCA&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+              - generic [ref=f2e491]:
+                - img "Rated 4.3 out of 5, (240) user reviews" [ref=f2e492]: 4.3(240)
+                - text: · 15 mins
+          - generic [ref=f2e501]:
+            - heading "Recipes" [level=3] [ref=f2e503]
+            - generic [ref=f2e505]:
+              - generic [ref=f2e506]:
+                - generic [ref=f2e510]:
+                  - link "Easy Banana Fritters Allrecipes Rated 4.3 out of 5, 240 user reviews 15 mins Cinnamon, milk, eggs, baking powder, ripe bananas" [ref=f2e512] [cursor=pointer]:
+                    - /url: /goto?url=CAESeAHEIkXX9NwnUjhNfNecqT61H5210rsL2F5mRrer6ynHkMNKowVTyet3rtdTBd2f3zohsoCk_Xe7zU7rNr6gsfjZQ1KMW3v_zPTp1V7qRQeN9de2vUf9VhGawEXXLXnkKA_hA4q_J46JU24664B9oa7acK8BXXQxCA&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                    - generic [ref=f2e518]:
+                      - heading "Easy Banana Fritters" [level=3] [ref=f2e519]
+                      - generic [ref=f2e520]: Allrecipes
+                      - img "Rated 4.3 out of 5, 240 user reviews" [ref=f2e524]: 4.3(240)
+                      - generic [ref=f2e528]: 15 mins
+                      - generic [ref=f2e529]: Cinnamon, milk, eggs, baking powder, ripe bananas
+                  - button "Add Easy Banana Fritters to saves list" [ref=f2e533]:
+                    - generic [ref=f2e534] [cursor=pointer]
+                - generic [ref=f2e542]:
+                  - link "Easy Jamaican Banana Fritters My Forking Life Rated 4.8 out of 5, 113 user reviews 15 mins Brown sugar, cinnamon, ripe bananas, all purpose flour, vanilla extract" [ref=f2e544] [cursor=pointer]:
+                    - /url: /goto?url=CAESaQHEIkXXx9ihTf_RvyjwPMVhX5iJ_JsBdxavUWMXNcQfq6oNBUO7ay1NMTSb2u5VrN8yWUORzh9_9J4p40UVNvHuuDx1KYAS74fDZqNzwUAXIt7VwAg-mZmkUtHDEXaRO8HwjGbdMKh-wA&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                    - generic [ref=f2e550]:
+                      - heading "Easy Jamaican Banana Fritters" [level=3] [ref=f2e551]
+                      - generic [ref=f2e552]: My Forking Life
+                      - img "Rated 4.8 out of 5, 113 user reviews" [ref=f2e556]: 4.8(113)
+                      - generic [ref=f2e560]: 15 mins
+                      - generic [ref=f2e561]: Brown sugar, cinnamon, ripe bananas, all purpose flour, vanilla extract
+                  - button "Add Easy Jamaican Banana Fritters to saves list" [ref=f2e565]:
+                    - generic [ref=f2e566] [cursor=pointer]
+                - generic [ref=f2e574]:
+                  - link "Ripe Banana Fritters Nestlé Recipes No reviews Evaporated milk, brown sugar, eggs, baking powder, ripe bananas" [ref=f2e576] [cursor=pointer]:
+                    - /url: /goto?url=CAESfgHEIkXXJ0-bUOpxTZ_9muVHdhIGqnxTNoyLpbwIMtIw0mk6QjIm0CeUba_T3PL9YDc8qnZcxa_8gMmhc983I5F7j1_d6i6jf-6Xm1sSBUajCejtdHGSASV0Pz2drt0mqKTzr3OP9xqrPHEcAYLWuFqLdi--jstia0_iq76lBw&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                    - generic [ref=f2e582]:
+                      - heading "Ripe Banana Fritters" [level=3] [ref=f2e583]
+                      - generic [ref=f2e584]: Nestlé Recipes
+                      - generic [ref=f2e586]: No reviews
+                      - generic [ref=f2e589]: Evaporated milk, brown sugar, eggs, baking powder, ripe bananas
+                  - button "Add Ripe Banana Fritters to saves list" [ref=f2e593]:
+                    - generic [ref=f2e594] [cursor=pointer]
+              - button "More recipes" [ref=f2e601]:
+                - separator [aria-hidden] [ref=f2e602]
+          - generic [ref=f2e614]:
+            - generic [ref=f2e616]:
+              - heading "Videos" [level=2] [ref=f2e617]
+              - button "About this result" [ref=f2e622] [cursor=pointer]
+            - generic [ref=f2e628]:
+              - generic [ref=f2e633]:
+                - generic [ref=f2e634]:
+                  - generic [ref=f2e635]:
+                    - link [ref=f2e637] [cursor=pointer]:
+                      - /url: /goto?url=CAESZgHEIkXX1oYfc4MTb2L1LE_0TxArYA4mgKGYATE9AGAXGDqATbNog8ThlpdoJrgV1qHwO3Fzyn7gO3-E3g88EtYpoWTCHZpx-NGDeonacoGbjD0MNnWcvUMqDG2PgFC5zCL3_Nm33Q&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                      - heading "BANANA FRITTERS \\\\ Don't throw out overripe bananas YouTube Racquel’s Caribbean Cuisine 28 Oct 2022" [level=3] [ref=f2e638]:
+                        - generic [ref=f2e639]: BANANA FRITTERS \\ Don't throw out overripe bananas
+                        - generic [ref=f2e643]:
+                          - generic [ref=f2e644]:
+                            - text: YouTube
+                            - generic [ref=f2e645]: · Racquel’s Caribbean Cuisine
+                          - generic [ref=f2e646]: 28 Oct 2022
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic [aria-hidden]:
+                              - text: YouTube
+                              - generic: · Racquel’s Caribbean Cuisine
+                        - button "About this result" [ref=f2e650] [cursor=pointer]
+                  - button "BANANA FRITTERS \\\\ Don't throw out overripe bananas by Racquel’s Caribbean Cuisine on YouTube. Play on Google. 2:53" [ref=f2e655] [cursor=pointer]:
+                    - generic [ref=f2e662]: 2:53
+                - generic [ref=f2e669]: Transform overripe bananas into delicious, easy-to-make banana fritters with sugar, vanilla, cinnamon, and nutmeg.
+              - generic [ref=f2e680]:
+                - generic [ref=f2e681]:
+                  - link [ref=f2e683] [cursor=pointer]:
+                    - /url: /goto?url=CAESZgHEIkXXYv3FdDCvE83K6u_JdWyVM3sviVgsZW7KJkgAl8P7RoKvfqnDcmcHYVYX8r65daCiYsPre245Yo88YxWTQOrz6lSmSXTct8EIL55QR0pJ64cmV4aai9QW55zQKm2_QnI7OA&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                    - heading "How to Make Perfect Banana Fritters | Easy Recipe for Overripe ... YouTube Cooking Mate 28 Sept 2024" [level=3] [ref=f2e684]:
+                      - generic [ref=f2e685]: How to Make Perfect Banana Fritters | Easy Recipe for Overripe ...
+                      - generic [ref=f2e689]:
+                        - generic [ref=f2e690]:
+                          - text: YouTube
+                          - generic [ref=f2e691]: · Cooking Mate
+                        - generic [ref=f2e692]: 28 Sept 2024
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic [aria-hidden]:
+                            - text: YouTube
+                            - generic: · Cooking Mate
+                      - button "About this result" [ref=f2e696] [cursor=pointer]
+                - button "How to Make Perfect Banana Fritters | Easy Recipe for Overripe ... by Cooking Mate on YouTube. Play on Google. 3:03" [ref=f2e701] [cursor=pointer]:
+                  - generic [ref=f2e711]: 3:03
+              - generic [ref=f2e723]:
+                - generic [ref=f2e724]:
+                  - generic [ref=f2e725]:
+                    - link [ref=f2e727] [cursor=pointer]:
+                      - /url: /goto?url=CAESZgHEIkXX5VfiaRfLmbEulIa999pPtAPgcJGAAcDXM2zXljd6iieaDZG1aSOq6HdP-vP0JdPokUH9zhAwiTIVwfGiOOxbx97SL75wKfilHf5k_xlJWejySgs7ppsDxtFNufG8sogKLA&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                      - heading "CRISPY FRIED BANANA | BANANA FRITTERS | YUMMY YouTube Yummy 19 Nov 2020" [level=3] [ref=f2e728]:
+                        - generic [ref=f2e729]: CRISPY FRIED BANANA | BANANA FRITTERS | YUMMY
+                        - generic [ref=f2e733]:
+                          - generic [ref=f2e734]:
+                            - text: YouTube
+                            - generic [ref=f2e735]: · Yummy
+                          - generic [ref=f2e736]: 19 Nov 2020
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic [aria-hidden]:
+                              - text: YouTube
+                              - generic: · Yummy
+                        - button "About this result" [ref=f2e740] [cursor=pointer]
+                  - button "CRISPY FRIED BANANA | BANANA FRITTERS | YUMMY by Yummy on YouTube. Play on Google. 3:02" [ref=f2e745] [cursor=pointer]:
+                    - generic [ref=f2e755]: 3:02
+                - button "6 key moments in this video" [ref=f2e766] [cursor=pointer]
+            - link "View all videos" [ref=f2e778] [cursor=pointer]:
+              - /url: /search?sca_esv=b043f4c84079750a&udm=vids&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&q=banana+fritters+recipe&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8ccDKAJ6BAhSEAU
+              - separator [aria-hidden] [ref=f2e779]
+              - generic [ref=f2e780]: View all
+          - generic [ref=f2e790]:
+            - heading "People also ask" [level=2] [ref=f2e792]
+            - generic [ref=f2e793]:
+              - button "How to make easy banana fritters?" [ref=f2e799] [cursor=pointer]
+              - button "What is the best recipe for banana fritters?" [ref=f2e813] [cursor=pointer]
+              - button "What is the secret to making good fritters?" [ref=f2e827] [cursor=pointer]
+              - button "How to get banana fritters crispy?" [ref=f2e841] [cursor=pointer]
+          - generic [ref=f2e851]:
+            - heading "Web results" [level=2] [ref=f2e852]
+            - generic [ref=f2e853]:
+              - generic [ref=f2e856]:
+                - link "Banana Fritters The Quicker Kitchen https://thequickerkitchen.com › banana-fritters" [ref=f2e858] [cursor=pointer]:
+                  - /url: /goto?url=CAESaQHEIkXXlJrB7bdBMWoUeYwri3ASOk_xAoCBHhVUBf0yKCN6zc4cJK1QLilMVC8kUPc14oOW6jrC54TWq05p84WReLBr-kbHOGg_h488WUh1vIKoAXKWBpGuydfUGeZSdNiMw8pIFlPK9A&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                  - heading "Banana Fritters" [level=3] [ref=f2e859]
+                  - generic [ref=f2e865]:
+                    - generic [ref=f2e866]: The Quicker Kitchen
+                    - generic [ref=f2e868]: https://thequickerkitchen.com › banana-fritters
+                - button "About this result" [ref=f2e874] [cursor=pointer]
+              - generic [ref=f2e880]:
+                - generic [ref=f2e881]: 9 Jul 2024 —
+                - generic [ref=f2e882]:
+                  - emphasis [ref=f2e883]: Ingredients
+                  - text: · 3 large overly ripe bananas peeled · scant 1 1/2 cups flour · 1/2 tsp salt · 1/4 cup sugar · 1 tsp baking powder · 1 1/4 tsp vanilla ...
+                - link "Read more" [ref=f2e884] [cursor=pointer]:
+                  - /url: /goto?url=CAESzQIBxCJF10V1wtjtRBAMKvdD1t-toOljurLKe9xaJaCJBSuP8550HrI6ObFylNK10-pB39dIJzoR_dZEwkFl5VpLnamkkQs24aYpkqdnV8BTC-g6RZn-PlcjsYECEIzrhlzcIodh4IT_BqmRmvN2yKOduMVtAze_tfC_q6LjqSGWq5lGRkDpfDD2covIl46bCIOQUf7j6QUCBnnwGHX07FNWUQ4U-91RoX71i42N-VciQgg6SSZTObe04GQOKpEvBiPfWdMvWYR9ZCZQJ-ZN6DqM_YYMJQqPaDGgT_1Pvr__PY3aNsIlUa16AVpF1I_g9Bi_P2PwKvWuie_uSKBTTGPM28Zg5_OUuuHb7EHY1l-M-zESquoaVZCP6BKpU85OW3hkGQwW4-Ic-gTYJRPyGA8W8TDU-ZBiACnAgbTX94ASbYNKfZMJliqlTFyTT3M&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+              - link [aria-hidden] [ref=f2e887] [cursor=pointer]:
+                - /url: /goto?url=CAESaQHEIkXX-b00fSb-cvToQvGOLsbXX489DMDvivO0_BgC7RIrcHZ_-MVJcBilLNZoMNJeEigsf3hpmFRIKvd2XOrjg-faRkwiYYboyzLQh2vMeQJWhU187XQbvmOcNqNXBaDX26FTS15N9w&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+              - generic [ref=f2e891]:
+                - img "Rated 5.0 out of 5, (1) user reviews" [ref=f2e892]: 5.0(1)
+                - text: · 15 mins
+          - generic [ref=f2e899]:
+            - generic [ref=f2e902]:
+              - link "How to make Banana fritters | Inippu bonda recipe Ginger Skillet https://gingerskillet.com › Recipes › Desserts" [ref=f2e904] [cursor=pointer]:
+                - /url: /goto?url=CAEScQHEIkXXdBIuMM5lgTL7hUNk6poRm3OA_vCqUyhOrcGYDljXLmdmaDuSC7-Q5kIbBVJ0HFw7jo4Dz4shbgHN1XVNmWwF5oBu7S6zeNcBXHNPwcGLs4WHLNLw0cDOovXfH1uNg4rt8OJv4WdV-TcVfOLO&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                - heading "How to make Banana fritters | Inippu bonda recipe" [level=3] [ref=f2e905]
+                - generic [ref=f2e911]:
+                  - generic [ref=f2e912]: Ginger Skillet
+                  - generic [ref=f2e914]: https://gingerskillet.com › Recipes › Desserts
+              - button "About this result" [ref=f2e920] [cursor=pointer]
+            - generic [ref=f2e926]:
+              - generic [ref=f2e927]: 30 Oct 2019 —
+              - generic [ref=f2e928]:
+                - text: So we need
+                - emphasis [ref=f2e929]: about 4 medium-sized bananas
+                - text: ", 1 tablespoon semolina, 3 tablespoons all-purpose flour, 2 tablespoons granulated sugar, 1 teaspoon dark ..."
+              - link "Read more" [ref=f2e930] [cursor=pointer]:
+                - /url: /goto?url=CAESvQEBxCJF1-A9PuqgT6MBhrOLwvk4n8pNz8m4eqm_GGEAEq4_bLeUP7E1Lzl14B-KjSJeYSM8g76cBvmJV6Y1fbtHAdFMVeHjvq7WPgUYjqauL1pepsEqlk9lCRyC6xmTg7GShhNdEOmA89k4xsAbqJWY5Qe3emoSk6eNjVqqQMnPFkIF4I3ivsKtZE5moKtQwufEXxQSXiLTtsU5jwm94dqikVmVg6K6FjzAYtsoCS4sw8Vm2fpbF1FORVbz9UE&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+            - link [aria-hidden] [ref=f2e933] [cursor=pointer]:
+              - /url: /goto?url=CAEScQHEIkXXe7Ow8MiVEjmbL1DMXc1qw1_G5ZmGvZrDStt3-xBCvvQe1VJ6BjXLhA1AY-GQnJNOWKfh3v0343PUPVFROy1icPMv10efwopP0ROQ1O8m_nrOsThemqVhlxi4hLGRGkNMhOqPTeufOsGDZBU-&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+            - generic [ref=f2e937]:
+              - img "Rated 5.0 out of 5, (1) user reviews" [ref=f2e938]: 5.0(1)
+              - text: · 20 mins
+          - generic [ref=f2e945]:
+            - generic [ref=f2e948]:
+              - link "Kerala Pazham Pori – Banana Fritters Recipe Annika Eats https://annikaeats.com › kerala-pazham-pori-banana-frit..." [ref=f2e950] [cursor=pointer]:
+                - /url: /goto?url=CAESfAHEIkXXRWzySRUQCp7cU36HWooBy3J3fDWcUtkJmMFBmmdeM9P0XZD4WijVknQ8EJCeZjsydYjp_Gw0uvS0shDB8o2n198nSebEq900krqKid5mP8ySTYYCRpNwijzZJQG8__xfmltJa6yMY-RjWU6bIq0VXY80Xsr8dUY&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                - heading "Kerala Pazham Pori – Banana Fritters Recipe" [level=3] [ref=f2e951]
+                - generic [ref=f2e957]:
+                  - generic [ref=f2e958]: Annika Eats
+                  - generic [ref=f2e960]: https://annikaeats.com › kerala-pazham-pori-banana-frit...
+              - button "About this result" [ref=f2e966] [cursor=pointer]
+            - generic [ref=f2e973]:
+              - emphasis [ref=f2e974]: Ingredients
+              - text: 2 Indian Plantain/Banana/Nendram pazham halved and sliced lengthwise 1/2 cup Flour 2 tbsp Rice flour 1/2 tsp Cardamom powder 1/4 tsp Turmeric powder
+            - link [aria-hidden] [ref=f2e977] [cursor=pointer]:
+              - /url: /goto?url=CAESfAHEIkXXaxzrq32cx6F6iG2g0lllqdciTBwPVjHHXcFOzSbkcD4AJ-n7Ndngkxx1oYNPxtXQ_cUGDo1LnkNaso_tRZWX2DSvGLotDx-3Bs2FiR91HxQhussjBfNl4muYtVEc2OMUTwMq9qInor2SD1zZwqz1PrsEIfXMGNY&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+            - generic [ref=f2e980]: 15 mins
+          - generic [ref=f2e985]:
+            - heading "Short videos" [level=2] [ref=f2e987]
+            - generic [ref=f2e989]:
+              - list [ref=f2e991]:
+                - listitem [ref=f2e992]:
+                  - generic [ref=f2e995]:
+                    - generic [ref=f2e997]:
+                      - link "Delicious Banana Fritter Recipe by Recipe30 by Recipe30 on Facebook. Play on Facebook. 2:48" [ref=f2e999] [cursor=pointer]:
+                        - /url: /goto?url=CAESkgEBxCJF112EgHxPK2iDYwjaet62zVekiA7esQAj9DonywagQf89aRp7uIWw83qxfbQ8OFWrvSfRkZWV-h1XisgA8Vs_KZtkvtKLsRQunSa7zGL8sxfJsncuPhoNLvg23nWc58PjNoqXyrZAVKEyie1Jqf9cRWWDg677qtVumJ5Mcgbs-RA2Xflkfdmy1NzGIPzPHg&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1000]: 2:48
+                      - link "Delicious Banana Fritter Recipe by Recipe30 Facebook · Recipe30" [ref=f2e1009] [cursor=pointer]:
+                        - /url: /goto?url=CAESkgEBxCJF112EgHxPK2iDYwjaet62zVekiA7esQAj9DonywagQf89aRp7uIWw83qxfbQ8OFWrvSfRkZWV-h1XisgA8Vs_KZtkvtKLsRQunSa7zGL8sxfJsncuPhoNLvg23nWc58PjNoqXyrZAVKEyie1Jqf9cRWWDg677qtVumJ5Mcgbs-RA2Xflkfdmy1NzGIPzPHg&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1010]:
+                          - heading "Delicious Banana Fritter Recipe by Recipe30" [level=3] [ref=f2e1012]
+                          - generic [ref=f2e1014]: Facebook · Recipe30
+                    - button "About this result" [ref=f2e1024] [cursor=pointer]
+                - listitem [ref=f2e1029]:
+                  - generic [ref=f2e1033]:
+                    - generic [ref=f2e1035]:
+                      - button "How to Make Jamaican Banana Fritters at Home! by Jehan Powell on YouTube. Play on Google. 0:39" [ref=f2e1037] [cursor=pointer]:
+                        - generic [ref=f2e1038]: 0:39
+                      - link "How to Make Jamaican Banana Fritters at Home! YouTube · Jehan Powell" [ref=f2e1054] [cursor=pointer]:
+                        - /url: /goto?url=CAESZQHEIkXXNgIX0u_YNjOMBMkCKYH58ptXoD0LEs8_B-QdqYQpQMGfIwYVmXCS04Bu6_K41h03EIqJj8uRuLw6fZZDsBMmov2RudquSFX1Pxuq9gKcX8ELzfE0a3x5TSu4UWdNYWSo&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1055]:
+                          - heading "How to Make Jamaican Banana Fritters at Home!" [level=3] [ref=f2e1057]
+                          - generic [ref=f2e1059]: YouTube · Jehan Powell
+                    - button "About this result" [ref=f2e1069] [cursor=pointer]
+                - listitem [ref=f2e1074]:
+                  - generic [ref=f2e1077]:
+                    - generic [ref=f2e1079]:
+                      - link "Too many bananas = Banana Fritters. An easy snack or ... by Typhanie Stewart on Instagram. Play on Instagram. 0:29" [ref=f2e1081] [cursor=pointer]:
+                        - /url: /goto?url=CAESbAHEIkXXU2zEZFJoGPqye4oXYmbVEZQL_O-KWv8bGBBrdQsOLo2tc0_r_Gf0nD_CQS-qVz9fhdv9BkQkb5auHpx41b-QD6K5yz5upQjJ6aekXgDpCcoVP7ffqUzVPJ4Cy4_TM5ovL_67Qo3LDA&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1082]: 0:29
+                      - link "Too many bananas = Banana Fritters. An easy snack or ... Instagram · Typhanie Stewart" [ref=f2e1091] [cursor=pointer]:
+                        - /url: /goto?url=CAESbAHEIkXXU2zEZFJoGPqye4oXYmbVEZQL_O-KWv8bGBBrdQsOLo2tc0_r_Gf0nD_CQS-qVz9fhdv9BkQkb5auHpx41b-QD6K5yz5upQjJ6aekXgDpCcoVP7ffqUzVPJ4Cy4_TM5ovL_67Qo3LDA&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1092]:
+                          - heading "Too many bananas = Banana Fritters. An easy snack or ..." [level=3] [ref=f2e1094]
+                          - generic [ref=f2e1096]: Instagram · Typhanie Stewart
+                    - button "About this result" [ref=f2e1106] [cursor=pointer]
+                - listitem [ref=f2e1111]:
+                  - generic [ref=f2e1114]:
+                    - generic [ref=f2e1116]:
+                      - 'link "Banana Fritters with Jaggery and Coconut: Nei Appam Twist ... by Archana''s Kitchen on Facebook. Play on Facebook. 0:28" [ref=f2e1118] [cursor=pointer]':
+                        - /url: /goto?url=CAESqwEBxCJF1930hh4Slyyu5AQilyUlFGmJP-h0k91Hnvkm6AHijizfdeHHZvUG2_b38h16voWzYAqE7NeEBD2nvyeWvKDkGpIBdNZZx50kx8gxB4l6E5gIfRYzGXkMqRYLQvwKEWiRECIoTH8iEc1yByVg0GmaB70YcU9qwJ3AadvHE_hrw6pAkAlcMaPD1-UaaIDjvcZnf6inBOIT21l-zmgqlerLuLghXFX7bEg&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1119]: 0:28
+                      - 'link "Banana Fritters with Jaggery and Coconut: Nei Appam Twist ... Facebook · Archana''s Kitchen" [ref=f2e1128] [cursor=pointer]':
+                        - /url: /goto?url=CAESqwEBxCJF1930hh4Slyyu5AQilyUlFGmJP-h0k91Hnvkm6AHijizfdeHHZvUG2_b38h16voWzYAqE7NeEBD2nvyeWvKDkGpIBdNZZx50kx8gxB4l6E5gIfRYzGXkMqRYLQvwKEWiRECIoTH8iEc1yByVg0GmaB70YcU9qwJ3AadvHE_hrw6pAkAlcMaPD1-UaaIDjvcZnf6inBOIT21l-zmgqlerLuLghXFX7bEg&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1129]:
+                          - 'heading "Banana Fritters with Jaggery and Coconut: Nei Appam Twist ..." [level=3] [ref=f2e1131]'
+                          - generic [ref=f2e1133]: Facebook · Archana's Kitchen
+                    - button "About this result" [ref=f2e1143] [cursor=pointer]
+                - listitem [ref=f2e1148]:
+                  - generic [ref=f2e1151]:
+                    - generic [ref=f2e1153]:
+                      - link "Banana Fritters | Ripe Banana Fritters | Plantain Fritters by Passion2cook on Facebook. Play on Facebook. 2:25" [ref=f2e1155] [cursor=pointer]:
+                        - /url: /goto?url=CAESwQEBxCJF17YsBOEcTLTATkQzscVjr0OgXAK4_p1g3xLMnVocDakhTIFVEPJnuE4HI38R7tmPYZtUM1itamvTkVJuN8_E2SOpqXH4_5H0l7z_svFJ8U0kQT_XUhfpf6BVD1pcY5Nz9Iayuul0d-QhReLpJYOGXqOh9TNCUvult4t8tyblCRqudu7sDnM7NHG3A-DXrbeSinN2SGAGqFsxl-WA8cwoHsbbRmteRc3gb_OVI4CQ6qUCsvhNAoy-GQsaMnzo&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1156]: 2:25
+                      - link "Banana Fritters | Ripe Banana Fritters | Plantain Fritters Facebook · Passion2cook" [ref=f2e1165] [cursor=pointer]:
+                        - /url: /goto?url=CAESwQEBxCJF17YsBOEcTLTATkQzscVjr0OgXAK4_p1g3xLMnVocDakhTIFVEPJnuE4HI38R7tmPYZtUM1itamvTkVJuN8_E2SOpqXH4_5H0l7z_svFJ8U0kQT_XUhfpf6BVD1pcY5Nz9Iayuul0d-QhReLpJYOGXqOh9TNCUvult4t8tyblCRqudu7sDnM7NHG3A-DXrbeSinN2SGAGqFsxl-WA8cwoHsbbRmteRc3gb_OVI4CQ6qUCsvhNAoy-GQsaMnzo&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1166]:
+                          - heading "Banana Fritters | Ripe Banana Fritters | Plantain Fritters" [level=3] [ref=f2e1168]
+                          - generic [ref=f2e1170]: Facebook · Passion2cook
+                    - button "About this result" [ref=f2e1180] [cursor=pointer]
+                - listitem [ref=f2e1185]:
+                  - generic [ref=f2e1188]:
+                    - generic [ref=f2e1190]:
+                      - 'link "Easy Banana Fritters Recipe: Crispy Golden Dessert From ... by Eisha-Marie Eisel on Facebook. Play on Facebook. 2:37" [ref=f2e1192] [cursor=pointer]':
+                        - /url: /goto?url=CAESzQEBxCJF1-PXcSJsBj0OVJdxWyifDNxpryqoA2WgbYYfHjfc8Xgbj9R7xguR--TONVGulUrYTZQx2_PHUaEN8WFyB30cxPNjtqYLjRTmeRt6HuUpUgrrTL5R-MrLMFVZh8HlhesCeKcGjwUEJSjSqjvGDwdRT0XDJ3QUNl5Wbv2Ywp9bPv_Lbp01YLUAcGoMJVUpLx5JcoCsoj9s4U0CgXZpYzwOigixITrnNeeYm_uy_lN1wvpWm3Q4yuqOnWf6Jct5K7ygXnGsrGIjiHfi&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1193]: 2:37
+                      - 'link "Easy Banana Fritters Recipe: Crispy Golden Dessert From ... Facebook · Eisha-Marie Eisel" [ref=f2e1202] [cursor=pointer]':
+                        - /url: /goto?url=CAESzQEBxCJF1-PXcSJsBj0OVJdxWyifDNxpryqoA2WgbYYfHjfc8Xgbj9R7xguR--TONVGulUrYTZQx2_PHUaEN8WFyB30cxPNjtqYLjRTmeRt6HuUpUgrrTL5R-MrLMFVZh8HlhesCeKcGjwUEJSjSqjvGDwdRT0XDJ3QUNl5Wbv2Ywp9bPv_Lbp01YLUAcGoMJVUpLx5JcoCsoj9s4U0CgXZpYzwOigixITrnNeeYm_uy_lN1wvpWm3Q4yuqOnWf6Jct5K7ygXnGsrGIjiHfi&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1203]:
+                          - 'heading "Easy Banana Fritters Recipe: Crispy Golden Dessert From ..." [level=3] [ref=f2e1205]'
+                          - generic [ref=f2e1207]: Facebook · Eisha-Marie Eisel
+                    - button "About this result" [ref=f2e1217] [cursor=pointer]
+                - listitem [ref=f2e1222]:
+                  - generic [ref=f2e1225]:
+                    - generic [ref=f2e1227]:
+                      - link "Crispy fried banana fritters with wheat flour | SuperYummy by SuperYummy on Facebook. Play on Facebook. 0:15" [ref=f2e1229] [cursor=pointer]:
+                        - /url: /goto?url=CAESpgEBxCJF10sDo7apvx_4zTazf5CvuOdJCu1bFHZudyaZAcZkQjvX6SqSn8UUOzJrVxuNLNmtzqqY249XO2TbG_UxU_RzRt3kyriUicBb2R1HGh7fJq5GbIG5fz7OTjjsnBvsscqa8aIo-6CXZcFX84ieDyseg-93r3dxDTmY_aY3IsKyuJxKpbuqiZhgofU6ifUBFWZYOqCEltMrggPF3sXdTSYPa5Lc&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1230]: 0:15
+                      - link "Crispy fried banana fritters with wheat flour | SuperYummy Facebook · SuperYummy" [ref=f2e1239] [cursor=pointer]:
+                        - /url: /goto?url=CAESpgEBxCJF10sDo7apvx_4zTazf5CvuOdJCu1bFHZudyaZAcZkQjvX6SqSn8UUOzJrVxuNLNmtzqqY249XO2TbG_UxU_RzRt3kyriUicBb2R1HGh7fJq5GbIG5fz7OTjjsnBvsscqa8aIo-6CXZcFX84ieDyseg-93r3dxDTmY_aY3IsKyuJxKpbuqiZhgofU6ifUBFWZYOqCEltMrggPF3sXdTSYPa5Lc&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1240]:
+                          - heading "Crispy fried banana fritters with wheat flour | SuperYummy" [level=3] [ref=f2e1242]
+                          - generic [ref=f2e1244]: Facebook · SuperYummy
+                    - button "About this result" [ref=f2e1254] [cursor=pointer]
+                - listitem [ref=f2e1259]:
+                  - generic [ref=f2e1262]:
+                    - generic [ref=f2e1264]:
+                      - link "Fried banana fritters with wheat flour recipe — easy homemade ... by Super Recipes on Facebook. Play on Facebook. 0:15" [ref=f2e1266] [cursor=pointer]:
+                        - /url: /goto?url=CAESvQEBxCJF11A7WpyExOiYiWJBHkFZJ5b7XGIT2ae2PUO2mZQy5ovWLBfhjo3WgJ8X2y_HLP2AFntKwowI_wyA_UWgIeOEdgD74S0r_jl-OsgAlaWoIwtf8pQm6NmcPTl31WwmDdz93_HbyqDu4bB5KWMdp30mcHE3yUBe-8p7cLe6gXHHmd7MLYCf-YOPLw_2RpjijuR1vOp_ujhd4uTshBUXy8CvNXmypLaq4x88OvnUWIKHOyQqYiCuy9WdZek&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1267]: 0:15
+                      - link "Fried banana fritters with wheat flour recipe — easy homemade ... Facebook · Super Recipes" [ref=f2e1279] [cursor=pointer]:
+                        - /url: /goto?url=CAESvQEBxCJF11A7WpyExOiYiWJBHkFZJ5b7XGIT2ae2PUO2mZQy5ovWLBfhjo3WgJ8X2y_HLP2AFntKwowI_wyA_UWgIeOEdgD74S0r_jl-OsgAlaWoIwtf8pQm6NmcPTl31WwmDdz93_HbyqDu4bB5KWMdp30mcHE3yUBe-8p7cLe6gXHHmd7MLYCf-YOPLw_2RpjijuR1vOp_ujhd4uTshBUXy8CvNXmypLaq4x88OvnUWIKHOyQqYiCuy9WdZek&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1280]:
+                          - heading "Fried banana fritters with wheat flour recipe — easy homemade ..." [level=3] [ref=f2e1282]
+                          - generic [ref=f2e1284]: Facebook · Super Recipes
+                    - button "About this result" [ref=f2e1294] [cursor=pointer]
+                - listitem [ref=f2e1299]:
+                  - generic [ref=f2e1302]:
+                    - generic [ref=f2e1304]:
+                      - link "Banana Fritters🇻🇮 | Shalani Springer by Shalani Springer on Facebook. Play on Facebook. 1:49" [ref=f2e1306] [cursor=pointer]:
+                        - /url: /goto?url=CAESjgEBxCJF1-iTeRLCQZzeDugn_Uic92wtHursuaD8Qh-6tci7vNevggjh9VQGGRxv-LGg-eXEzKlWvASGXCZrkMkdg7vBPg0HLS951vVxScRSs3I27kTuENJayXblCD-xXBk0J4DbOZwdbphIK4RK956w39ABi85Jn12-WpdPfwn6GnOVyd-qUd4xZU0iarCy&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1307]: 1:49
+                      - link "Banana Fritters🇻🇮 | Shalani Springer Facebook · Shalani Springer" [ref=f2e1316] [cursor=pointer]:
+                        - /url: /goto?url=CAESjgEBxCJF1-iTeRLCQZzeDugn_Uic92wtHursuaD8Qh-6tci7vNevggjh9VQGGRxv-LGg-eXEzKlWvASGXCZrkMkdg7vBPg0HLS951vVxScRSs3I27kTuENJayXblCD-xXBk0J4DbOZwdbphIK4RK956w39ABi85Jn12-WpdPfwn6GnOVyd-qUd4xZU0iarCy&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1317]:
+                          - heading "Banana Fritters🇻🇮 | Shalani Springer" [level=3] [ref=f2e1319]
+                          - generic [ref=f2e1321]: Facebook · Shalani Springer
+                    - button "About this result" [ref=f2e1331] [cursor=pointer]
+                - listitem [ref=f2e1336]:
+                  - generic [ref=f2e1339]:
+                    - generic [ref=f2e1341]:
+                      - link "The Best Banana Fritters Recipe by Precious Kitchen by Precious Core on Facebook. Play on Facebook. 1:00" [ref=f2e1343] [cursor=pointer]:
+                        - /url: /goto?url=CAESkwEBxCJF1yjRkUYZiYuJsVzRVqhUNw5duAL9FEujbLKKb2omXElWkGaigVhmYkgzhIgh98XuLrrgOQJ44Psw2eZ3ocpvnVrEHpJw4ByGaHCB0M6uOTDRha-3RwpCawGO7w0qmezvpoX0-O7yByPTZerOOO8F6tV-VDMWLr5HYR6F03BAVkYh_RbMX6M83koBRRUunp8&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1344]: 1:00
+                      - link "The Best Banana Fritters Recipe by Precious Kitchen Facebook · Precious Core" [ref=f2e1353] [cursor=pointer]:
+                        - /url: /goto?url=CAESkwEBxCJF1yjRkUYZiYuJsVzRVqhUNw5duAL9FEujbLKKb2omXElWkGaigVhmYkgzhIgh98XuLrrgOQJ44Psw2eZ3ocpvnVrEHpJw4ByGaHCB0M6uOTDRha-3RwpCawGO7w0qmezvpoX0-O7yByPTZerOOO8F6tV-VDMWLr5HYR6F03BAVkYh_RbMX6M83koBRRUunp8&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                        - generic [ref=f2e1354]:
+                          - heading "The Best Banana Fritters Recipe by Precious Kitchen" [level=3] [ref=f2e1356]
+                          - generic [ref=f2e1358]: Facebook · Precious Core
+                    - button "About this result" [ref=f2e1368] [cursor=pointer]
+              - button [aria-hidden] [ref=f2e1373] [cursor=pointer]
+            - link "More short videos" [ref=f2e1379] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&udm=short_vids&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ3egMegQITBAS
+              - separator [aria-hidden] [ref=f2e1380]
+          - generic [ref=f2e1392]:
+            - generic [ref=f2e1395]:
+              - link "Delicious Banana Fritter Recipe by Recipe30 Facebook · Recipe30 290+ reactions · 2 years ago" [ref=f2e1397] [cursor=pointer]:
+                - /url: /goto?url=CAESkgEBxCJF112EgHxPK2iDYwjaet62zVekiA7esQAj9DonywagQf89aRp7uIWw83qxfbQ8OFWrvSfRkZWV-h1XisgA8Vs_KZtkvtKLsRQunSa7zGL8sxfJsncuPhoNLvg23nWc58PjNoqXyrZAVKEyie1Jqf9cRWWDg677qtVumJ5Mcgbs-RA2Xflkfdmy1NzGIPzPHg&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                - heading "Delicious Banana Fritter Recipe by Recipe30" [level=3] [ref=f2e1398]
+                - generic [ref=f2e1404]:
+                  - generic [ref=f2e1405]: Facebook · Recipe30
+                  - generic [ref=f2e1407]: 290+ reactions · 2 years ago
+              - button "About this result" [ref=f2e1413] [cursor=pointer]
+            - generic [ref=f2e1418]:
+              - link "Delicious Banana Fritter Recipe by Recipe30 by Recipe30 on Facebook. Play on Facebook. 2:48" [ref=f2e1419] [cursor=pointer]:
+                - /url: /goto?url=CAESkgEBxCJF112EgHxPK2iDYwjaet62zVekiA7esQAj9DonywagQf89aRp7uIWw83qxfbQ8OFWrvSfRkZWV-h1XisgA8Vs_KZtkvtKLsRQunSa7zGL8sxfJsncuPhoNLvg23nWc58PjNoqXyrZAVKEyie1Jqf9cRWWDg677qtVumJ5Mcgbs-RA2Xflkfdmy1NzGIPzPHg&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                - generic [ref=f2e1420]: 2:48
+              - generic [ref=f2e1430]: Each banana piece is coated in flour, dipped in the batter, then rolled in shredded coconut. The coated bananas are fried until golden and crisp ...
+          - generic [ref=f2e1435]:
+            - generic [ref=f2e1438]:
+              - link "Jamaican Banana Fritters Ruchik Randhap https://www.ruchikrandhap.com › jamaican-banana-fritters" [ref=f2e1440] [cursor=pointer]:
+                - /url: /goto?url=CAEScgHEIkXX7oiLWiq0CrwVfdZnj2wes7a9ffBMSePHnRbIgoNpRtXNXmM10Ht1NVmT8IO9Cs0SQivF7DPW9I4g63AyxRv_XUOdOw6R5qZUM0Sn8nIKkOT5CT0CWZlTTjBDN2z8h5zld5PG-rzwsffQJE9l8A&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+                - heading "Jamaican Banana Fritters" [level=3] [ref=f2e1441]
+                - generic [ref=f2e1447]:
+                  - generic [ref=f2e1448]: Ruchik Randhap
+                  - generic [ref=f2e1450]: https://www.ruchikrandhap.com › jamaican-banana-fritters
+              - button "About this result" [ref=f2e1456] [cursor=pointer]
+            - generic [ref=f2e1462]:
+              - generic [ref=f2e1463]: 29 Apr 2019 —
+              - generic [ref=f2e1464]:
+                - emphasis [ref=f2e1465]: Ingredients
+                - text: · 1 very ripe banana · 1/4 cup all purpose flour · 2-3 teaspoons sugar · 1/8 teaspoon nutmeg powder · pinch of salt · ghee or oil for ...
+              - link "Read more" [ref=f2e1466] [cursor=pointer]:
+                - /url: /goto?url=CAES0AIBxCJF179j8Ym2ohj1X_rlAVpcG0t-5bfQ2arekUKEZlg4RmfHUiRT6VX3W3G0vJJ2TPqNouVTSMgWACIW5PWVcWPm0h9hGJBND9g4E-O1IQ6_9PuopN7Off441nxdz5Q3ObHLG0SoiChF4KPQ8zHqSTJiC4CSNerazyHe3KZJZNrnRBsXNVen4D0Txi3RT7yo6KfGmcgbhFxqgZNKgpvEqEcg5dCQtvSuzpt8kFi_s3afhiIBmK6e1XRdX6pkYIhIZThd3SxXjvnoJDfeXYLQH58vnor8gnxHLku6OX_R7USd96L5IV1mncyBQt5KwvC0jcE30dCVKZNKPG0oSsQ7UzYFbQThqxdHjV9yOiChhwy8jvV6LOiFh53VbCwB5xx_e64wcyo6StSoFk_DOUrw4DJvursEoji4-s5uvSKE2QOAnr17C-rd_zUqXhmOiJA&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+            - link [aria-hidden] [ref=f2e1469] [cursor=pointer]:
+              - /url: /goto?url=CAEScgHEIkXXRUfqTY4E2FwjBKKiOpIUcPndY_JM79HsNCh2lB47FlgVlPLjNGd5a5bzoNe73z6rkmFP_xe90odpM8afga3zTRkYKAIpcghbsF7lqaYCtWOLVkhYu-0_ZoSouoce9Ff-ln20rLtZJ8UH3jHC1A&gsessionid=d7ym7P_OOdk5c-eshhxa4aprECg4zsLfZtnP_1atTiBWi4ACgMf4KQ
+            - generic [ref=f2e1473]:
+              - img "Rated 5.0 out of 5, (2) user reviews" [ref=f2e1474]: 5.0(2)
+              - text: · 20 mins
+        - generic [ref=f2e1479]:
+          - generic [ref=f2e1484]:
+            - heading "People also search for" [level=2] [ref=f2e1486]
+            - generic [ref=f2e1488]:
+              - generic [ref=f2e1489]:
+                - link "Jamaican banana fritters" [ref=f2e1493] [cursor=pointer]:
+                  - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&q=Jamaican+banana+fritters&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ1QJ6BAgnEAE
+                - link "Simple banana fritters recipe" [ref=f2e1507] [cursor=pointer]:
+                  - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&q=Simple+banana+fritters+recipe&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ1QJ6BAgxEAE
+                - link "Banana fritters recipe Indian" [ref=f2e1521] [cursor=pointer]:
+                  - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&q=Banana+fritters+recipe+Indian&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ1QJ6BAgvEAE
+                - link "Chinese banana fritters recipe" [ref=f2e1535] [cursor=pointer]:
+                  - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&q=Chinese+banana+fritters+recipe&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ1QJ6BAguEAE
+              - generic [ref=f2e1546]:
+                - link "Banana fritters recipe Goan" [ref=f2e1550] [cursor=pointer]:
+                  - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&q=Banana+fritters+recipe+Goan&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ1QJ6BAgtEAE
+                - link "Banana fritters recipe Thai" [ref=f2e1564] [cursor=pointer]:
+                  - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&q=Banana+fritters+recipe+Thai&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ1QJ6BAgrEAE
+                - link "Crispy banana fritters recipe" [ref=f2e1578] [cursor=pointer]:
+                  - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&q=Crispy+banana+fritters+recipe&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ1QJ6BAgqEAE
+                - link "Healthy banana fritters recipe" [ref=f2e1592] [cursor=pointer]:
+                  - /url: /search?sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&q=Healthy+banana+fritters+recipe&sa=X&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ1QJ6BAgpEAE
+          - navigation [ref=f2e1603]:
+            - heading "Page navigation" [level=1] [ref=f2e1604]
+            - text: "1"
+            - link "Page 2" [ref=f2e1607] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=10&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8tMDegQIVRAE
+              - text: "2"
+            - link "Page 3" [ref=f2e1609] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=20&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8tMDegQIVRAG
+              - text: "3"
+            - link "Page 4" [ref=f2e1611] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=30&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8tMDegQIVRAI
+              - text: "4"
+            - link "Page 5" [ref=f2e1613] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=40&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8tMDegQIVRAK
+              - text: "5"
+            - link "Page 6" [ref=f2e1615] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=50&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8tMDegQIVRAM
+              - text: "6"
+            - link "Page 7" [ref=f2e1617] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=60&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8tMDegQIVRAO
+              - text: "7"
+            - link "Page 8" [ref=f2e1619] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=70&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8tMDegQIVRAQ
+              - text: "8"
+            - link "Page 9" [ref=f2e1621] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=80&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8tMDegQIVRAS
+              - text: "9"
+            - link "Page 10" [ref=f2e1623] [cursor=pointer]:
+              - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=90&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8tMDegQIVRAU
+              - text: "10"
+            - heading [level=2] [ref=f2e1625]:
+              - link "Next" [ref=f2e1626] [cursor=pointer]:
+                - /url: /search?q=banana+fritters+recipe&sca_esv=b043f4c84079750a&sxsrf=AKL5yDghTDwU-ZX2ZgSdThaIU-zraItrLw:1796358543859&ei=j0ESa-OEM8GghvcP1_zj0QM&start=10&sa=N&sstk=AYl2yk9xjJSSGi_CePt3qEUCdXMxz20baqQ62ujSjeH-AKo4ku9AJE-9QljWOr0zrb8fP0uCE7n6Ni1iLzSyPFv6VB0jL6wuDAOQUw&ved=2ahUKEwijiJSH9biYAxVBkOEIHVf-ODoQ8NMDegQIVRAW
+        - navigation
+    - contentinfo [ref=f2e1629]:
+      - heading "Footer links" [level=1] [ref=f2e1630]
+      - generic [ref=f2e1634]:
+        - generic [ref=f2e1636]:
+          - text: India
+          - generic [ref=f2e1638]:
+            - button "695019, Thiruvananthapuram, Kerala - From your IP address" [ref=f2e1640] [cursor=pointer]:
+              - generic [ref=f2e1641]: 695019, Thiruvananthapuram, Kerala
+              - generic [ref=f2e1643]:
+                - text: "-"
+                - generic [ref=f2e1644]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f2e1646] [cursor=pointer]
+        - generic [ref=f2e1649]:
+          - link "Help" [ref=f2e1650] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - button "Send feedback" [ref=f2e1652] [cursor=pointer]
+          - link "Privacy" [ref=f2e1654] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f2e1655] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

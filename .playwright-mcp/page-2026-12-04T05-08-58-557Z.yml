@@ -1,0 +1,1494 @@
+- generic [active] [ref=f4e1]:
+  - navigation "Global" [ref=f4e3]:
+    - list [ref=f4e5]:
+      - listitem [ref=f4e6]:
+        - link "Apple" [ref=f4e7] [cursor=pointer]:
+          - /url: /in/
+      - listitem [ref=f4e8]:
+        - generic [ref=f4e10]:
+          - list [ref=f4e12]:
+            - listitem [ref=f4e13]:
+              - link "Store" [ref=f4e14] [cursor=pointer]:
+                - /url: /in/shop/goto/store
+            - listitem:
+              - button "Store menu"
+          - list [ref=f4e17]:
+            - listitem [ref=f4e18]:
+              - link "Mac" [ref=f4e19] [cursor=pointer]:
+                - /url: /in/mac/
+            - listitem:
+              - button "Mac menu"
+          - list [ref=f4e22]:
+            - listitem [ref=f4e23]:
+              - link "iPad" [ref=f4e24] [cursor=pointer]:
+                - /url: /in/ipad/
+            - listitem:
+              - button "iPad menu"
+          - list [ref=f4e27]:
+            - listitem [ref=f4e28]:
+              - link "iPhone" [ref=f4e29] [cursor=pointer]:
+                - /url: /in/iphone/
+            - listitem:
+              - button "iPhone menu"
+          - list [ref=f4e32]:
+            - listitem [ref=f4e33]:
+              - link "Watch" [ref=f4e34] [cursor=pointer]:
+                - /url: /in/watch/
+            - listitem:
+              - button "Watch menu"
+          - list [ref=f4e37]:
+            - listitem [ref=f4e38]:
+              - link "AirPods" [ref=f4e39] [cursor=pointer]:
+                - /url: /in/airpods/
+            - listitem:
+              - button "AirPods menu"
+          - list [ref=f4e42]:
+            - listitem [ref=f4e43]:
+              - link "Home" [ref=f4e44] [cursor=pointer]:
+                - /url: /in/home/
+            - listitem:
+              - button "Home menu"
+          - list [ref=f4e47]:
+            - listitem [ref=f4e48]:
+              - link "Entertainment" [ref=f4e49] [cursor=pointer]:
+                - /url: /in/entertainment/
+            - listitem:
+              - button "Entertainment menu"
+          - list [ref=f4e52]:
+            - listitem [ref=f4e53]:
+              - link "Accessories" [ref=f4e54] [cursor=pointer]:
+                - /url: /in/shop/goto/buy_accessories
+            - listitem:
+              - button "Accessories menu"
+          - list [ref=f4e57]:
+            - listitem [ref=f4e58]:
+              - link "Support" [ref=f4e59] [cursor=pointer]:
+                - /url: https://support.apple.com/en-in/?cid=gn-ols-home-hp-tab
+            - listitem:
+              - button "Support menu"
+      - listitem [ref=f4e61]:
+        - button "Search apple.com" [ref=f4e62] [cursor=pointer]
+      - listitem [ref=f4e63]:
+        - button "Shopping Bag" [ref=f4e65] [cursor=pointer]
+  - navigation "local":
+    - generic:
+      - generic:
+        - generic:
+          - link "iPhone 18 Pro":
+            - /url: /in/iphone-18-pro/
+          - list:
+            - listitem:
+              - button "Explore iPhone 18 Pro":
+                - generic: Explore
+            - listitem:
+              - link "Buy, iPhone 18 Pro":
+                - /url: /in/shop/goto/buy_iphone/iphone_18_pro
+                - text: Buy
+        - dialog "Local Navigation":
+          - navigation "iPhone family of products":
+            - list:
+              - listitem:
+                - link "iPhone Duo New":
+                  - /url: /in/iphone-duo/
+                  - paragraph:
+                    - text: iPhone Duo
+                    - generic: New
+              - listitem:
+                - link "iPhone 18 Pro Currently viewing":
+                  - /url: /in/iphone-18-pro/
+                  - paragraph:
+                    - text: iPhone 18 Pro
+                    - generic: Currently viewing
+              - listitem:
+                - link "iPhone Air":
+                  - /url: /in/iphone-air/
+                  - paragraph: iPhone Air
+              - listitem:
+                - link "iPhone 17":
+                  - /url: /in/iphone-17/
+                  - paragraph: iPhone 17
+              - listitem:
+                - link "iPhone 17e":
+                  - /url: /in/iphone-17e/
+                  - paragraph: iPhone 17e
+              - listitem:
+                - link "iPhone 16":
+                  - /url: /in/shop/goto/buy_iphone/iphone_16
+                  - paragraph: iPhone 16
+              - listitem:
+                - link "Compare":
+                  - /url: /in/iphone/compare/
+                  - paragraph: Compare
+              - listitem:
+                - link "Accessories":
+                  - /url: /in/shop/goto/iphone/accessories
+                  - paragraph: Accessories
+              - listitem:
+                - link "Shop, iPhone":
+                  - /url: /in/shop/goto/buy_iphone
+                  - paragraph: Shop iPhone
+              - listitem:
+                - link "iOS 27":
+                  - /url: /in/os/ios/
+                  - paragraph: iOS 27
+            - button "next item"
+          - generic:
+            - generic:
+              - generic:
+                - heading "iPhone 18 Pro" [level=2]
+            - generic:
+              - paragraph:
+                - generic:
+                  - strong:
+                    - text: From ₹164900.00*
+                    - generic:
+                      - text: or ₹26316.00/mo. for 6 mo.
+                      - generic:
+                        - link "Footnote ‡ symbol":
+                          - /url: "#footnote-‡"
+                          - text: ‡
+              - generic:
+                - link "Buy, iPhone 18 Pro":
+                  - /url: /in/shop/goto/buy_iphone/iphone_18_pro
+                  - text: Buy
+          - navigation "Local":
+            - list:
+              - listitem:
+                - link "Overview":
+                  - /url: /in/iphone-18-pro/
+              - listitem:
+                - link "Tech Specs" [disabled]
+              - listitem:
+                - link "Switch from Android":
+                  - /url: /in/iphone-18-pro/switch/
+          - button "close local navigation"
+  - main [ref=f4e67]:
+    - generic [ref=f4e69]:
+      - heading "iPhone 18 Pro Technical Specifications" [level=1] [ref=f4e70]
+      - table "iPhone 18 Pro Technical Specifications" [ref=f4e71]:
+        - row [ref=f4e72]:
+          - columnheader [ref=f4e73]
+          - columnheader "iPhone 18 Pro" [ref=f4e74]
+          - columnheader "iPhone 18 Pro Max" [ref=f4e75]
+        - rowgroup [ref=f4e76]:
+          - row [ref=f4e77]:
+            - rowheader "Finish" [ref=f4e78]
+            - cell [ref=f4e79]:
+              - generic [ref=f4e80]:
+                - 'img "iPhone 18 Pro, all four finishes: black, silver, glacier, burgundy, back exterior, Pro Fusion camera system, 3 lens, flash, microphone, LiDAR scanner, Apple logo in centre" [ref=f4e81]'
+                - paragraph [ref=f4e82]:
+                  - strong [ref=f4e83]: Black, Silver, Glacier, Burgundy
+                - paragraph [ref=f4e84]: Aluminium unibody designCeramic Shield 2 frontCeramic Shield back
+            - cell [ref=f4e85]:
+              - generic [ref=f4e86]:
+                - 'img "iPhone 18 Pro Max, all four finishes: black, silver, glacier, burgundy, back exterior, Pro Fusion camera system, 3 lens, flash, microphone, LiDAR scanner, Apple logo in centre" [ref=f4e87]'
+                - paragraph [ref=f4e88]:
+                  - strong [ref=f4e89]: Black, Silver, Glacier, Burgundy
+                - paragraph [ref=f4e90]: Aluminium unibody designCeramic Shield 2 frontCeramic Shield back
+        - rowgroup [ref=f4e91]:
+          - row [ref=f4e92]:
+            - rowheader "CapacityFootnote 1" [ref=f4e93]:
+              - text: Capacity
+              - superscript [ref=f4e94]:
+                - link "Footnote 1" [ref=f4e95] [cursor=pointer]:
+                  - /url: "#footnote-3"
+                  - text: "1"
+            - cell [ref=f4e96]:
+              - strong [aria-hidden] [ref=f4e97]: iPhone 18 Pro
+              - list [ref=f4e98]:
+                - listitem [ref=f4e99]: 256GB
+                - listitem [ref=f4e100]: 512GB
+                - listitem [ref=f4e101]: 1TB
+                - listitem [ref=f4e102]: 2TB
+            - cell [ref=f4e103]:
+              - strong [aria-hidden] [ref=f4e104]: iPhone 18 Pro Max
+              - list [ref=f4e105]:
+                - listitem [ref=f4e106]: 256GB
+                - listitem [ref=f4e107]: 512GB
+                - listitem [ref=f4e108]: 1TB
+                - listitem [ref=f4e109]: 2TB
+        - rowgroup [ref=f4e110]:
+          - row [ref=f4e111]:
+            - rowheader "Size and WeightFootnote 2" [ref=f4e112]:
+              - text: Size and Weight
+              - superscript [ref=f4e113]:
+                - link "Footnote 2" [ref=f4e114] [cursor=pointer]:
+                  - /url: "#footnote-4"
+                  - text: "2"
+            - cell [ref=f4e115]:
+              - 'img "iPhone 18 Pro, Height: 150.0 mm (5.91″), Width: 71.9 mm (2.83″) , Depth: 8.75 mm (0.34″)" [ref=f4e116]':
+                - generic [aria-hidden] [ref=f4e118]:
+                  - strong [ref=f4e119]: "Width:"
+                  - paragraph [ref=f4e120]: 71.9 mm (2.83″)
+                - generic [aria-hidden] [ref=f4e121]:
+                  - strong [ref=f4e122]: "Height:"
+                  - paragraph [ref=f4e123]: 150.0 mm (5.91″)
+                - generic [aria-hidden] [ref=f4e124]:
+                  - strong [ref=f4e125]: "Depth:"
+                  - paragraph [ref=f4e126]: 8.75 mm (0.34″)
+              - generic [ref=f4e127]:
+                - strong [aria-hidden] [ref=f4e128]: iPhone 18 Pro
+                - strong [ref=f4e129]: "Weight:"
+                - paragraph [ref=f4e130]: 211 g (7.44 oz.)
+            - cell [ref=f4e131]:
+              - 'img "iPhone 18 Pro Max, Height: 163.4 mm (6.43″), Width: 78.0 mm (3.07″) , Depth: 8.75 mm (0.34″)" [ref=f4e132]':
+                - generic [aria-hidden] [ref=f4e134]:
+                  - strong [ref=f4e135]: "Width:"
+                  - paragraph [ref=f4e136]: 78.0 mm (3.07″)
+                - generic [aria-hidden] [ref=f4e137]:
+                  - strong [ref=f4e138]: "Height:"
+                  - paragraph [ref=f4e139]: 163.4 mm (6.43″)
+                - generic [aria-hidden] [ref=f4e140]:
+                  - strong [ref=f4e141]: "Depth:"
+                  - paragraph [ref=f4e142]: 8.75 mm (0.34″)
+              - generic [ref=f4e143]:
+                - strong [aria-hidden] [ref=f4e144]: iPhone 18 Pro Max
+                - strong [ref=f4e145]: "Weight:"
+                - paragraph [ref=f4e146]: 249 g (8.78 oz.)
+        - rowgroup [ref=f4e147]:
+          - row [ref=f4e148]:
+            - rowheader "Display" [ref=f4e149]
+            - cell [ref=f4e150]:
+              - img "iPhone 18 Pro, 6.3-inch display" [ref=f4e151]
+              - strong [aria-hidden] [ref=f4e152]: iPhone 18 Pro
+              - list [ref=f4e153]:
+                - listitem [ref=f4e154]: Super Retina XDR display
+                - listitem [ref=f4e155]: 15.93 cm / 6.3″ (diagonal) all‑screen OLED display
+                - listitem [ref=f4e156]: 2622x1206-pixel resolution at 460 ppi
+              - paragraph [ref=f4e157]: The iPhone 18 Pro display has rounded corners that follow a beautiful curved design, and these corners are within a standard rectangle. When measured as a standard rectangular shape, the screen is 15.93 cm (6.27″) diagonally (actual viewable area is less).
+            - cell [ref=f4e158]:
+              - img "iPhone 18 Pro Max, 6.9-inch display" [ref=f4e159]
+              - strong [aria-hidden] [ref=f4e160]: iPhone 18 Pro Max
+              - list [ref=f4e161]:
+                - listitem [ref=f4e162]: Super Retina XDR display
+                - listitem [ref=f4e163]: 17.53 cm / 6.9″ (diagonal) all‑screen OLED display
+                - listitem [ref=f4e164]: 2868x1320-pixel resolution at 460 ppi
+              - paragraph [ref=f4e165]: The iPhone 18 Pro Max display has rounded corners that follow a beautiful curved design, and these corners are within a standard rectangle. When measured as a standard rectangular shape, the screen is 17.42 cm (6.86″) diagonally (actual viewable area is less).
+          - row [ref=f4e166]:
+            - cell [ref=f4e167]:
+              - strong [ref=f4e169]: Both models
+              - list [ref=f4e170]:
+                - listitem [ref=f4e171]: Dynamic Island
+                - listitem [ref=f4e172]: Always-On display
+                - listitem [ref=f4e173]: ProMotion technology with adaptive refresh rates up to 120Hz
+                - listitem [ref=f4e174]: HDR display
+                - listitem [ref=f4e175]: True Tone
+                - listitem [ref=f4e176]: Wide colour (P3)
+                - listitem [ref=f4e177]: Haptic Touch
+                - listitem [ref=f4e178]: 20,00,000:1 contrast ratio (typical)
+                - listitem [ref=f4e179]: 1,000 nits max brightness (typical); 1,600 nits peak brightness (HDR); 3,000 nits peak brightness (outdoor); 1 nit minimum brightness
+                - listitem [ref=f4e180]: Fingerprint-resistant oleophobic coating
+                - listitem [ref=f4e181]: Anti-reflective coating
+                - listitem [ref=f4e182]: Support for display of multiple languages and characters simultaneously
+        - rowgroup [ref=f4e183]:
+          - row [ref=f4e184]:
+            - rowheader "Splash, Water and Dust ResistantFootnote 3" [ref=f4e185]:
+              - text: Splash, Water and Dust Resistant
+              - superscript [ref=f4e186]:
+                - link "Footnote 3" [ref=f4e187] [cursor=pointer]:
+                  - /url: "#footnote-5"
+                  - text: "3"
+            - cell [ref=f4e188]:
+              - paragraph [ref=f4e189]: Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529
+        - rowgroup [ref=f4e190]:
+          - row [ref=f4e191]:
+            - rowheader "Apple Intelligence and Siri AI" [ref=f4e192]
+            - cell [ref=f4e193]:
+              - paragraph [ref=f4e194]:
+                - text: The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps.
+                - superscript [ref=f4e195]:
+                  - link "Footnote 4" [ref=f4e196] [cursor=pointer]:
+                    - /url: "#footnote-6"
+                    - text: "4"
+              - paragraph [ref=f4e197]:
+                - link "Learn more, Apple Intelligence and Siri AI" [ref=f4e198] [cursor=pointer]:
+                  - /url: /in/apple-intelligence/
+                  - text: Learn more
+        - rowgroup [ref=f4e200]:
+          - row [ref=f4e201]:
+            - rowheader "Chip" [ref=f4e202]
+            - cell [ref=f4e203]:
+              - generic [ref=f4e204]:
+                - img "A20 Pro chip" [ref=f4e206]
+                - list [ref=f4e208]:
+                  - listitem [ref=f4e209]: A20 Pro chip
+                  - listitem [ref=f4e210]: 6‑core CPU with 2 super cores and 4 efficiency cores
+                  - listitem [ref=f4e211]: 7‑core GPU with Neural Accelerators
+                  - listitem [ref=f4e212]: Dual 16‑core Neural Engine
+                  - listitem [ref=f4e213]: Hardware‑accelerated ray tracing
+        - rowgroup [ref=f4e214]:
+          - row [ref=f4e215]:
+            - rowheader "Camera" [ref=f4e216]
+            - cell [ref=f4e217]:
+              - list [ref=f4e218]:
+                - listitem [ref=f4e219]:
+                  - strong [ref=f4e220]: 48MP Pro Fusion camera system
+                - listitem [ref=f4e221]: "48MP Fusion Main with variable aperture (ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0): 24 mm, second-generation sensor-shift optical image stabilisation, 100% Focus Pixels, super-high-resolution photos (24MP and 48MP)"
+                - listitem [ref=f4e222]: "Also enables 12MP optical-quality 2x Telephoto: 48 mm, second‑generation sensor‑shift optical image stabilisation, 100% Focus Pixels"
+                - listitem [ref=f4e223]: "48MP Fusion Ultra Wide: 13 mm, ƒ/2.2 aperture and 120° field of view, Hybrid Focus Pixels, super‑high‑resolution photos (24MP and 48MP)"
+                - listitem [ref=f4e224]: "48MP Fusion Telephoto: 100 mm (4x), ƒ/2.8 aperture, Hybrid Focus Pixels, 3D sensor‑shift optical image stabilisation and autofocus, tetraprism design, super-high-resolution photos (24MP and 48MP)"
+                - listitem [ref=f4e225]: "Also enables 12MP optical-quality 8x Telephoto: 200 mm, ƒ/2.8 aperture, Hybrid Focus Pixels, 3D sensor‑shift optical image stabilisation and autofocus, tetraprism design"
+                - listitem [ref=f4e226]: 8x optical‑quality zoom in, 2x optical zoom out; 16x optical‑quality zoom range
+                - listitem [ref=f4e227]: Digital zoom up to 40x
+                - listitem [ref=f4e228]: Customisable default lens (Fusion Main)
+                - listitem [ref=f4e229]: Pro controls for lens aperture, shutter speed, white balance and viewing histogram
+                - listitem [ref=f4e230]: Apple Reference Image (Fusion Main)
+                - listitem [ref=f4e231]: Sapphire crystal lens cover
+                - listitem [ref=f4e232]: Adaptive True Tone flash
+                - listitem [ref=f4e233]: Photonic Engine
+                - listitem [ref=f4e234]: Deep Fusion
+                - listitem [ref=f4e235]: Smart HDR 5
+                - listitem [ref=f4e236]: Next-generation portraits with Focus and Depth Control
+                - listitem [ref=f4e237]: Portrait Lighting with six effects
+                - listitem [ref=f4e238]: Night mode
+                - listitem [ref=f4e239]: Panorama (up to 63MP)
+                - listitem [ref=f4e240]: Photographic Styles 3
+                - listitem [ref=f4e241]: Smart focus tracking
+                - listitem [ref=f4e242]: Spatial photos
+                - listitem [ref=f4e243]: 48MP macro photography
+                - listitem [ref=f4e244]: ProRAW
+                - listitem [ref=f4e245]: Wide colour capture for photos and Live Photos
+                - listitem [ref=f4e246]: Lens correction (Fusion Ultra Wide)
+                - listitem [ref=f4e247]: Advanced red-eye correction
+                - listitem [ref=f4e248]: Auto image stabilisation
+                - listitem [ref=f4e249]: Burst mode
+                - listitem [ref=f4e250]: Photo geotagging
+                - listitem [ref=f4e251]: "Image formats captured: HEIF, JPEG and DNG"
+        - rowgroup [ref=f4e252]:
+          - row [ref=f4e253]:
+            - rowheader "Video Recording" [ref=f4e254]
+            - cell [ref=f4e255]:
+              - list [ref=f4e256]:
+                - listitem [ref=f4e257]: 4K Dolby Vision video recording at 24 fps, 25 fps, 30 fps, 60 fps, 100 fps (Fusion Main), or 120 fps (Fusion Main)
+                - listitem [ref=f4e258]: 1080p Dolby Vision video recording at 25 fps, 30 fps, 60 fps or 120 fps (Fusion Main)
+                - listitem [ref=f4e259]: 720p Dolby Vision video recording at 30 fps
+                - listitem [ref=f4e260]: Cinematic mode up to 4K Dolby Vision at 60 fps
+                - listitem [ref=f4e261]: Cinematic mode effects from video (Fusion Main)
+                - listitem [ref=f4e262]: Pro controls for lens aperture, shutter speed, white balance and viewing histogram
+                - listitem [ref=f4e263]: Smart focus tracking
+                - listitem [ref=f4e264]: Improved low-light video at 1080p
+                - listitem [ref=f4e265]: Action mode up to 2.8K Dolby Vision at 60 fps
+                - listitem [ref=f4e266]: Spatial video recording at 1080p at 30 fps
+                - listitem [ref=f4e267]: ProRes video recording up to 4K at 120 fps with external recording
+                - listitem [ref=f4e268]:
+                  - text: ProRes RAW
+                  - superscript [ref=f4e269]:
+                    - link "Footnote 5" [ref=f4e270] [cursor=pointer]:
+                      - /url: "#footnote-7"
+                      - text: "5"
+                - listitem [ref=f4e271]: Academy Color Encoding System
+                - listitem [ref=f4e272]: Apple Log 2
+                - listitem [ref=f4e273]:
+                  - text: Genlock support
+                  - superscript [ref=f4e274]:
+                    - link "Footnote 6" [ref=f4e275] [cursor=pointer]:
+                      - /url: "#footnote-8"
+                      - text: "6"
+                - listitem [ref=f4e276]: Macro video recording, including slow motion and time lapse
+                - listitem [ref=f4e277]: Slow‑motion video support for 1080p up to 240 fps and 4K Dolby Vision up to 120 fps (Fusion Main)
+                - listitem [ref=f4e278]: Dual Capture up to 4K Dolby Vision at 30 fps
+                - listitem [ref=f4e279]: Time‑lapse video with stabilisation up to 4K Dolby Vision
+                - listitem [ref=f4e280]: Night mode Time‑lapse
+                - listitem [ref=f4e281]: QuickTake video up to 4K Dolby Vision at 60 fps
+                - listitem [ref=f4e282]: Second‑generation sensor‑shift optical image stabilisation for video (Fusion Main)
+                - listitem [ref=f4e283]: 3D sensor‑shift optical image stabilisation and autofocus for video (Fusion Telephoto)
+                - listitem [ref=f4e284]: Digital zoom up to 24x
+                - listitem [ref=f4e285]: Audio zoom
+                - listitem [ref=f4e286]: True Tone flash
+                - listitem [ref=f4e287]: Cinematic video stabilisation (4K, 1080p and 720p)
+                - listitem [ref=f4e288]: Continuous autofocus video
+                - listitem [ref=f4e289]: Take 8MP still photos while recording 4K video
+                - listitem [ref=f4e290]: Playback zoom
+                - listitem [ref=f4e291]: "Video formats recorded: HEVC, H.264, ProRes and ProRes RAW"
+                - listitem [ref=f4e292]: Spatial Audio and stereo recording
+                - listitem [ref=f4e293]: Four studio‑quality mics
+                - listitem [ref=f4e294]: Wind noise reduction
+                - listitem [ref=f4e295]: Audio Mix
+        - rowgroup [ref=f4e296]:
+          - row [ref=f4e297]:
+            - rowheader "Front Camera" [ref=f4e298]
+            - cell [ref=f4e299]:
+              - list [ref=f4e300]:
+                - listitem [ref=f4e301]: 18MP Center Stage camera
+                - listitem [ref=f4e302]: ƒ/1.9 aperture
+                - listitem [ref=f4e303]: Autofocus with Focus Pixels
+                - listitem [ref=f4e304]: Retina Flash
+                - listitem [ref=f4e305]: Tap to zoom and rotate
+                - listitem [ref=f4e306]: Centre Stage for photos
+                - listitem [ref=f4e307]: Ultra-stabilised video
+                - listitem [ref=f4e308]: Dual Capture
+                - listitem [ref=f4e309]: Centre Stage for video calls
+                - listitem [ref=f4e310]: Pro controls for shutter speed, white balance and viewing histogram
+                - listitem [ref=f4e311]: Photonic Engine
+                - listitem [ref=f4e312]: Deep Fusion
+                - listitem [ref=f4e313]: Smart HDR 5
+                - listitem [ref=f4e314]: Next-generation portraits with Focus and Depth Control
+                - listitem [ref=f4e315]: Portrait Lighting with six effects
+                - listitem [ref=f4e316]: Animoji and Memoji
+                - listitem [ref=f4e317]: Night mode
+                - listitem [ref=f4e318]: Photographic Styles 3
+                - listitem [ref=f4e319]: Improved low‑light video at 1080p
+                - listitem [ref=f4e320]: ProRAW
+                - listitem [ref=f4e321]: Wide colour capture for photos and Live Photos
+                - listitem [ref=f4e322]: Lens correction
+                - listitem [ref=f4e323]: Auto image stabilisation
+                - listitem [ref=f4e324]: Burst mode
+                - listitem [ref=f4e325]: 4K Dolby Vision video recording at 24 fps, 25 fps, 30 fps or 60 fps
+                - listitem [ref=f4e326]: 1080p Dolby Vision video recording at 25 fps, 30 fps or 60 fps
+                - listitem [ref=f4e327]: Cinematic mode up to 4K Dolby Vision at 30 fps
+                - listitem [ref=f4e328]: Cinematic mode effects from video
+                - listitem [ref=f4e329]: ProRes video recording up to 4K at 60 fps with external recording
+                - listitem [ref=f4e330]:
+                  - text: ProRes RAW
+                  - superscript [ref=f4e331]:
+                    - link "Footnote 5" [ref=f4e332] [cursor=pointer]:
+                      - /url: "#footnote-7"
+                      - text: "5"
+                - listitem [ref=f4e333]: Academy Color Encoding System
+                - listitem [ref=f4e334]: Apple Log 2
+                - listitem [ref=f4e335]: Slow-motion video support for 1080p at 120 fps
+                - listitem [ref=f4e336]: Time‑lapse video with stabilisation up to 4K Dolby Vision
+                - listitem [ref=f4e337]: Night mode Time-lapse
+                - listitem [ref=f4e338]: QuickTake video up to 4K at 60 fps in Dolby Vision
+                - listitem [ref=f4e339]: Cinematic video stabilisation (4K, 1080p and 720p)
+                - listitem [ref=f4e340]: Spatial Audio and stereo recording
+                - listitem [ref=f4e341]: Wind noise reduction
+                - listitem [ref=f4e342]: Audio Mix
+        - rowgroup [ref=f4e343]:
+          - row [ref=f4e344]:
+            - rowheader "Power and BatteryFootnote 7" [ref=f4e345]:
+              - text: Power and Battery
+              - superscript [ref=f4e346]:
+                - link "Footnote 7" [ref=f4e347] [cursor=pointer]:
+                  - /url: "#footnote-9"
+                  - text: "7"
+            - cell [ref=f4e348]:
+              - strong [aria-hidden] [ref=f4e349]: iPhone 18 Pro
+              - paragraph [ref=f4e350]:
+                - strong [ref=f4e351]: Typical use
+                - text: Up to 23 hours
+              - paragraph [ref=f4e352]:
+                - strong [ref=f4e353]: Video playback
+                - text: Up to 34 hours
+                - superscript [ref=f4e354]:
+                  - link "Footnote 8" [ref=f4e355] [cursor=pointer]:
+                    - /url: "#footnote-10"
+                    - text: "8"
+              - paragraph [ref=f4e356]:
+                - strong [ref=f4e357]: Video playback (streamed)
+                - text: Up to 31 hours
+                - superscript [ref=f4e358]:
+                  - link "Footnote 8" [ref=f4e359] [cursor=pointer]:
+                    - /url: "#footnote-10"
+                    - text: "8"
+            - cell [ref=f4e360]:
+              - strong [aria-hidden] [ref=f4e361]: iPhone 18 Pro Max
+              - paragraph [ref=f4e362]:
+                - strong [ref=f4e363]: Typical use
+                - text: Up to 29 hours
+              - paragraph [ref=f4e364]:
+                - strong [ref=f4e365]: Video playback
+                - text: Up to 43 hours
+                - superscript [ref=f4e366]:
+                  - link "Footnote 8" [ref=f4e367] [cursor=pointer]:
+                    - /url: "#footnote-10"
+                    - text: "8"
+              - paragraph [ref=f4e368]:
+                - strong [ref=f4e369]: Video playback (streamed)
+                - text: Up to 38 hours
+                - superscript [ref=f4e370]:
+                  - link "Footnote 8" [ref=f4e371] [cursor=pointer]:
+                    - /url: "#footnote-10"
+                    - text: "8"
+          - row [ref=f4e372]:
+            - cell [ref=f4e373]:
+              - strong [ref=f4e374]: Both models
+              - list [ref=f4e375]:
+                - listitem [ref=f4e376]: Built‑in rechargeable lithium‑ion battery
+                - listitem [ref=f4e377]:
+                  - strong [ref=f4e378]: "Fast-charge capable:"
+                  - text: Up to 50% charge in around 15 minutes
+                  - superscript [ref=f4e379]:
+                    - link "Footnote 9" [ref=f4e380] [cursor=pointer]:
+                      - /url: "#footnote-11"
+                      - text: "9"
+                  - text: when using 60W-capable adapter or higher with Adjustable Voltage Supply (available separately) paired with USB-C charging cable Up to 50% charge in 30 minutes
+                  - superscript [ref=f4e381]:
+                    - link "Footnote 9" [ref=f4e382] [cursor=pointer]:
+                      - /url: "#footnote-11"
+                      - text: "9"
+                  - text: with 35W adapter or higher paired with MagSafe Charger (both available separately)
+        - rowgroup [ref=f4e383]:
+          - row [ref=f4e384]:
+            - rowheader "Face ID" [ref=f4e385]
+            - cell [ref=f4e386]:
+              - list [ref=f4e387]:
+                - listitem [ref=f4e388]: Enabled by TrueDepth technology in the Center Stage front camera
+        - rowgroup [ref=f4e389]:
+          - row [ref=f4e390]:
+            - rowheader "Peace of Mind" [ref=f4e391]
+            - cell [ref=f4e392]:
+              - list [ref=f4e393]:
+                - listitem [ref=f4e394]: Emergency SOS
+                - listitem [ref=f4e395]:
+                  - text: Crash Detection
+                  - superscript [ref=f4e396]:
+                    - link "Footnote 10" [ref=f4e397] [cursor=pointer]:
+                      - /url: "#footnote-12"
+                      - text: "10"
+        - rowgroup [ref=f4e398]:
+          - row [ref=f4e399]:
+            - rowheader "Cellular and Wireless" [ref=f4e400]
+            - cell [ref=f4e401]:
+              - list [ref=f4e402]:
+                - listitem [ref=f4e403]:
+                  - strong [ref=f4e404]:
+                    - text: Model A3714
+                    - link "Footnote ** symbol" [ref=f4e406] [cursor=pointer]:
+                      - /url: "#footnote-2"
+                      - text: "**"
+                - listitem [ref=f4e407]: FDD-5G NR (Bands n1, n2, n3, n5, n7, n8, n12, n20, n25, n26, n28, n30, n66, n70, n75)
+                - listitem [ref=f4e408]: TDD-5G NR (Bands n38, n40, n41, n48, n53, n77, n78, n79)
+                - listitem [ref=f4e409]: FDD-LTE (Bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 66, 106)
+                - listitem [ref=f4e410]: TDD-LTE (Bands 34, 38, 39, 40, 41, 42, 48, 53)
+                - listitem [ref=f4e411]: UMTS/HSPA+ (850, 900, 1700/2100, 1900, 2100 MHz)
+                - listitem [ref=f4e412]: GSM/EDGE (850, 900, 1800, 1900 MHz)
+            - cell [ref=f4e413]:
+              - list [ref=f4e414]:
+                - listitem [ref=f4e415]:
+                  - strong [ref=f4e416]:
+                    - text: Model A3717
+                    - link "Footnote ** symbol" [ref=f4e418] [cursor=pointer]:
+                      - /url: "#footnote-2"
+                      - text: "**"
+                - listitem [ref=f4e419]: FDD-5G NR (Bands n1, n2, n3, n5, n7, n8, n12, n20, n25, n26, n28, n30, n66, n70, n75)
+                - listitem [ref=f4e420]: TDD-5G NR (Bands n38, n40, n41, n48, n53, n77, n78, n79)
+                - listitem [ref=f4e421]: FDD-LTE (Bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 66, 106)
+                - listitem [ref=f4e422]: TDD-LTE (Bands 34, 38, 39, 40, 41, 42, 48, 53)
+                - listitem [ref=f4e423]: UMTS/HSPA+ (850, 900, 1700/2100, 1900, 2100 MHz)
+                - listitem [ref=f4e424]: GSM/EDGE (850, 900, 1800, 1900 MHz)
+          - row [ref=f4e425]:
+            - cell [ref=f4e426]:
+              - strong [aria-hidden] [ref=f4e427]: iPhone 18 Pro
+              - list [ref=f4e428]:
+                - listitem [ref=f4e429]:
+                  - text: 5G (sub-6 GHz) with 4x4 MIMO
+                  - superscript [ref=f4e430]:
+                    - link "Footnote 11" [ref=f4e431] [cursor=pointer]:
+                      - /url: "#footnote-13"
+                      - text: "11"
+                - listitem [ref=f4e432]:
+                  - text: Gigabit LTE with 4x4 MIMO
+                  - superscript [ref=f4e433]:
+                    - link "Footnote 11" [ref=f4e434] [cursor=pointer]:
+                      - /url: "#footnote-13"
+                      - text: "11"
+                - listitem [ref=f4e435]:
+                  - strong [ref=f4e436]: Apple N1 wireless networking chip
+                - listitem [ref=f4e437]:
+                  - text: Wi‑Fi 7 (802.11be) with 2x2 MIMO
+                  - superscript [ref=f4e438]:
+                    - link "Footnote 12" [ref=f4e439] [cursor=pointer]:
+                      - /url: "#footnote-14"
+                      - text: "12"
+                - listitem [ref=f4e440]: Bluetooth 6
+                - listitem [ref=f4e441]: Thread networking technology
+                - listitem [ref=f4e442]:
+                  - strong [ref=f4e443]:
+                    - text: Apple second-generation Ultra Wideband chip
+                    - superscript [ref=f4e444]:
+                      - link "Footnote 13" [ref=f4e445] [cursor=pointer]:
+                        - /url: "#footnote-15"
+                        - text: "13"
+                - listitem [ref=f4e446]: NFC with reader mode
+                - listitem [ref=f4e447]: Express Cards with power reserve
+                - listitem [ref=f4e448]:
+                  - strong [ref=f4e449]:
+                    - text: Apple C2 cellular modem
+                    - superscript [ref=f4e450]:
+                      - link "Footnote 11" [ref=f4e451] [cursor=pointer]:
+                        - /url: "#footnote-13"
+                        - text: "11"
+            - cell [ref=f4e452]:
+              - strong [aria-hidden] [ref=f4e453]: iPhone 18 Pro Max
+              - list [ref=f4e454]:
+                - listitem [ref=f4e455]:
+                  - text: 5G (sub-6 GHz) with 4x4 MIMO
+                  - superscript [ref=f4e456]:
+                    - link "Footnote 11" [ref=f4e457] [cursor=pointer]:
+                      - /url: "#footnote-13"
+                      - text: "11"
+                - listitem [ref=f4e458]:
+                  - text: Gigabit LTE with 4x4 MIMO
+                  - superscript [ref=f4e459]:
+                    - link "Footnote 11" [ref=f4e460] [cursor=pointer]:
+                      - /url: "#footnote-13"
+                      - text: "11"
+                - listitem [ref=f4e461]:
+                  - strong [ref=f4e462]: Apple N1 wireless networking chip
+                - listitem [ref=f4e463]:
+                  - text: Wi‑Fi 7 (802.11be) with 2x2 MIMO
+                  - superscript [ref=f4e464]:
+                    - link "Footnote 12" [ref=f4e465] [cursor=pointer]:
+                      - /url: "#footnote-14"
+                      - text: "12"
+                - listitem [ref=f4e466]: Bluetooth 6
+                - listitem [ref=f4e467]: Thread networking technology
+                - listitem [ref=f4e468]:
+                  - strong [ref=f4e469]:
+                    - text: Apple second-generation Ultra Wideband chip
+                    - superscript [ref=f4e470]:
+                      - link "Footnote 13" [ref=f4e471] [cursor=pointer]:
+                        - /url: "#footnote-15"
+                        - text: "13"
+                - listitem [ref=f4e472]: NFC with reader mode
+                - listitem [ref=f4e473]: Express Cards with power reserve
+                - listitem [ref=f4e474]:
+                  - strong [ref=f4e475]:
+                    - text: Apple C2 cellular modem
+                    - superscript [ref=f4e476]:
+                      - link "Footnote 11" [ref=f4e477] [cursor=pointer]:
+                        - /url: "#footnote-13"
+                        - text: "11"
+        - rowgroup [ref=f4e478]:
+          - row [ref=f4e479]:
+            - rowheader "Location" [ref=f4e480]
+            - cell [ref=f4e481]:
+              - list [ref=f4e482]:
+                - listitem [ref=f4e483]: Precision dual-frequency GPS (GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC)
+                - listitem [ref=f4e484]: Digital compass
+                - listitem [ref=f4e485]: Wi-Fi
+                - listitem [ref=f4e486]: Cellular
+                - listitem [ref=f4e487]: iBeacon micro-location
+        - rowgroup [ref=f4e488]:
+          - row [ref=f4e489]:
+            - rowheader "External Buttons and Connectors" [ref=f4e490]
+            - cell [ref=f4e491]:
+              - 'img "iPhone 18 Pro, external buttons and connectors, front exterior: built-in stereo speaker, Built-in microphone, left side, Action Button, Volume up and down, right side, Side button, Camera Control. Bottom exterior: USB-C connector, Built-in microphones, Built-in stereo speaker" [ref=f4e492]':
+                - paragraph [aria-hidden] [ref=f4e495]: Volume up/down
+                - paragraph [aria-hidden] [ref=f4e497]: Action button
+                - paragraph [aria-hidden] [ref=f4e499]: Camera Control
+                - paragraph [aria-hidden] [ref=f4e501]: Side button
+                - paragraph [aria-hidden] [ref=f4e503]: Built‑in stereo speaker Built‑in microphone
+                - paragraph [aria-hidden] [ref=f4e505]: USB-C connector
+                - paragraph [aria-hidden] [ref=f4e507]: Built‑in microphones
+                - paragraph [aria-hidden] [ref=f4e509]: Built‑in stereo speaker
+          - row [ref=f4e510]:
+            - cell [ref=f4e511]:
+              - generic [ref=f4e512]:
+                - strong [ref=f4e513]: Action button features
+                - paragraph [ref=f4e514]:
+                  - text: Silent Mode, Focus, Camera, Visual Intelligence,
+                  - superscript [ref=f4e515]:
+                    - link "Footnote 14" [ref=f4e516] [cursor=pointer]:
+                      - /url: "#footnote-16"
+                      - text: "14"
+                  - text: Flashlight, Voice Memo, Recognise Music, Translate, Magnifier, Controls, Shortcut or Accessibility
+          - row [ref=f4e517]:
+            - cell [ref=f4e518]:
+              - generic [ref=f4e519]:
+                - strong [ref=f4e520]: Camera controls
+                - paragraph [ref=f4e521]: Exposure, Depth, Zoom, Cameras, Styles, Tone
+        - rowgroup [ref=f4e522]:
+          - row [ref=f4e523]:
+            - rowheader "Charging and Expansion" [ref=f4e524]
+            - cell [ref=f4e525]:
+              - list [ref=f4e526]:
+                - listitem [ref=f4e527]:
+                  - strong [ref=f4e528]: "USB-C connector with support for:"
+                - listitem [ref=f4e529]: Charging
+                - listitem [ref=f4e530]: DisplayPort
+                - listitem [ref=f4e531]:
+                  - text: USB 3 (up to 10 Gbps)
+                  - superscript [ref=f4e532]:
+                    - link "Footnote 15" [ref=f4e533] [cursor=pointer]:
+                      - /url: "#footnote-17"
+                      - text: "15"
+        - rowgroup [ref=f4e534]:
+          - row [ref=f4e535]:
+            - rowheader "MagSafe and Wireless Charging" [ref=f4e536]
+            - cell [ref=f4e537]:
+              - list [ref=f4e538]:
+                - listitem [ref=f4e539]:
+                  - text: MagSafe wireless charging up to 25W
+                  - superscript [ref=f4e540]:
+                    - link "Footnote 9" [ref=f4e541] [cursor=pointer]:
+                      - /url: "#footnote-11"
+                      - text: "9"
+                - listitem [ref=f4e542]:
+                  - text: Qi2 wireless charging up to 25W
+                  - superscript [ref=f4e543]:
+                    - link "Footnote 9" [ref=f4e544] [cursor=pointer]:
+                      - /url: "#footnote-11"
+                      - text: "9"
+                - listitem [ref=f4e545]: Magnet array
+                - listitem [ref=f4e546]: Alignment magnet
+                - listitem [ref=f4e547]: Accessory Identification NFC
+                - listitem [ref=f4e548]: Magnetometer
+        - rowgroup [ref=f4e549]:
+          - row [ref=f4e550]:
+            - rowheader "Sensors" [ref=f4e551]
+            - cell [ref=f4e552]:
+              - list [ref=f4e553]:
+                - listitem [ref=f4e554]: Face ID
+                - listitem [ref=f4e555]: LiDAR Scanner
+                - listitem [ref=f4e556]: Barometer
+                - listitem [ref=f4e557]: High-dynamic-range gyro
+                - listitem [ref=f4e558]: High-g accelerometer
+                - listitem [ref=f4e559]: Proximity sensor
+                - listitem [ref=f4e560]: Dual ambient light sensors
+        - rowgroup [ref=f4e561]:
+          - row [ref=f4e562]:
+            - rowheader "SIM Card" [ref=f4e563]
+            - cell [ref=f4e564]:
+              - list [ref=f4e565]:
+                - listitem [ref=f4e566]:
+                  - text: Dual SIM (nano-SIM and eSIM)
+                  - superscript [ref=f4e567]:
+                    - link "Footnote 16" [ref=f4e568] [cursor=pointer]:
+                      - /url: "#footnote-18"
+                      - text: "16"
+                - listitem [ref=f4e569]: Dual eSIM support
+              - paragraph [ref=f4e570]:
+                - link "Learn more about eSIM" [ref=f4e571] [cursor=pointer]:
+                  - /url: /in/esim/
+              - paragraph [ref=f4e573]:
+                - link "Learn more about travelling with eSIM" [ref=f4e574] [cursor=pointer]:
+                  - /url: https://support.apple.com/en-in/118227?cid=general-iphone-marcom-08062025
+        - rowgroup [ref=f4e576]:
+          - row [ref=f4e577]:
+            - rowheader "Apple Pay" [ref=f4e578]
+            - cell [ref=f4e579]:
+              - list [ref=f4e580]:
+                - listitem [ref=f4e581]: Pay with your iPhone using Face ID in stores, within apps and on the web
+                - listitem [ref=f4e582]: Complete purchases made with Apple Pay on your Mac
+              - paragraph [ref=f4e583]:
+                - link "Learn more about Apple Pay" [ref=f4e584] [cursor=pointer]:
+                  - /url: /in/apple-pay/
+        - rowgroup [ref=f4e586]:
+          - row [ref=f4e587]:
+            - rowheader "Video CallingFootnote 17" [ref=f4e588]:
+              - text: Video Calling
+              - superscript [ref=f4e589]:
+                - link "Footnote 17" [ref=f4e590] [cursor=pointer]:
+                  - /url: "#footnote-19"
+                  - text: "17"
+            - cell [ref=f4e591]:
+              - list [ref=f4e592]:
+                - listitem [ref=f4e593]: FaceTime video calling over cellular or Wi‑Fi
+                - listitem [ref=f4e594]: FaceTime HD (1080p) video calling over 5G or Wi‑Fi
+                - listitem [ref=f4e595]: Centre Stage for video calling
+                - listitem [ref=f4e596]: SharePlay
+                - listitem [ref=f4e597]: Screen sharing
+                - listitem [ref=f4e598]: Portrait mode in FaceTime video
+                - listitem [ref=f4e599]: Spatial Audio
+                - listitem [ref=f4e600]: Voice Isolation and Wide Spectrum microphone modes
+                - listitem [ref=f4e601]: Optical zoom with rear‑facing camera
+        - rowgroup [ref=f4e602]:
+          - row [ref=f4e603]:
+            - rowheader "Audio CallingFootnote 17" [ref=f4e604]:
+              - text: Audio Calling
+              - superscript [ref=f4e605]:
+                - link "Footnote 17" [ref=f4e606] [cursor=pointer]:
+                  - /url: "#footnote-19"
+                  - text: "17"
+            - cell [ref=f4e607]:
+              - list [ref=f4e608]:
+                - listitem [ref=f4e609]: FaceTime audio
+                - listitem [ref=f4e610]:
+                  - text: Voice over LTE (VoLTE)
+                  - superscript [ref=f4e611]:
+                    - link "Footnote 11" [ref=f4e612] [cursor=pointer]:
+                      - /url: "#footnote-13"
+                      - text: "11"
+                - listitem [ref=f4e613]:
+                  - text: Wi‑Fi calling
+                  - superscript [ref=f4e614]:
+                    - link "Footnote 11" [ref=f4e615] [cursor=pointer]:
+                      - /url: "#footnote-13"
+                      - text: "11"
+                - listitem [ref=f4e616]: SharePlay
+                - listitem [ref=f4e617]: Screen sharing
+                - listitem [ref=f4e618]: Spatial Audio
+                - listitem [ref=f4e619]: Voice Isolation and Wide Spectrum microphone modes
+        - rowgroup [ref=f4e620]:
+          - row [ref=f4e621]:
+            - rowheader "Audio Playback" [ref=f4e622]
+            - cell [ref=f4e623]:
+              - list [ref=f4e624]:
+                - listitem [ref=f4e625]: Supported formats include AAC, APAC, MP3, Apple Lossless, FLAC, Dolby Digital, Dolby Digital Plus and Dolby Atmos
+                - listitem [ref=f4e626]: Spatial Audio playback
+                - listitem [ref=f4e627]: User‑configurable maximum volume limit
+        - rowgroup [ref=f4e628]:
+          - row [ref=f4e629]:
+            - rowheader "Video Playback" [ref=f4e630]
+            - cell [ref=f4e631]:
+              - list [ref=f4e632]:
+                - listitem [ref=f4e633]: Supported formats include HEVC, H.264, AV1 and ProRes
+                - listitem [ref=f4e634]: HDR with Dolby Vision, HDR10+/HDR10 and HLG
+                - listitem [ref=f4e635]: Up to 4K HDR AirPlay for mirroring, photos and video out to Apple TV (2nd generation or later) or AirPlay‑enabled smart TV
+                - listitem [ref=f4e636]:
+                  - text: "Video mirroring and video out support: Up to 4K HDR through native DisplayPort output over USB-C or USB-C Digital AV Adapter (model A2119; adapter sold separately)"
+                  - superscript [ref=f4e637]:
+                    - link "Footnote 18" [ref=f4e638] [cursor=pointer]:
+                      - /url: "#footnote-20"
+                      - text: "18"
+        - rowgroup [ref=f4e639]:
+          - row [ref=f4e640]:
+            - rowheader "SiriFootnote 19" [ref=f4e641]:
+              - text: Siri
+              - superscript [ref=f4e642]:
+                - link "Footnote 19" [ref=f4e643] [cursor=pointer]:
+                  - /url: "#footnote-21"
+                  - text: "19"
+            - cell [ref=f4e644]:
+              - list [ref=f4e645]:
+                - listitem [ref=f4e646]: Get help with everyday tasks like sending messages, setting reminders and more
+                - listitem [ref=f4e647]: Activate hands‑free with only your voice using “Hey Siri” or use Type to Siri
+                - listitem [ref=f4e648]: Protected by the strongest privacy of any intelligent assistant
+                - listitem [ref=f4e649]:
+                  - text: Powered by Apple Intelligence, Siri is more natural and helpful
+                  - superscript [ref=f4e650]:
+                    - link "Footnote 4" [ref=f4e651] [cursor=pointer]:
+                      - /url: "#footnote-6"
+                      - text: "4"
+              - paragraph [ref=f4e652]:
+                - link "Learn more about Siri" [ref=f4e653] [cursor=pointer]:
+                  - /url: /in/siri/
+        - rowgroup [ref=f4e655]:
+          - row [ref=f4e656]:
+            - rowheader "Operating System" [ref=f4e657]
+            - cell [ref=f4e658]:
+              - list [ref=f4e659]:
+                - listitem [ref=f4e660]:
+                  - strong [ref=f4e661]: iOS 27
+                  - text: iOS is the world’s most personal and secure mobile operating system, packed with powerful features and designed to protect your privacy.
+        - rowgroup [ref=f4e662]:
+          - row [ref=f4e663]:
+            - rowheader "Privacy" [ref=f4e664]
+            - cell [ref=f4e665]:
+              - paragraph [ref=f4e666]: iPhone is built from the ground up to protect your personal information. Every iPhone has secure authentication. Apps need your permission to track your activity across other companies’ apps or websites. Your iMessages and FaceTime video calls are encrypted end to end. And much more.
+              - paragraph [ref=f4e667]:
+                - link "Learn more about privacy features" [ref=f4e668] [cursor=pointer]:
+                  - /url: /in/privacy/
+        - rowgroup [ref=f4e670]:
+          - row [ref=f4e671]:
+            - rowheader "Accessibility" [ref=f4e672]
+            - cell [ref=f4e673]:
+              - generic [ref=f4e674]:
+                - paragraph [ref=f4e675]: Built-in accessibility features supporting vision, mobility, hearing, speech and cognitive needs help you get the most out of your iPhone — in the ways that work best for you.
+                - paragraph [ref=f4e676]:
+                  - link "Learn more, accessibility" [ref=f4e677] [cursor=pointer]:
+                    - /url: /in/accessibility/
+                    - text: Learn more
+              - strong [ref=f4e679]:
+                - strong [ref=f4e680]: "Features include:"
+              - list [ref=f4e681]:
+                - listitem [ref=f4e682]: Assistive Access
+                - listitem [ref=f4e683]: VoiceOver
+                - listitem [ref=f4e684]: Zoom
+                - listitem [ref=f4e685]: Magnifier
+                - listitem [ref=f4e686]: Voice Control
+                - listitem [ref=f4e687]: Switch Control
+                - listitem [ref=f4e688]: AssistiveTouch
+                - listitem [ref=f4e689]: Eye Tracking
+                - listitem [ref=f4e690]: RTT and TTY support
+                - listitem [ref=f4e691]: Closed Captions
+                - listitem [ref=f4e692]: Live Captions
+                - listitem [ref=f4e693]: Live Speech
+                - listitem [ref=f4e694]: Type to Siri
+                - listitem [ref=f4e695]: Vocal Shortcuts
+                - listitem [ref=f4e696]: Spoken Content
+        - rowgroup [ref=f4e697]:
+          - row [ref=f4e698]:
+            - rowheader "Built-in Apps" [ref=f4e699]
+            - cell [ref=f4e700]:
+              - generic [ref=f4e701]:
+                - img "App Store" [ref=f4e702]
+                - img "Books" [ref=f4e705]
+                - img "Calculator" [ref=f4e708]
+                - img "Calendar" [ref=f4e711]
+                - img "Camera" [ref=f4e714]
+                - img "Clock" [ref=f4e717]
+                - img "Compass" [ref=f4e720]
+                - img "Contacts" [ref=f4e723]
+                - img "FaceTime" [ref=f4e726]
+                - img "Files" [ref=f4e729]
+                - img "Find My" [ref=f4e732]
+                - img "Fitness" [ref=f4e735]
+                - img "Freeform" [ref=f4e738]
+                - img "Games" [ref=f4e741]
+                - img "GarageBand" [ref=f4e744]
+                - img "Health" [ref=f4e747]
+                - img "Home" [ref=f4e750]
+                - img "iMovie" [ref=f4e753]
+                - img "iTunes Store" [ref=f4e756]
+                - img "Journal" [ref=f4e759]
+                - img "Keynote" [ref=f4e762]
+                - img "Magnifier" [ref=f4e765]
+                - img "Mail" [ref=f4e768]
+                - img "Maps" [ref=f4e771]
+                - img "Measure" [ref=f4e774]
+                - img "Messages" [ref=f4e777]
+                - img "Music" [ref=f4e780]
+                - img "Notes" [ref=f4e783]
+                - img "Numbers" [ref=f4e786]
+                - img "Pages" [ref=f4e789]
+                - img "Passwords" [ref=f4e792]
+                - img "Phone" [ref=f4e795]
+                - img "Photos" [ref=f4e798]
+                - img "Podcasts" [ref=f4e801]
+                - img "Preview" [ref=f4e804]
+                - img "Reminders" [ref=f4e807]
+                - img "Safari" [ref=f4e810]
+                - img "Settings" [ref=f4e813]
+                - img "Shortcuts" [ref=f4e816]
+                - img "Stocks" [ref=f4e819]
+                - img "Tips" [ref=f4e822]
+                - img "Translate" [ref=f4e825]
+                - img "TV" [ref=f4e828]
+                - img "Voice Memos" [ref=f4e831]
+                - img "Wallet" [ref=f4e834]
+                - img "Watch" [ref=f4e837]
+                - img "Weather" [ref=f4e840]
+              - generic [ref=f4e843]:
+                - text: For a complete list of Apple apps available on iPhone, see
+                - link "apple.com/in/apps" [ref=f4e844] [cursor=pointer]:
+                  - /url: /in/apps/
+                - text: .
+        - rowgroup [ref=f4e845]:
+          - row [ref=f4e846]:
+            - rowheader "Rating for Hearing Aids" [ref=f4e847]
+            - cell [ref=f4e848]:
+              - paragraph [ref=f4e849]: Hearing Aid Compatible
+        - rowgroup [ref=f4e850]:
+          - row [ref=f4e851]:
+            - rowheader "System Requirements" [ref=f4e852]
+            - cell [ref=f4e853]:
+              - list [ref=f4e854]:
+                - listitem [ref=f4e855]: Apple Account (required for some features)
+                - listitem [ref=f4e856]:
+                  - text: Internet access
+                  - superscript [ref=f4e857]:
+                    - link "Footnote 20" [ref=f4e858] [cursor=pointer]:
+                      - /url: "#footnote-22"
+                      - text: "20"
+                - listitem [ref=f4e859]:
+                  - strong [ref=f4e860]: "Syncing to a Mac or PC requires:"
+                  - list [ref=f4e861]:
+                    - listitem [ref=f4e862]: macOS Catalina 10.15 or later using the Finder
+                    - listitem [ref=f4e863]: macOS High Sierra 10.13 through macOS Mojave 10.14.6 using iTunes 12.8 or later
+                    - listitem [ref=f4e864]:
+                      - text: Windows 10 or later using iTunes 12.12.10 or later (free download from
+                      - link "apple.com/in/itunes/download" [ref=f4e865] [cursor=pointer]:
+                        - /url: /in/itunes/download/
+                      - text: )
+        - rowgroup [ref=f4e866]:
+          - row [ref=f4e867]:
+            - rowheader "Environmental Requirements" [ref=f4e868]
+            - cell [ref=f4e869]:
+              - generic [ref=f4e870]:
+                - strong [ref=f4e871]: "Operating ambient temperature:"
+                - paragraph [ref=f4e872]: 0° to 35° C (32° to 95° F)
+              - generic [ref=f4e873]:
+                - strong [ref=f4e874]: "Non-operating temperature:"
+                - paragraph [ref=f4e875]: −20° to 45° C (−4° to 113° F)
+              - generic [ref=f4e876]:
+                - strong [ref=f4e877]: "Relative humidity:"
+                - paragraph [ref=f4e878]: 5% to 95% non-condensing
+              - generic [ref=f4e879]:
+                - strong [ref=f4e880]: "Operating altitude:"
+                - paragraph [ref=f4e881]: tested up to 3,000 m (10,000 ft)
+        - rowgroup [ref=f4e882]:
+          - row [ref=f4e883]:
+            - rowheader "Languages" [ref=f4e884]
+            - cell [ref=f4e885]:
+              - generic [ref=f4e886]:
+                - strong [ref=f4e887]: Language support
+                - paragraph [ref=f4e888]: English (Australia, UK, US), Chinese (Simplified, Traditional, Traditional – Hong Kong), French (Canada, France), German, Italian, Japanese, Korean, Spanish (Latin America, Spain), Arabic, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Finnish, Greek, Hebrew, Hindi, Hungarian, Indonesian, Kazakh, Malay, Norwegian, Polish, Portuguese (Brazil, Portugal), Romanian, Russian, Slovak, Swedish, Thai, Turkish, Ukrainian, Vietnamese
+              - paragraph [ref=f4e889]:
+                - link "Learn more about feature availability" [ref=f4e890] [cursor=pointer]:
+                  - /url: /in/ios/feature-availability/
+        - rowgroup [ref=f4e892]:
+          - row [ref=f4e893]:
+            - rowheader "In the Box" [ref=f4e894]
+            - cell [ref=f4e895]:
+              - list [ref=f4e896]:
+                - listitem [ref=f4e897]: iPhone with iOS 27
+                - listitem [ref=f4e898]: USB‑C Charge Cable (1 m)
+              - img "iPhone 18 Pro, USB-C Charge Cable" [ref=f4e899]
+    - generic [ref=f4e902]:
+      - generic [ref=f4e904]:
+        - figure [aria-hidden] [ref=f4e905]
+        - heading "iPhone and the Environment" [level=2] [ref=f4e906]: iPhone and theEnvironment
+      - generic [ref=f4e907]:
+        - paragraph [ref=f4e909]:
+          - link "See the iPhone 18 Pro and iPhone 18 Pro Max Product Environmental Report (PDF) , opens in new tab" [ref=f4e910] [cursor=pointer]:
+            - /url: /in/environment/pdf/products/iphone/iPhone_18_Pro_and_iPhone_18_Pro_Max_PER_Sept2026.pdf
+            - generic [ref=f4e911]:
+              - text: See the iPhone 18 Pro and iPhone 18 Pro Max Product Environmental Report (PDF)
+              - generic [ref=f4e912]: ", opens in new tab"
+        - generic [ref=f4e914]:
+          - heading "Progress towards Apple 2030" [level=3] [ref=f4e915]
+          - paragraph [ref=f4e916]: Apple 2030 is our goal to be carbon neutral across our value chain. We design our products to be less carbon intensive by prioritising the use of recycled and renewable content and low‑carbon materials while focusing on the energy efficiency of our software and hardware.
+          - paragraph [ref=f4e917]:
+            - link "Learn more about Apple’s commitment to the environment" [ref=f4e918] [cursor=pointer]:
+              - /url: /in/environment/
+              - text: See Apple’s commitment
+        - generic [ref=f4e920]:
+          - heading "Materials" [level=3] [ref=f4e921]
+          - paragraph [ref=f4e922]:
+            - text: iPhone 18 Pro and iPhone 18 Pro Max are made with 40% recycled content,
+            - superscript [ref=f4e923]:
+              - link "Footnote 21" [ref=f4e924] [cursor=pointer]:
+                - /url: "#footnote-23"
+                - text: "21"
+            - text: "including:"
+          - list [ref=f4e925]:
+            - listitem [ref=f4e926]: 85% recycled aluminium in the enclosure
+            - listitem [ref=f4e927]: 100% recycled cobalt in the battery
+            - listitem [ref=f4e928]: 100% recycled gold plating and tin solder in all Apple‑designed printed circuit boards
+            - listitem [ref=f4e929]: 95% recycled lithium in the battery
+            - listitem [ref=f4e930]: 100% recycled rare earth elements in all magnets
+            - listitem [ref=f4e931]: 80% recycled steel in multiple components, including the battery enclosure and vapour chamber chassis
+            - listitem [ref=f4e932]: 100% recycled tungsten in the Taptic Engine
+      - generic [ref=f4e933]:
+        - generic [ref=f4e934]:
+          - heading "Packaging" [level=3] [ref=f4e935]
+          - list [ref=f4e936]:
+            - listitem [ref=f4e937]:
+              - text: 100% fibre-based packaging
+              - superscript [ref=f4e938]:
+                - link "Footnote 22" [ref=f4e939] [cursor=pointer]:
+                  - /url: "#footnote-24"
+                  - text: "22"
+        - generic [ref=f4e940]:
+          - heading "Energy" [level=3] [ref=f4e941]
+          - list [ref=f4e942]:
+            - listitem [ref=f4e943]:
+              - text: 50% of manufacturing electricity for iPhone 18 Pro and iPhone 18 Pro Max is sourced from renewable electricity
+              - superscript [ref=f4e944]:
+                - link "Footnote 23" [ref=f4e945] [cursor=pointer]:
+                  - /url: "#footnote-25"
+                  - text: "23"
+            - listitem [ref=f4e946]:
+              - text: Exceeds US Department of Energy requirements for battery charger systems
+              - superscript [ref=f4e947]:
+                - link "Footnote 24" [ref=f4e948] [cursor=pointer]:
+                  - /url: "#footnote-26"
+                  - text: "24"
+        - generic [ref=f4e949]:
+          - heading "Waste" [level=3] [ref=f4e950]
+          - list [ref=f4e951]:
+            - listitem [ref=f4e952]:
+              - text: No established final assembly sites generate waste sent to landfill as part of Apple’s Zero Waste Programme
+              - superscript [ref=f4e953]:
+                - link "Footnote 25" [ref=f4e954] [cursor=pointer]:
+                  - /url: "#footnote-27"
+                  - text: "25"
+        - generic [ref=f4e955]:
+          - generic [ref=f4e956]:
+            - heading "Smarter chemistry" [level=3] [ref=f4e957]
+            - superscript [ref=f4e959]:
+              - link "Footnote 26" [ref=f4e960] [cursor=pointer]:
+                - /url: "#footnote-28"
+                - text: "26"
+          - paragraph [ref=f4e961]:
+            - text: All of the materials used in Apple products, accessories and packaging are covered by the requirements of our
+            - link "Regulated Substances Specification (PDF), opens in a new window" [ref=f4e962] [cursor=pointer]:
+              - /url: /in/environment/pdf/Apple_Regulated_Substances_Specification.pdf
+              - text: Regulated Substances Specification (PDF)
+            - text: ", which was one of the first in industry to restrict the use of key substances of concern. See the latest"
+            - link "Environmental Progress Report (PDF), opens in a new window" [ref=f4e963] [cursor=pointer]:
+              - /url: /in/environment/pdf/Apple_Environmental_Progress_Report_2026.pdf
+              - text: Environmental Progress Report (PDF)
+            - text: to understand Apple’s recent efforts in phasing out these chemistries.
+    - generic [ref=f4e966]:
+      - generic [ref=f4e967]:
+        - heading "Trade in your smartphone for credit." [level=3] [ref=f4e968]
+        - paragraph [ref=f4e969]:
+          - generic [ref=f4e970]:
+            - text: With Apple Trade In, you can get credit towards a new iPhone when you trade in an eligible smartphone.
+            - superscript [ref=f4e971]:
+              - link "Footnote 27" [ref=f4e972] [cursor=pointer]:
+                - /url: "#footnote-29"
+                - text: "27"
+            - text: It’s good for you and the planet.
+        - paragraph [ref=f4e973]:
+          - link "Learn more , Apple Trade In" [ref=f4e974] [cursor=pointer]:
+            - /url: /in/shop/goto/trade_in
+            - generic [ref=f4e975]:
+              - text: Learn more
+              - generic [ref=f4e976]: ", Apple Trade In"
+      - generic [ref=f4e978]:
+        - heading "Still have questions? Just ask." [level=3] [ref=f4e979]
+        - paragraph [ref=f4e980]: You won’t find a better place to buy iPhone. We know about carriers, payment options and more. And we make it easy to understand.
+        - paragraph [ref=f4e981]:
+          - link "Learn more , buying iPhone" [ref=f4e982] [cursor=pointer]:
+            - /url: /in/iphone/buy/
+            - generic [ref=f4e983]:
+              - text: Learn more
+              - generic [ref=f4e984]: ", buying iPhone"
+  - contentinfo "Apple Footer" [ref=f4e986]:
+    - generic [ref=f4e987]:
+      - heading "Apple Footer" [level=2] [ref=f4e988]
+      - generic [ref=f4e990]:
+        - generic [ref=f4e992]:
+          - figure [ref=f4e993]
+          - heading "Free delivery and pickup" [level=3] [ref=f4e994]
+          - paragraph [ref=f4e995]: Get free delivery or pickup at your Apple Store.
+          - link "Learn more" [ref=f4e996] [cursor=pointer]:
+            - /url: /in/shop/shipping-pickup
+        - generic [ref=f4e999]:
+          - figure [ref=f4e1000]
+          - heading "EMI available" [level=5] [ref=f4e1001]
+          - paragraph [ref=f4e1002]: Convenient monthly payment options.
+          - link "Learn more" [ref=f4e1003] [cursor=pointer]:
+            - /url: /in/shop/goto/ways_to_buy
+        - generic [ref=f4e1006]:
+          - figure [ref=f4e1007]
+          - heading "Get help buying" [level=3] [ref=f4e1008]
+          - paragraph [ref=f4e1009]: Have a question? Call a Specialist or chat online.
+          - paragraph [ref=f4e1010]: Call 000800 040 1966.
+          - link "Contact us" [ref=f4e1011] [cursor=pointer]:
+            - /url: https://contactretail.apple.com/?pg=COM:iphone-18-pro_specs&ap=COM&c=in&l=en
+      - region "Footnotes" [ref=f4e1012]:
+        - list [ref=f4e1013]:
+          - listitem [ref=f4e1014]: "*Listed pricing is Maximum Retail Price (inclusive of all taxes)."
+          - listitem [ref=f4e1015]: ‡Includes instant cashback and No Cost EMI.
+          - listitem [ref=f4e1016]:
+            - text: No Cost EMI is available with the purchase of an
+            - link "eligible product" [ref=f4e1017] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: made using qualifying cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions. Minimum order spend applies as per your card issuer’s threshold. No Cost EMI is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is subject to terms and conditions between you and your card issuer. Offer may be revised or withdrawn at any time without any prior notice.
+            - link "Terms apply" [ref=f4e1018] [cursor=pointer]:
+              - /url: /in/shop/browse/financing/terms
+            - text: .
+          - listitem [ref=f4e1019]:
+            - text: Instant cashback is available with the purchase of an
+            - link "eligible product" [ref=f4e1020] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: with qualifying American Express, Axis Bank and ICICI Bank cards only. Minimum transaction value of ₹10001 applies.
+            - link "Click here" [ref=f4e1021] [cursor=pointer]:
+              - /url: /in/shop/ways-to-buy
+            - text: to see instant cashback amounts and eligible devices. Instant cashback is available for up to two orders per rolling 90-day period with an eligible card. Card eligibility is subject to terms and conditions between you and your card issuer. Total transaction value is calculated after any trade-in credit or eligible discount is applied. Any subsequent order adjustment(s) or cancellation(s) may result in instant cashback being recalculated, and any refund may be adjusted to account for instant cashback clawback; this may result in no refund being made to you. Offer may be revised or withdrawn at any time without any prior notice.
+            - link "Additional terms apply" [ref=f4e1022] [cursor=pointer]:
+              - /url: /in/shop/browse/financing/terms
+            - text: . Instant cashback is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Multiple separate orders cannot be combined for instant cashback.
+          - listitem [ref=f4e1023]:
+            - text: "**To identify your iPhone model number, see"
+            - link "support.apple.com/en-in/108044" [ref=f4e1024] [cursor=pointer]:
+              - /url: https://support.apple.com/en-in/108044?cid=general-iphone-marcom-08062025
+            - text: . For details on 5G and LTE support, contact your carrier and see
+            - link "apple.com/in/iphone/cellular" [ref=f4e1025] [cursor=pointer]:
+              - /url: /in/iphone/cellular/
+            - text: . Cellular technology support is based on iPhone model number and configuration for GSM networks.
+        - list [ref=f4e1026]:
+          - listitem [ref=f4e1027]: Available space is less and varies due to many factors. A standard configuration uses approximately 12GB to 24GB of space, including iOS 27 with its latest features and Apple apps that can be deleted. Apple Intelligence on‑device models use approximately 7GB of space and can be deleted if Apple Intelligence is turned off. Turning on Apple Intelligence will download the models again. Apple apps that can be deleted use about 4.5GB of space, and you can download them back from the App Store. Storage capacity is subject to change based on software version, settings and iPhone model.
+          - listitem [ref=f4e1028]: Size and weight vary by configuration and manufacturing process.
+          - listitem [ref=f4e1029]: iPhone 18 Pro and iPhone 18 Pro Max are splash, water and dust resistant, and were tested under controlled laboratory conditions with a rating of IP68 under IEC standard 60529 (maximum depth of 6 metres up to 30 minutes). Splash, water and dust resistance are not permanent conditions. Resistance might decrease as a result of normal wear. Do not attempt to charge a wet iPhone; refer to the user guide for cleaning and drying instructions. Liquid damage is not covered under warranty.
+          - listitem [ref=f4e1030]:
+            - text: Apple Intelligence is available with Siri and device language set to Chinese (Simplified), Chinese (Traditional), Danish, Dutch, English, French, German, Italian, Japanese, Korean, Norwegian, Portuguese, Spanish, Swedish, Turkish or Vietnamese. Some features may not be available in all regions or languages. Some devices may not be available in all regions. Siri AI is available in beta in iOS 27 and requires an Apple Intelligence–enabled device set to a supported language. Available in English to start. Siri AI will not be initially available in the EU on iOS. Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, Intelligent Photo Editing Tools, Image Playground and AFM 3 Cloud models in Shortcuts. Daily limits may vary by feature, request complexity, system demand, system policies and other factors. Expanded access to such features will be available for a fee in the future. Use of these features is subject to the Apple Intelligence Terms and Conditions. Learn more at
+            - link "apple.com/in/apple-intelligence" [ref=f4e1031] [cursor=pointer]:
+              - /url: /in/apple-intelligence/
+            - text: .
+          - listitem [ref=f4e1032]: Enabled by compatible apps.
+          - listitem [ref=f4e1033]: Enabled by compatible third-party hardware and software.
+          - listitem [ref=f4e1034]: Testing conducted by Apple in August 2026 using preproduction iPhone 18 Pro, iPhone 18 Pro Max and iPhone Duo units and software, subscribed to LTE and 5G carrier networks, using a representative usage profile. Profile is based on the median usage values across iPhone users and reflects a combination of passive and active use of a variety of applications, including but not limited to messaging, photos, music, social media, video streaming, games, web browsing and navigation. iPhone Duo typical use based on equal usage between inner and outer displays. Battery life varies by use, configuration, cellular network, signal strength and other factors; actual results may vary based on usage.
+          - listitem [ref=f4e1035]: "Testing conducted by Apple in July 2026 using pre-production iPhone 18 Pro and iPhone 18 Pro Max units and software, subscribed to LTE and 5G carrier networks. Video playback consisted of a repeated 2-hour 23-minute HDR movie purchased from the iTunes Store. Video playback (streamed) consisted of a repeated 3-hour 1-minute HDR movie purchased from the iTunes Store. All settings were default except: Bluetooth was paired with headphones; Wi-Fi was associated with a network; the Wi-Fi feature Ask to Join Networks, Auto-Brightness and True Tone were turned off."
+          - listitem [ref=f4e1036]: Testing conducted by Apple in July 2026 using pre-production iPhone 18 Pro and iPhone 18 Pro Max units and software, and either USB‑C Charge Cable or Apple MagSafe Chargers (1‑metre Model A3502 and 2‑metre Model A3503), both with Apple 40W Dynamic Power Adapter with 60W Max (Model A3351). Wired fast charge supported with 60W-capable USB-C cable and USB PD 3.1 (or better) power adapters with Adjustable Voltage Supply (AVS). Fast‑charge testing conducted with drained iPhone units. Times measured from the appearance of the Apple logo as the unit started up. Charge time varies with adapter, settings, usage and environmental factors; actual results will vary.
+          - listitem [ref=f4e1037]: iPhone Duo, iPhone 18 Pro, iPhone 17e, iPhone 17 and iPhone Air can detect a severe car crash and call for help. Requires a cellular connection or Wi-Fi calling.
+          - listitem [ref=f4e1038]:
+            - text: Data plan is required. 5G, Gigabit LTE, VoLTE and Wi‑Fi calling are available in selected markets and through selected carriers. Speeds are based on theoretical throughput and vary based on site conditions and carrier. For details on 5G and LTE support, contact your carrier and see
+            - link "apple.com/in/iphone/cellular" [ref=f4e1039] [cursor=pointer]:
+              - /url: /in/iphone/cellular/
+            - text: .
+          - listitem [ref=f4e1040]: Wi‑Fi 7 is available in countries and regions where supported.
+          - listitem [ref=f4e1041]: Ultra Wideband availability varies by region.
+          - listitem [ref=f4e1042]:
+            - text: Visual Intelligence is available on any Apple Intelligence–enabled iPhone. Some capabilities may not be available in all languages and regions. For more details, see
+            - link "support.apple.com/en-in/121115#visual-intelligence" [ref=f4e1043] [cursor=pointer]:
+              - /url: https://support.apple.com/en-in/121115?cid=general-iphone-marcom-08062025#visual-intelligence
+            - text: .
+          - listitem [ref=f4e1044]: USB 3 cable with 10 Gbps speed is required.
+          - listitem [ref=f4e1045]:
+            - text: Use of an eSIM requires a carrier that supports eSIM and a wireless service plan. See your carrier for details. To learn more, visit
+            - link "apple.com/in/esim" [ref=f4e1046] [cursor=pointer]:
+              - /url: /in/esim/
+            - text: .
+          - listitem [ref=f4e1047]: FaceTime calling requires a FaceTime‑enabled device for the caller and recipient, and a Wi‑Fi connection. Availability over a cellular network depends on carrier policies; data charges may apply.
+          - listitem [ref=f4e1048]: Standard dynamic range video content only.
+          - listitem [ref=f4e1049]: Siri may not be available in all languages or in all regions, and features may vary by region. Internet access is required. Cellular data charges may apply.
+          - listitem [ref=f4e1050]: Wireless broadband is recommended; fees may apply.
+          - listitem [ref=f4e1051]: Product recycled or renewable content is the mass of certified recycled material relative to the overall mass of the device, not including packaging or in-box accessories. Recycled and renewable plastic content calculation includes mass balance allocation.
+          - listitem [ref=f4e1052]: Breakdown of US retail packaging by weight. Adhesives, inks and coatings are excluded from our calculations of plastic content and packaging weight. Fibre sourcing requirements are defined in Apple’s Responsible Fibre Specification. We consider wood fibres to include bamboo.
+          - listitem [ref=f4e1053]: We estimate the percentage of electricity-related emissions in our manufacturing that is sourced from low-carbon electricity by attributing to our carbon model low-carbon energy procured by our suppliers in the prior fiscal year, based on the supplier manufacturing allocations at time of product launch. Included in this number is only low-carbon electricity that Apple or its suppliers have procured as part of Apple’s Supplier Clean Energy Programme.
+          - listitem [ref=f4e1054]:
+            - text: Efficiency performance is based on the US Department of Energy
+            - link "Federal Energy Conservation Standards for Battery Chargers" [ref=f4e1055] [cursor=pointer]:
+              - /url: https://www.regulations.gov/document/EERE-2008-BT-STD-0005-0256
+            - text: .
+          - listitem [ref=f4e1056]: All established final assembly supplier sites — those that have been Apple suppliers for more than one year — for iPhone 18 Pro and iPhone 18 Pro Max are third-party verified as Zero Waste by UL LLC (UL 2799 Standard). UL requires at least 90% diversion through methods other than waste to energy to achieve Zero Waste to Landfill (Silver 90–94%, Gold 95–99%, and Platinum 100%) designations.
+          - listitem [ref=f4e1057]:
+            - link "Apple’s Regulated Substances Specification" [ref=f4e1058] [cursor=pointer]:
+              - /url: /in/environment/pdf/Apple_Regulated_Substances_Specification.pdf
+            - text: describes Apple’s restrictions on the use of certain chemical substances in materials in Apple products, accessories, manufacturing processes and packaging used for shipping products to Apple’s end customers. Restrictions are derived from international laws or directives, regulatory agencies, eco‑label requirements, environmental standards and Apple policies. Every Apple product is free of PVC and phthalates except for AC power cords in India, Thailand (for two‑prong AC power cords) and South Korea, where we continue to seek government approval for our PVC and phthalates replacement. Apple products comply with the European Union Directive 2011/65/EU and its amendments, including exemptions for the use of lead such as high-temperature solder. Apple is working to phase out the use of these exempted substances for new products where technically possible.
+          - listitem [ref=f4e1059]:
+            - text: Mac, iPad and Apple Watch trade-in is available only in-store in India. Apple Retail Online in India does not offer trade-in for Mac, iPad and Apple Watch. Trade‑in values will vary based on the condition, year and configuration of your eligible trade‑in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit. Trade‑in value may be applied towards a qualifying new device purchase. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. In-store trade‑in requires presentation of a valid photo ID (local law may require saving this information). Some stores may have additional requirements. Apple or its trade‑in partners reserve the right to refuse, cancel or limit the quantity of any trade‑in transaction for any reason. More details are available from Apple’s
+            - link "trade‑in partner" [ref=f4e1060] [cursor=pointer]:
+              - /url: /in/legal/sales-support/trade-in/in/
+            - text: for trade‑in and recycling of eligible devices. Restrictions and limitations may apply.
+        - list [ref=f4e1061]:
+          - listitem [ref=f4e1062]:
+            - text: Features are subject to change. Some features, applications and services may not be available in all regions or all languages and may require specific hardware and software. For more information, see
+            - link "Feature Availability" [ref=f4e1063] [cursor=pointer]:
+              - /url: /in/ios/feature-availability/
+            - text: .
+          - listitem [ref=f4e1064]: Apple Pay is a service provided by Apple Payments Services LLC, a subsidiary of Apple Inc. Neither Apple Inc. nor Apple Payments Services LLC is a bank. Any card used in Apple Pay is offered by the card issuer.
+          - listitem [ref=f4e1065]: To use Apple Pay you need a supported card from a participating card issuer. During the initial setup of the card for Apple Pay, an additional factor of verification like OTP or Bank App Verification may be required by your card issuer. To check if your card is compatible with Apple Pay, contact your card issuer.
+          - listitem [ref=f4e1066]:
+            - text: Apple Pay is not available in all markets. View
+            - link "Apple Pay countries and regions" [ref=f4e1067] [cursor=pointer]:
+              - /url: /in/ios/feature-availability/#apple-wallet-apple-pay
+            - text: .
+      - navigation "Breadcrumbs" [ref=f4e1068]:
+        - link "Apple" [ref=f4e1069] [cursor=pointer]:
+          - /url: /in/
+          - generic [aria-hidden] [ref=f4e1070]: 
+        - generic [ref=f4e1072]:
+          - list:
+            - listitem [ref=f4e1073]:
+              - link "iPhone" [ref=f4e1074] [cursor=pointer]:
+                - /url: /in/iphone/
+            - listitem [ref=f4e1075]:
+              - link "iPhone 18 Pro" [ref=f4e1076] [cursor=pointer]:
+                - /url: /in/iphone-18-pro/
+            - listitem [ref=f4e1077]: Tech Specs
+      - navigation "Apple Directory" [ref=f4e1078]:
+        - generic [ref=f4e1079]:
+          - generic:
+            - heading "Shop and Learn" [level=3] [ref=f4e1080]
+            - list [ref=f4e1082]:
+              - listitem [ref=f4e1083]:
+                - link "Store" [ref=f4e1084] [cursor=pointer]:
+                  - /url: /in/shop/goto/store
+              - listitem [ref=f4e1085]:
+                - link "Mac" [ref=f4e1086] [cursor=pointer]:
+                  - /url: /in/mac/
+              - listitem [ref=f4e1087]:
+                - link "iPad" [ref=f4e1088] [cursor=pointer]:
+                  - /url: /in/ipad/
+              - listitem [ref=f4e1089]:
+                - link "iPhone" [ref=f4e1090] [cursor=pointer]:
+                  - /url: /in/iphone/
+              - listitem [ref=f4e1091]:
+                - link "Watch" [ref=f4e1092] [cursor=pointer]:
+                  - /url: /in/watch/
+              - listitem [ref=f4e1093]:
+                - link "AirPods" [ref=f4e1094] [cursor=pointer]:
+                  - /url: /in/airpods/
+              - listitem [ref=f4e1095]:
+                - link "Home" [ref=f4e1096] [cursor=pointer]:
+                  - /url: /in/home/
+              - listitem [ref=f4e1097]:
+                - link "AirTag" [ref=f4e1098] [cursor=pointer]:
+                  - /url: /in/airtag/
+              - listitem [ref=f4e1099]:
+                - link "Accessories" [ref=f4e1100] [cursor=pointer]:
+                  - /url: /in/shop/goto/buy_accessories
+              - listitem [ref=f4e1101]:
+                - link "Gift Cards" [ref=f4e1102] [cursor=pointer]:
+                  - /url: /in/shop/goto/giftcards
+          - generic:
+            - heading "Apple Wallet" [level=3] [ref=f4e1103]
+            - list [ref=f4e1105]:
+              - listitem [ref=f4e1106]:
+                - link "Wallet" [ref=f4e1107] [cursor=pointer]:
+                  - /url: /in/wallet/
+              - listitem [ref=f4e1108]:
+                - link "Apple Pay" [ref=f4e1109] [cursor=pointer]:
+                  - /url: /in/apple-pay/
+        - generic [ref=f4e1110]:
+          - generic:
+            - heading "Account" [level=3] [ref=f4e1111]
+            - list [ref=f4e1113]:
+              - listitem [ref=f4e1114]:
+                - link "Manage Your Apple Account" [ref=f4e1115] [cursor=pointer]:
+                  - /url: https://account.apple.com/in/
+              - listitem [ref=f4e1116]:
+                - link "Apple Store Account" [ref=f4e1117] [cursor=pointer]:
+                  - /url: /in/shop/goto/account
+              - listitem [ref=f4e1118]:
+                - link "iCloud.com" [ref=f4e1119] [cursor=pointer]:
+                  - /url: https://www.icloud.com
+          - generic:
+            - heading "Entertainment" [level=3] [ref=f4e1120]
+            - list [ref=f4e1122]:
+              - listitem [ref=f4e1123]:
+                - link "Apple TV" [ref=f4e1124] [cursor=pointer]:
+                  - /url: /in/apple-tv/
+              - listitem [ref=f4e1125]:
+                - link "Apple Music" [ref=f4e1126] [cursor=pointer]:
+                  - /url: /in/apple-music/
+              - listitem [ref=f4e1127]:
+                - link "Apple Arcade" [ref=f4e1128] [cursor=pointer]:
+                  - /url: /in/apple-arcade/
+              - listitem [ref=f4e1129]:
+                - link "Apple Fitness+" [ref=f4e1130] [cursor=pointer]:
+                  - /url: /in/apple-fitness-plus/
+              - listitem [ref=f4e1131]:
+                - link "Apple Podcasts" [ref=f4e1132] [cursor=pointer]:
+                  - /url: /in/apple-podcasts/
+              - listitem [ref=f4e1133]:
+                - link "Apple Books" [ref=f4e1134] [cursor=pointer]:
+                  - /url: /in/apple-books/
+              - listitem [ref=f4e1135]:
+                - link "App Store" [ref=f4e1136] [cursor=pointer]:
+                  - /url: /in/app-store/
+        - generic [ref=f4e1137]:
+          - generic:
+            - heading "Apple Store" [level=3] [ref=f4e1138]
+            - list [ref=f4e1140]:
+              - listitem [ref=f4e1141]:
+                - link "Find a Store" [ref=f4e1142] [cursor=pointer]:
+                  - /url: /in/retail/
+              - listitem [ref=f4e1143]:
+                - link "Genius Bar" [ref=f4e1144] [cursor=pointer]:
+                  - /url: /in/retail/geniusbar/
+              - listitem [ref=f4e1145]:
+                - link "Today at Apple" [ref=f4e1146] [cursor=pointer]:
+                  - /url: /in/today/
+              - listitem [ref=f4e1147]:
+                - link "Group Reservations" [ref=f4e1148] [cursor=pointer]:
+                  - /url: /in/today/groups/
+              - listitem [ref=f4e1149]:
+                - link "Apple Camp" [ref=f4e1150] [cursor=pointer]:
+                  - /url: /in/today/camp/
+              - listitem [ref=f4e1151]:
+                - link "Apple Trade In" [ref=f4e1152] [cursor=pointer]:
+                  - /url: /in/shop/goto/trade_in
+              - listitem [ref=f4e1153]:
+                - link "Ways to Buy" [ref=f4e1154] [cursor=pointer]:
+                  - /url: /in/shop/goto/ways_to_buy
+              - listitem [ref=f4e1155]:
+                - link "Recycling Programme" [ref=f4e1156] [cursor=pointer]:
+                  - /url: /in/recycling/
+              - listitem [ref=f4e1157]:
+                - link "Order Status" [ref=f4e1158] [cursor=pointer]:
+                  - /url: /in/shop/goto/order/list
+              - listitem [ref=f4e1159]:
+                - link "Shopping Help" [ref=f4e1160] [cursor=pointer]:
+                  - /url: /in/shop/goto/help
+        - generic [ref=f4e1161]:
+          - generic:
+            - heading "For Business" [level=3] [ref=f4e1162]
+            - list [ref=f4e1164]:
+              - listitem [ref=f4e1165]:
+                - link "Apple and Business" [ref=f4e1166] [cursor=pointer]:
+                  - /url: /in/business/
+              - listitem [ref=f4e1167]:
+                - link "Shop for Business" [ref=f4e1168] [cursor=pointer]:
+                  - /url: /in/retail/business/
+          - generic:
+            - heading "For Education" [level=3] [ref=f4e1169]
+            - list [ref=f4e1171]:
+              - listitem [ref=f4e1172]:
+                - link "Apple and Education" [ref=f4e1173] [cursor=pointer]:
+                  - /url: /in/education/
+              - listitem [ref=f4e1174]:
+                - link "Shop for Education" [ref=f4e1175] [cursor=pointer]:
+                  - /url: /in/education/k12/how-to-buy/
+              - listitem [ref=f4e1176]:
+                - link "Shop for University" [ref=f4e1177] [cursor=pointer]:
+                  - /url: /in/shop/goto/educationrouting
+          - generic:
+            - heading "For Healthcare" [level=3] [ref=f4e1178]
+            - list [ref=f4e1180]:
+              - listitem [ref=f4e1181]:
+                - link "Apple and Healthcare" [ref=f4e1182] [cursor=pointer]:
+                  - /url: /in/healthcare/
+          - generic:
+            - heading "For Government" [level=3] [ref=f4e1183]
+            - list [ref=f4e1185]:
+              - listitem [ref=f4e1186]:
+                - link "Apple and Government" [ref=f4e1187] [cursor=pointer]:
+                  - /url: /in/government/
+        - generic [ref=f4e1188]:
+          - generic:
+            - heading "Apple Values" [level=3] [ref=f4e1189]
+            - list [ref=f4e1191]:
+              - listitem [ref=f4e1192]:
+                - link "Accessibility" [ref=f4e1193] [cursor=pointer]:
+                  - /url: /in/accessibility/
+              - listitem [ref=f4e1194]:
+                - link "Education" [ref=f4e1195] [cursor=pointer]:
+                  - /url: /in/education-initiative/
+              - listitem [ref=f4e1196]:
+                - link "Environment" [ref=f4e1197] [cursor=pointer]:
+                  - /url: /in/environment/
+              - listitem [ref=f4e1198]:
+                - link "Privacy" [ref=f4e1199] [cursor=pointer]:
+                  - /url: /in/privacy/
+              - listitem [ref=f4e1200]:
+                - link "Supply Chain Innovation" [ref=f4e1201] [cursor=pointer]:
+                  - /url: /in/supply-chain/
+          - generic:
+            - heading "About Apple" [level=3] [ref=f4e1202]
+            - list [ref=f4e1204]:
+              - listitem [ref=f4e1205]:
+                - link "Newsroom" [ref=f4e1206] [cursor=pointer]:
+                  - /url: /in/newsroom/
+              - listitem [ref=f4e1207]:
+                - link "Apple Leadership" [ref=f4e1208] [cursor=pointer]:
+                  - /url: /in/leadership/
+              - listitem [ref=f4e1209]:
+                - link "Career Opportunities" [ref=f4e1210] [cursor=pointer]:
+                  - /url: /careers/in/
+              - listitem [ref=f4e1211]:
+                - link "Investors" [ref=f4e1212] [cursor=pointer]:
+                  - /url: https://investor.apple.com/
+              - listitem [ref=f4e1213]:
+                - link "Ethics & Compliance" [ref=f4e1214] [cursor=pointer]:
+                  - /url: /compliance/
+              - listitem [ref=f4e1215]:
+                - link "Events" [ref=f4e1216] [cursor=pointer]:
+                  - /url: /in/apple-events/
+              - listitem [ref=f4e1217]:
+                - link "Contact Apple" [ref=f4e1218] [cursor=pointer]:
+                  - /url: /in/contact/
+      - generic [ref=f4e1219]:
+        - generic [ref=f4e1220]:
+          - text: "More ways to shop:"
+          - link "Find an Apple Store" [ref=f4e1221] [cursor=pointer]:
+            - /url: /in/retail/
+          - text: or
+          - link "other retailer" [ref=f4e1222] [cursor=pointer]:
+            - /url: https://locate.apple.com/in/en/
+          - text: near you.
+          - generic [ref=f4e1223]:
+            - text: Or call
+            - link "000800 040 1966" [ref=f4e1224] [cursor=pointer]:
+              - /url: tel:000800 040 1966
+            - text: .
+        - generic [ref=f4e1225]:
+          - generic [ref=f4e1226]:
+            - generic [ref=f4e1227]: Copyright © 2026 Apple Inc. All rights reserved.
+            - list [ref=f4e1228]:
+              - listitem [ref=f4e1229]:
+                - link "Privacy Policy" [ref=f4e1230] [cursor=pointer]:
+                  - /url: /in/legal/privacy/
+              - listitem [ref=f4e1231]:
+                - link "Terms of Use" [ref=f4e1232] [cursor=pointer]:
+                  - /url: /in/legal/terms/site.html
+              - listitem [ref=f4e1233]:
+                - link "Sales Policy" [ref=f4e1234] [cursor=pointer]:
+                  - /url: /in/shop/goto/help/sales_refunds
+              - listitem [ref=f4e1235]:
+                - link "Legal" [ref=f4e1236] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/legal/
+              - listitem [ref=f4e1237]:
+                - link "Site Map" [ref=f4e1238] [cursor=pointer]:
+                  - /url: /in/sitemap/
+          - link "India. Choose your country or region" [ref=f4e1240] [cursor=pointer]:
+            - /url: /choose-country-region/
+            - text: India

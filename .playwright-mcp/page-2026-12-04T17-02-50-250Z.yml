@@ -1,0 +1,1095 @@
+- generic [active] [ref=e1]:
+  - complementary "Choose country or region" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: Choose another country or region to see content specific to your location and shop online.
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - button " India " [ref=e7]:
+            - generic [ref=e8]:
+              - generic [ref=e9]: 
+              - generic [ref=e10]: India
+            - text: 
+          - text: 
+        - button "Continue" [ref=e11] [cursor=pointer]
+        - button "Close country or region selector" [ref=e12] [cursor=pointer]
+  - navigation "Global" [ref=e17]:
+    - list [ref=e19]:
+      - listitem [ref=e20]:
+        - link "Apple" [ref=e21] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e22]:
+        - generic [ref=e24]:
+          - list [ref=e26]:
+            - listitem [ref=e27]:
+              - link "Store" [ref=e28] [cursor=pointer]:
+                - /url: /us/shop/goto/store
+            - listitem:
+              - button "Store menu"
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - link "Mac" [ref=e33] [cursor=pointer]:
+                - /url: /mac/
+            - listitem:
+              - button "Mac menu"
+          - list [ref=e36]:
+            - listitem [ref=e37]:
+              - link "iPad" [ref=e38] [cursor=pointer]:
+                - /url: /ipad/
+            - listitem:
+              - button "iPad menu"
+          - list [ref=e41]:
+            - listitem [ref=e42]:
+              - link "iPhone" [ref=e43] [cursor=pointer]:
+                - /url: /iphone/
+            - listitem:
+              - button "iPhone menu"
+          - list [ref=e46]:
+            - listitem [ref=e47]:
+              - link "Watch" [ref=e48] [cursor=pointer]:
+                - /url: /watch/
+            - listitem:
+              - button "Watch menu"
+          - list [ref=e51]:
+            - listitem [ref=e52]:
+              - link "Vision" [ref=e53] [cursor=pointer]:
+                - /url: /apple-vision-pro/
+            - listitem:
+              - button "Vision menu"
+          - list [ref=e56]:
+            - listitem [ref=e57]:
+              - link "AirPods" [ref=e58] [cursor=pointer]:
+                - /url: /airpods/
+            - listitem:
+              - button "AirPods menu"
+          - list [ref=e61]:
+            - listitem [ref=e62]:
+              - link "Home" [ref=e63] [cursor=pointer]:
+                - /url: /home/
+            - listitem:
+              - button "Home menu"
+          - list [ref=e66]:
+            - listitem [ref=e67]:
+              - link "Entertainment" [ref=e68] [cursor=pointer]:
+                - /url: /entertainment/
+            - listitem:
+              - button "Entertainment menu"
+          - list [ref=e71]:
+            - listitem [ref=e72]:
+              - link "Accessories" [ref=e73] [cursor=pointer]:
+                - /url: /us/shop/goto/buy_accessories
+            - listitem:
+              - button "Accessories menu"
+          - list [ref=e76]:
+            - listitem [ref=e77]:
+              - link "Support" [ref=e78] [cursor=pointer]:
+                - /url: https://support.apple.com/?cid=gn-ols-home-hp-tab
+            - listitem:
+              - button "Support menu"
+      - listitem [ref=e80]:
+        - button "Search apple.com" [ref=e81] [cursor=pointer]
+      - listitem [ref=e82]:
+        - button "Shopping Bag" [ref=e84] [cursor=pointer]
+  - main [ref=e86]:
+    - paragraph [ref=e92]:
+      - text: For every purchase made with Apple Pay at Apple, we’re donating $5 to the Global Fund’s fight to end AIDS. Through Dec. 4.
+      - superscript [ref=e93]:
+        - link "Footnote ◊ symbol" [ref=e94] [cursor=pointer]:
+          - /url: "#footnote-2"
+          - text: ◊
+      - link "Shop, Apple Store Online" [ref=e95] [cursor=pointer]:
+        - /url: /us/shop/goto/store
+        - text: Shop
+    - generic [ref=e97]:
+      - heading "iPhone" [level=1] [ref=e101]
+      - navigation "iPhone family" [ref=e104]:
+        - generic [ref=e105]:
+          - list [ref=e106]:
+            - listitem [ref=e107]:
+              - link "iPhone Duo New" [ref=e108] [cursor=pointer]:
+                - /url: /iphone-duo/
+                - generic [ref=e110]: iPhone Duo
+                - generic [ref=e111]: New
+            - listitem [ref=e112]:
+              - link "iPhone 18 Pro New" [ref=e113] [cursor=pointer]:
+                - /url: /iphone-18-pro/
+                - generic [ref=e115]: iPhone 18 Pro
+                - generic [ref=e116]: New
+            - listitem [ref=e117]:
+              - link "iPhone Air" [ref=e118] [cursor=pointer]:
+                - /url: /iphone-air/
+            - listitem [ref=e121]:
+              - link "iPhone 17" [ref=e122] [cursor=pointer]:
+                - /url: /iphone-17/
+            - listitem [ref=e125]:
+              - link "iPhone 17e" [ref=e126] [cursor=pointer]:
+                - /url: /iphone-17e/
+            - listitem [ref=e129]:
+              - link "iPhone 16" [ref=e130] [cursor=pointer]:
+                - /url: /us/shop/goto/buy_iphone/iphone_16
+            - listitem [ref=e133]:
+              - link "Compare" [ref=e134] [cursor=pointer]:
+                - /url: /iphone/compare/
+            - listitem [ref=e137]:
+              - link "Accessories" [ref=e138] [cursor=pointer]:
+                - /url: /us/shop/goto/iphone/accessories
+            - listitem [ref=e141]:
+              - link "Shop iPhone" [ref=e142] [cursor=pointer]:
+                - /url: /us/shop/goto/buy_iphone
+            - listitem [ref=e145]:
+              - link "iOS 27" [ref=e146] [cursor=pointer]:
+                - /url: /os/ios/
+          - generic:
+            - button [disabled] [aria-hidden]
+            - button [disabled] [aria-hidden]
+    - generic [ref=e150]:
+      - generic [ref=e151]:
+        - button "Play Hero Gallery" [ref=e155] [cursor=pointer]
+        - tablist "Hero tablist" [ref=e163]:
+          - link "iPhone Duo":
+            - /url: "#hero-gallery-item-1"
+          - link "iPhone 18 Pro" [ref=e164] [cursor=pointer]:
+            - /url: "#hero-gallery-item-2"
+      - list [ref=e168] [cursor=pointer]:
+        - listitem [ref=e169]:
+          - generic [ref=e172]:
+            - link [aria-hidden] [ref=e173]:
+              - /url: /iphone-duo/
+            - generic:
+              - generic:
+                - heading "iPhone Duo" [level=2]
+                - paragraph: Hello, hello.
+              - generic [ref=e174]:
+                - link "Buy, iPhone Duo" [ref=e175]:
+                  - /url: /us/shop/goto/buy_iphone/iphone_duo
+                  - text: Buy
+                - link "Learn more, iPhone Duo" [ref=e176]:
+                  - /url: /iphone-duo/
+                  - text: Learn more
+            - img "iPhone Duo, held by two hands in open landscape position, inside exterior, Star White color, iOS home screen display, photos on the left, apps on the right" [ref=e177]
+        - listitem [ref=e179]:
+          - generic [ref=e182]:
+            - link [aria-hidden] [ref=e183]:
+              - /url: /iphone-18-pro/
+            - generic:
+              - generic:
+                - heading "iPhone 18 Pro" [level=2]
+                - paragraph: Pro further.
+              - generic [ref=e184]:
+                - link "Buy, iPhone 18 Pro" [ref=e185]:
+                  - /url: /us/shop/goto/buy_iphone/iphone_18_pro
+                  - text: Buy
+                - link "Learn more, iPhone 18 Pro" [ref=e186]:
+                  - /url: /iphone-18-pro/
+                  - text: Learn more
+            - img "iPhone 18 Pro, partial side view, burgundy color, featuring a camera system with three lenses in the top left corner, flash and microphone, Apple logo in the middle, action and volume button featured slides over a giant text saying PRO" [ref=e187]
+    - generic [ref=e189]:
+      - generic [ref=e191]:
+        - heading "Explore the lineup." [level=2] [ref=e192]
+        - list [ref=e194]:
+          - listitem [ref=e195]:
+            - link "Compare all models" [ref=e196] [cursor=pointer]:
+              - /url: /iphone/compare/
+      - list "Explore the lineup." [ref=e201]:
+        - listitem [ref=e202]:
+          - heading "New iPhone Duo" [level=3] [ref=e203]:
+            - generic [ref=e204]: New
+            - generic [ref=e205]:
+              - generic [ref=e206]: iPhone Duo
+              - generic [aria-hidden] [ref=e207]: iPhone Duo
+          - link [ref=e208] [cursor=pointer]:
+            - /url: /iphone-duo/
+            - img "iPhone Duo, Star White color, angled to the left, inner display with display screen showing an image of a dessert, iPhone Duo, Star White color, angled to the left, closed, back exterior, 48MP Dual Fusion rear cameras in top corner, two lenses, microphone, flash" [ref=e210]
+          - list "Available finish" [ref=e212]:
+            - listitem [ref=e213]:
+              - generic [ref=e214]: Star White
+            - listitem [ref=e215]:
+              - generic [ref=e216]: Night Sky
+          - paragraph [ref=e217]: The largest display of any iPhone. Foldable. Posable. And durable.
+          - paragraph [ref=e218]:
+            - superscript [ref=e220]:
+              - link "Footnote 1" [ref=e221] [cursor=pointer]:
+                - /url: "#footnote-4"
+                - text: "1"
+            - superscript [ref=e223]:
+              - link "Footnote ◊◊ symbol" [ref=e224] [cursor=pointer]:
+                - /url: "#footnote-3"
+                - text: ◊◊
+          - generic [ref=e225]:
+            - link "Learn more, iPhone Duo" [ref=e226] [cursor=pointer]:
+              - /url: /iphone-duo/
+              - text: Learn more
+            - link "Buy, iPhone Duo" [ref=e227] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_iphone/iphone_duo
+              - text: Buy
+        - listitem [ref=e229]:
+          - heading "New iPhone 18 Pro" [level=3] [ref=e230]:
+            - generic [ref=e231]: New
+            - generic [ref=e232]:
+              - generic [ref=e233]: iPhone 18 Pro
+              - generic [aria-hidden] [ref=e234]: iPhone 18 Pro
+          - link [ref=e235] [cursor=pointer]:
+            - /url: /iphone-18-pro/
+            - img "iPhone 18 Pro, Burgundy color, side angle, partial front exterior, all-screen design display, action button, volume up/down buttons, iPhone 18 Pro, Burgundy color, side angle, complete back exterior, 48MP Pro Fusion camera system, Apple logo in center, side button, Camera Control button" [ref=e237]
+          - list "Available finish" [ref=e239]:
+            - listitem [ref=e240]:
+              - generic [ref=e241]: Burgundy
+            - listitem [ref=e242]:
+              - generic [ref=e243]: Glacier
+            - listitem [ref=e244]:
+              - generic [ref=e245]: Silver
+            - listitem [ref=e246]:
+              - generic [ref=e247]: Black
+          - paragraph [ref=e248]: The ultimate performance and camera of any iPhone, with exceptional battery life.
+          - paragraph [ref=e249]:
+            - superscript [ref=e251]:
+              - link "Footnote 1" [ref=e252] [cursor=pointer]:
+                - /url: "#footnote-4"
+                - text: "1"
+            - superscript [ref=e254]:
+              - link "Footnote ◊◊ symbol" [ref=e255] [cursor=pointer]:
+                - /url: "#footnote-3"
+                - text: ◊◊
+          - generic [ref=e256]:
+            - link "Learn more, iPhone 18 Pro" [ref=e257] [cursor=pointer]:
+              - /url: /iphone-18-pro/
+              - text: Learn more
+            - link "Buy, iPhone 18 Pro" [ref=e258] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_iphone/iphone_18_pro
+              - text: Buy
+        - listitem [ref=e260]:
+          - heading "iPhone Air" [level=3] [ref=e261]:
+            - generic [ref=e262]:
+              - generic [ref=e263]: iPhone Air
+              - generic [aria-hidden] [ref=e264]: iPhone Air
+          - link [ref=e265] [cursor=pointer]:
+            - /url: /iphone-air/
+            - img "iPhone Air in Sky Blue finish, partial-screen display and side angle shows - Action button, volume button and side button. Back exterior shows Fusion camera system in top left corner." [ref=e267]
+          - list "Available finish" [ref=e269]:
+            - listitem [ref=e270]:
+              - generic [ref=e271]: Sky Blue
+            - listitem [ref=e272]:
+              - generic [ref=e273]: Light Gold
+            - listitem [ref=e274]:
+              - generic [ref=e275]: Cloud White
+            - listitem [ref=e276]:
+              - generic [ref=e277]: Space Black
+          - paragraph [ref=e278]: Incredibly light and thin with pro performance.
+          - paragraph [ref=e279]:
+            - superscript [ref=e281]:
+              - link "Footnote 1" [ref=e282] [cursor=pointer]:
+                - /url: "#footnote-4"
+                - text: "1"
+            - superscript [ref=e284]:
+              - link "Footnote ◊◊ symbol" [ref=e285] [cursor=pointer]:
+                - /url: "#footnote-3"
+                - text: ◊◊
+          - generic [ref=e286]:
+            - link "Learn more, iPhone Air" [ref=e287] [cursor=pointer]:
+              - /url: /iphone-air/
+              - text: Learn more
+            - link "Buy, iPhone Air" [ref=e288] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_iphone/iphone_air
+              - text: Buy
+        - listitem [ref=e290]:
+          - heading "iPhone 17" [level=3] [ref=e291]:
+            - generic [ref=e292]:
+              - generic [ref=e293]: iPhone 17
+              - generic [aria-hidden] [ref=e294]: iPhone 17
+          - link [ref=e295] [cursor=pointer]:
+            - /url: /iphone-17/
+            - img "iPhone 17 in Lavender finish, partial-screen display and side angle shows - Action, volume and side button. Back exterior shows Dual Fusion camera system in top left corner." [ref=e297]
+          - list "Available finish" [ref=e299]:
+            - listitem [ref=e300]:
+              - generic [ref=e301]: Lavender
+            - listitem [ref=e302]:
+              - generic [ref=e303]: Sage
+            - listitem [ref=e304]:
+              - generic [ref=e305]: Mist Blue
+            - listitem [ref=e306]:
+              - generic [ref=e307]: White
+            - listitem [ref=e308]:
+              - generic [ref=e309]: Black
+          - paragraph [ref=e310]: Powerful, durable, and delightful.
+          - paragraph [ref=e311]:
+            - superscript [ref=e313]:
+              - link "Footnote 1" [ref=e314] [cursor=pointer]:
+                - /url: "#footnote-4"
+                - text: "1"
+            - superscript [ref=e316]:
+              - link "Footnote ◊◊ symbol" [ref=e317] [cursor=pointer]:
+                - /url: "#footnote-3"
+                - text: ◊◊
+          - generic [ref=e318]:
+            - link "Learn more, iPhone 17" [ref=e319] [cursor=pointer]:
+              - /url: /iphone-17/
+              - text: Learn more
+            - link "Buy, iPhone 17" [ref=e320] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_iphone/iphone_17
+              - text: Buy
+        - listitem [ref=e322]:
+          - heading "iPhone 17e" [level=3] [ref=e323]:
+            - generic [ref=e324]:
+              - generic [ref=e325]: iPhone 17e
+              - generic [aria-hidden] [ref=e326]: iPhone 17e
+          - link [ref=e327] [cursor=pointer]:
+            - /url: /iphone-17e/
+            - img "Front and back of iPhone 17e in soft pink, partial front screen, full back with Apple logo and single camera, side shows Action, volume and side buttons." [ref=e329]
+          - list "Available finish" [ref=e331]:
+            - listitem [ref=e332]:
+              - generic [ref=e333]: Soft Pink
+            - listitem [ref=e334]:
+              - generic [ref=e335]: White
+            - listitem [ref=e336]:
+              - generic [ref=e337]: Black
+          - paragraph [ref=e338]: Feature stacked. Value packed.
+          - paragraph [ref=e339]:
+            - superscript [ref=e341]:
+              - link "Footnote 1" [ref=e342] [cursor=pointer]:
+                - /url: "#footnote-4"
+                - text: "1"
+            - superscript [ref=e344]:
+              - link "Footnote ◊◊ symbol" [ref=e345] [cursor=pointer]:
+                - /url: "#footnote-3"
+                - text: ◊◊
+          - generic [ref=e346]:
+            - link "Learn more, iPhone 17e" [ref=e347] [cursor=pointer]:
+              - /url: /iphone-17e/
+              - text: Learn more
+            - link "Buy, iPhone 17e" [ref=e348] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_iphone/iphone_17e
+              - text: Buy
+        - listitem [ref=e350]:
+          - heading "iPhone 16" [level=3] [ref=e351]:
+            - generic [ref=e352]:
+              - generic [ref=e353]: iPhone 16
+              - generic [aria-hidden] [ref=e354]: iPhone 16
+          - link [ref=e355] [cursor=pointer]:
+            - /url: /iphone-16/specs/
+            - img "iPhone 16 in Ultramarine finish, partial-screen display and side angle shows - Action, volume and side button. Back exterior shows advanced dual-camera system in top left corner." [ref=e357]
+          - list "Available finish" [ref=e359]:
+            - listitem [ref=e360]:
+              - generic [ref=e361]: Ultramarine
+            - listitem [ref=e362]:
+              - generic [ref=e363]: Teal
+            - listitem [ref=e364]:
+              - generic [ref=e365]: Pink
+            - listitem [ref=e366]:
+              - generic [ref=e367]: White
+            - listitem [ref=e368]:
+              - generic [ref=e369]: Black
+          - paragraph [ref=e370]: Amazing performance. Durable design.
+          - paragraph [ref=e371]:
+            - superscript [ref=e373]:
+              - link "Footnote 1" [ref=e374] [cursor=pointer]:
+                - /url: "#footnote-4"
+                - text: "1"
+          - generic [ref=e375]:
+            - link "Learn more, iPhone 16" [ref=e376] [cursor=pointer]:
+              - /url: /iphone-16/specs/
+              - text: Learn more
+            - link "Buy iPhone 16" [ref=e377] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_iphone/iphone_16
+              - text: Buy
+    - generic [ref=e379]:
+      - generic [ref=e381]:
+        - heading "Why Apple is the best place to shop iPhone." [level=2] [ref=e382]: Why Apple is the bestplace to shop iPhone.
+        - list [ref=e384]:
+          - listitem [ref=e385]:
+            - link "Shop iPhone" [ref=e386] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_iphone
+      - list "Why Apple is the best place to shop iPhone." [ref=e391]:
+        - listitem [ref=e392]:
+          - generic [ref=e393]:
+            - generic:
+              - generic:
+                - heading "Apple Upgrade" [level=3]
+                - generic:
+                  - paragraph: Love it. Lease it. Upgrade it.
+                  - paragraph:
+                    - text: Lease a new iPhone with low monthly payments for 12 or 24 months and upgrade at the end of your term.
+                    - superscript:
+                      - link "Footnote § symbol" [ref=e394] [cursor=pointer]:
+                        - /url: "#footnote-upgrade-2026"
+                        - text: §
+              - figure:
+                - generic:
+                  - img "iPhone 17 Pro, Silver color, back exterior, 48MP Pro Fusion camera system, Apple logo in center, phone model overlaid on Apple Upgrade rosette in purple and red"
+            - link "Learn more, Apple Upgrade" [ref=e395] [cursor=pointer]:
+              - /url: /us/shop/goto/apple_upgrade
+        - listitem [ref=e400]:
+          - generic [ref=e401]:
+            - generic:
+              - generic:
+                - heading "Carrier Deals" [level=3]
+                - generic:
+                  - paragraph:
+                    - text: Apple. Your one‑stop shop for incredible carrier deals.
+                    - superscript:
+                      - link "Footnote 2" [ref=e402] [cursor=pointer]:
+                        - /url: "#footnote-5"
+                        - text: "2"
+                  - paragraph: Get an unbelievable deal on a new iPhone with AT&T, T‑Mobile, or Verizon.
+              - figure:
+                - generic:
+                  - img "AT&T, T-Mobile, Verizon"
+            - link "Learn more, carrier deals" [ref=e403] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_iphone/carrier_offers
+        - listitem [ref=e408]:
+          - generic [ref=e409]:
+            - generic:
+              - generic:
+                - heading "Apple Trade In" [level=3]
+                - generic:
+                  - paragraph: Save on a new iPhone with a trade‑in.
+                  - paragraph:
+                    - generic:
+                      - text: Get credit toward your next iPhone when you trade in an eligible device.
+                      - link "Footnote * symbol" [ref=e410] [cursor=pointer]:
+                        - /url: "#footnote-1"
+                        - text: "*"
+              - figure:
+                - generic:
+                  - img "Hands exchanging trade-in iPhone 17 with Silicon cover, for new iPhone 18 Pro in the box."
+            - button "Read more, Apple Trade In" [ref=e411] [cursor=pointer]
+        - listitem [ref=e416]:
+          - generic [ref=e417]:
+            - generic:
+              - generic:
+                - heading "Ways to Buy" [level=3]
+                - generic:
+                  - paragraph: Pay over time, interest‑free.
+                  - paragraph:
+                    - text: When you choose to check out at Apple with Apple Card Monthly Installments.
+                    - superscript:
+                      - link "Footnote 3" [ref=e418] [cursor=pointer]:
+                        - /url: "#footnote-6"
+                        - text: "3"
+              - figure:
+                - generic:
+                  - img "Front of Apple Card, titanium finish"
+            - button "Read more, Apple Card" [ref=e419] [cursor=pointer]
+        - listitem [ref=e424]:
+          - generic [ref=e425]:
+            - generic:
+              - generic:
+                - heading "Personal Setup" [level=3]
+                - generic:
+                  - paragraph: Meet your new iPhone with Personal Setup.
+                  - paragraph: Jump into online sessions with a Specialist to set up your iPhone and discover new features.
+              - figure:
+                - generic:
+                  - img "Apple devices and features, iCloud, iPhone with Face ID and charging cable, Camera, Messages."
+            - button "Read more, Personal Setup" [ref=e426] [cursor=pointer]
+        - listitem [ref=e431]:
+          - generic [ref=e432]:
+            - generic:
+              - generic:
+                - heading "Delivery and Pickup" [level=3]
+                - generic:
+                  - paragraph: Get flexible delivery and easy pickup.
+                  - paragraph: Choose two‑hour delivery from an Apple Store, free delivery, or easy pickup options.
+              - figure:
+                - generic:
+                  - img "Apple shopping bag in white color with Apple Logo near top"
+            - button "Read more, delivery and pickup" [ref=e433] [cursor=pointer]
+        - listitem [ref=e438]:
+          - generic [ref=e439]:
+            - generic:
+              - generic:
+                - heading "Guided Shopping" [level=3]
+                - generic:
+                  - paragraph: Shop live with a Specialist.
+                  - paragraph: Let us help you find what you need and answer all of your questions, one on one, at an Apple Store or online.
+              - figure:
+                - generic:
+                  - img "Apple Specialist smiling with an approachable demeanor"
+            - button "Read more, Guided Shopping" [ref=e440] [cursor=pointer]
+        - listitem [ref=e445]:
+          - generic [ref=e446]:
+            - generic:
+              - generic:
+                - heading "Apple Store App" [level=3]
+                - generic:
+                  - paragraph: Explore a shopping experience designed around you.
+                  - paragraph: Use the Apple Store app to get a more personal way to shop.
+              - figure:
+                - generic:
+                  - img "Apple Store App, shopping bag icon, blue"
+            - button "Read more, Apple Store App" [ref=e447] [cursor=pointer]
+    - generic [ref=e452]:
+      - generic [ref=e454]:
+        - heading "iPhone essentials." [level=2] [ref=e455]
+        - list [ref=e457]:
+          - listitem [ref=e458]:
+            - link "All iPhone accessories" [ref=e459] [cursor=pointer]:
+              - /url: /us/shop/goto/iphone/accessories
+      - list "iPhone essentials." [ref=e464]:
+        - listitem [ref=e465]:
+          - generic [ref=e467]:
+            - link [aria-hidden] [ref=e468] [cursor=pointer]:
+              - /url: /us/shop/goto/iphone/accessories
+            - generic:
+              - generic:
+                - generic:
+                  - heading "iPhone accessories" [level=3]
+                  - generic:
+                    - paragraph: Protect and personalize your iPhone with fresh accessories like a MagSafe case, iPhone Duo Folio with Kickstand, MagSafe Charger, and more.
+                  - link "Shop iPhone accessories" [ref=e469] [cursor=pointer]:
+                    - /url: /us/shop/goto/iphone/accessories
+              - generic:
+                - generic:
+                  - img "Side-by-side, new iPhone models showing accessories like the MagSafe charger, FineWoven Wallet with MagSafe, Folio with Kickstand"
+        - listitem [ref=e471]:
+          - generic [ref=e473]:
+            - link [aria-hidden] [ref=e474] [cursor=pointer]:
+              - /url: /us/shop/goto/buy_airtag/airtag
+            - generic:
+              - generic:
+                - generic:
+                  - heading "AirTag" [level=3]
+                  - generic:
+                    - paragraph:
+                      - text: Now with a 50 percent louder speaker and up to a 1.5x greater Precision Finding range,
+                      - superscript [ref=e475]:
+                        - link "Footnote 4" [ref=e476] [cursor=pointer]:
+                          - /url: "#footnote-7"
+                          - text: "4"
+                      - text: it’s easier than ever to keep track of what matters.
+                  - link "Buy, AirTag" [ref=e477] [cursor=pointer]:
+                    - /url: /us/shop/goto/buy_airtag/airtag
+                    - text: Buy
+              - generic:
+                - generic:
+                  - 'img "AirTag and AirTag FineWoven Key Ring: an array of colors including Glacier, Burgundy, and Green, key ring accessories display Apple logo on front or custom engravings on back"'
+    - generic [ref=e480]:
+      - heading "New (RED) collection." [level=2] [ref=e482]
+      - generic [ref=e485]:
+        - link [aria-hidden] [ref=e486] [cursor=pointer]:
+          - /url: /red/
+        - generic:
+          - generic:
+            - generic:
+              - heading "Make a purchase with purpose." [level=3]
+              - generic:
+                - paragraph:
+                  - text: Support (RED) and help the fight to end AIDS.
+                  - superscript [ref=e487]:
+                    - link "Footnote 5" [ref=e488] [cursor=pointer]:
+                      - /url: "#footnote-8"
+                      - text: "5"
+              - generic:
+                - link "Learn more, (RED) collection" [ref=e489] [cursor=pointer]:
+                  - /url: /red/
+                  - text: Learn more
+                - link "Shop, (RED) collection" [ref=e490] [cursor=pointer]:
+                  - /url: /us/shop/goto/accessories/red
+                  - text: Shop
+          - generic:
+            - generic:
+              - 'img "An array of Apple products: AirTag with AirTag FineWoven Key Ring (RED), with key ring in red color, AirPods Pro 3 with Wrist Strap (RED), charging case in white, with wrist strap in red color, and HomePod mini 2 (RED), in red color."'
+    - generic [ref=e493]:
+      - heading "Significant others." [level=2] [ref=e495]
+      - list [ref=e498]:
+        - listitem [ref=e499]:
+          - heading [level=3] [ref=e500]:
+            - button "iPhone and Mac" [ref=e501] [cursor=pointer]
+          - generic "iPhone and Mac" [ref=e503]:
+            - generic [ref=e504]:
+              - paragraph [ref=e506]: With iPhone Mirroring, you can view your iPhone screen on your Mac and control it without picking up your phone. Continuity features also let you answer calls or messages right from your Mac. You can even copy images, video, or text from your iPhone and paste it all into a different app on your Mac. And with iCloud, you can access your files from either device.
+              - generic:
+                - generic:
+                  - img "iPhone and MacBook models shown side by side showcasing mirror effect on MacBook, display shows generic wallpaper"
+        - listitem [ref=e507]:
+          - heading [level=3] [ref=e508]:
+            - button "iPhone and Apple Watch" [ref=e509] [cursor=pointer]
+          - generic "iPhone and Apple Watch" [ref=e511]:
+            - generic [ref=e512]:
+              - paragraph [ref=e514]:
+                - text: Misplaced your iPhone? The latest Apple Watch models can show you its approximate distance and direction.
+                - superscript [ref=e515]:
+                  - link "Footnote 6" [ref=e516] [cursor=pointer]:
+                    - /url: "#footnote-9"
+                    - text: "6"
+                - text: To set up a group photo on your iPhone, join the group and use Apple Watch as a viewfinder to snap the shot. And when you take a call on your Apple Watch, just tap your iPhone to continue the conversation there.
+              - generic:
+                - generic:
+                  - img "iPhone 18 Pro, front exterior, camera in use to capture two men with a blue sky in the background, next to Apple Watch Ultra 3 with Camera Remote app open"
+        - listitem [ref=e517]:
+          - heading [level=3] [ref=e518]:
+            - button "iPhone and AirPods" [ref=e519] [cursor=pointer]
+          - generic "iPhone and AirPods" [ref=e521]:
+            - generic [ref=e522]:
+              - paragraph [ref=e524]: Set up AirPods on iPhone with just a tap. You’ll love Adaptive Audio, which automatically tailors the noise control for you to provide the best listening experience across different environments and interactions throughout the day.
+              - generic:
+                - generic:
+                  - img "iPhone 18 Pro, front exterior, Apple Music homescreen displayed on screen, next to AirPods Pro 3 in open MagSafe Charging Case"
+    - generic [ref=e527]:
+      - heading "iPhone" [level=2] [ref=e529]
+      - navigation "iPhone"
+  - contentinfo "Apple Footer" [ref=e530]:
+    - generic [ref=e531]:
+      - heading "Apple Footer" [level=2] [ref=e532]
+      - region "Footnotes" [ref=e533]:
+        - list [ref=e534]:
+          - listitem [ref=e535]: "§ Apple Upgrade is a device leasing program available in the U.S. (excluding U.S. territories). Leases are provided by Klarna; subject to eligibility and credit approval, including final approval at checkout. To be eligible, you must be a U.S. resident, at least 18 years old (or the legal age in your state), have an accepted credit or debit card, and have an Apple ID. Additional eligibility criteria apply. Device must be in good condition upon return; damage fees may apply. For iPhone only: In order to lease an iPhone, you must select an eligible carrier (but you cannot use a prepaid carrier plan). Upgrades require entering into a new lease and are subject to eligibility and credit approval. Apple Upgrade is not available on refurbished devices or online at the following special stores: Apple Employee Purchase Plan; participating corporate Employee Purchase Programs; Apple at Work for small businesses or enterprises; Government, Education, or Veterans and Military Purchase Programs."
+        - list [ref=e536]:
+          - listitem [ref=e537]: "* Trade‑in values will vary based on the condition, year, and configuration of your eligible trade‑in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit or for an Apple Gift Card. Trade‑in value may be applied toward qualifying new device purchase, or added to an Apple Gift Card. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. In‑store trade‑in requires presentation of a valid photo ID (local law may require saving this information). Offer may not be available in all stores, and may vary between in‑store and online trade‑in. Some stores may have additional requirements. Apple or its trade‑in partners reserve the right to refuse, cancel, or limit quantity of any trade‑in transaction for any reason. More details are available from Apple′s trade‑in partner for trade‑in and recycling of eligible devices. Restrictions and limitations may apply."
+        - list [ref=e538]:
+          - listitem [ref=e539]:
+            - text: ◊ Through December 4th, 2026, Apple will donate $5 for every purchase made with Apple Pay at an Apple Store, in the Apple Store app, or on
+            - link "apple.com" [ref=e540] [cursor=pointer]:
+              - /url: /
+            - text: . Donations are limited to a maximum of three million dollars ($3,000,000). The donation goes to the Fund for the Global Fund to fight AIDS and help fund critical health programs.
+          - listitem [ref=e541]: "◊◊ Apple Upgrade Lease: This offer is for a consumer lease, not a purchase or loan. Lease provided by Klarna Inc. for 12-, 24-, or 36-month terms. 12- and 36-month terms not available for all device models. Your first monthly payment is due approximately 30 days after device is shipped or available for pickup. Lease approval is subject to eligibility and is based on creditworthiness. Monthly payments are based on the selected device and lease term. For example:For an iPhone 18 Pro 256GB with a purchase price of $1,199 (excluding taxes and any trade-in credit), the typical monthly payment is $34.99 (excluding taxes and any trade-in credit) for a 24-month lease term and $49.99 (excluding taxes and any trade-in credit) for a 12-month lease term.For an Apple Watch Series 12 42mm with a purchase price of $399 (excluding taxes and any trade-in credit), the typical monthly payment is $11.99 (excluding taxes and any trade-in credit) for a 24-month lease term and $21.99 (excluding taxes and any trade-in credit) for a 12-month lease term.For an 11-inch iPad Pro 256GB with a purchase price of $1,199 (excluding taxes and any trade-in credit), the typical monthly payment is $24.99 (excluding taxes and any trade-in credit) for a 36-month lease term and $31.99 (excluding taxes and any trade-in credit) for a 24-month lease term.For a 14-inch MacBook Pro 16GB with a purchase price of $1,999 (excluding taxes and any trade-in credit), the typical monthly payment is $38.99 (excluding taxes and any trade-in credit) for a 36-month lease term and $53.99 (excluding taxes and any trade-in credit) for a 24-month lease term.No security deposit required. Upgrades are not guaranteed and are subject to eligibility and approval.Trade-in: If the advertised monthly price includes trade-in value, the trade-in value used to calculate the monthly price shown assumes your device is in good condition. Monthly price may change based on actual device condition. Final trade-in values will vary based on the condition, year, and configuration of your eligible trade-in device. Not all devices are eligible for trade-in credit. Trade-in credits will be applied by Klarna to reduce monthly lease payment during the initial lease term.For iPhone only: In order to lease an iPhone, you must select an eligible carrier (but you cannot use a prepaid carrier plan). A leased iPhone is always unlocked, so you can switch carriers at any time, subject to your carrier’s terms.Terminating your Apple Upgrade Lease: Closing your lease and returning your device terminates your lease. You may incur a substantial charge up to the amount of your remaining lease payments if you terminate your lease before the end of your initial lease term. You may have the option to upgrade to a new device by entering into a new lease agreement and returning your prior device. If you upgrade, your new monthly payments may be greater than your prior monthly payments. If you do not upgrade, terminate your lease, or purchase your device by the end of the initial lease term, the lease will convert to a month-to-month lease for up to six months. Your monthly payments may increase during the month-to-month period. If you take no action at the end of your extension period, you will be charged for the amount due to exercise the purchase option under your lease. You will not own your device at the end of your lease unless you pay the amount due to exercise the purchase option. Insurance is not included in your lease, and you may incur damage fees if the device is lost, stolen, or not returned in the condition required by the lease.Apple Upgrade Lease Eligibility: Leases are only available to U.S. residents (excluding residents of U.S. territories). Leased devices are only available for shipping to U.S. addresses (excluding U.S. territories) or pick up at Apple Retail stores in the U.S. (excluding U.S. territories). To be eligible for a lease, you must be at least 18 years old (or the legal age in your state of residence), have a valid social security number or individual taxpayer identification number (ITIN), have an accepted credit or debit card, have an Apple Account in good standing, have a Klarna Account, and be able to receive security verification codes via text message. Leases are not available on refurbished devices or online at the following special stores: Apple Employee Purchase Plan; participating corporate Employee Purchase Programs; Apple at Work for small businesses or enterprises; Government, Education, or Veterans and Military Purchase Programs."
+        - list [ref=e542]:
+          - listitem [ref=e543]:
+            - text: Pricing for iPhone 17 and iPhone 16 includes a $30 connectivity discount that requires carrier activation with AT&T, T‑Mobile, or Verizon.
+            - generic [ref=e544]:
+              - text: "Financing available to qualified customers, subject to credit approval and credit limit, and requires you to select Apple Card Monthly Installments (ACMI) as your payment type at checkout at Apple. In order to buy an iPhone with ACMI, you must select one of the following carriers (but you cannot use a prepaid carrier plan): AT&T, T‑Mobile, or Verizon. An iPhone purchased with ACMI is always unlocked, so you can switch carriers at any time, subject to your carrier′s terms. Taxes and shipping on items purchased using ACMI are subject to your card′s variable APR, not the ACMI 0% APR. ACMI is not available for purchases made at special storefronts or when using such special discounts in-store at Apple, except ACMI is available at the Education storefront and with the Education discount. The last month′s payment for each product will be the product′s purchase price, less all other payments at the monthly payment amount. ACMI is subject to change at any time for any reason, including but not limited to installment term lengths and eligible products. See the"
+              - link "Apple Card Customer Agreement" [ref=e545] [cursor=pointer]:
+                - /url: https://www.goldmansachs.com/terms-and-conditions/Apple-Card-Customer-Agreement.pdf
+              - text: for more information about ACMI.
+          - listitem [ref=e546]:
+            - paragraph [ref=e547]: "AT&T iPhone 18 Pro, iPhone 18 Pro Max, and iPhone 17 Special Deal: Monthly price (if shown) reflects net monthly payment, after application of AT&T trade‑in credit applied over 36 months with purchase of an iPhone 18 Pro, iPhone 18 Pro Max, and iPhone 17 and trade‑in of eligible smartphone. Receive credit with purchase of an iPhone 18 Pro or iPhone 18 Pro Max activated on any eligible AT&T unlimited plan except Extra 2.0 Unlimited Extra, Unlimited Extra EL, Unlimited Starter, Unlimited Starter SL, Unlimited Starter(SM), or AT&T Value 2.0 plans of either $1200, $930 or $350 (based upon the model of your trade‑in smartphone). Receive credit with purchase of an iPhone 18 Pro or iPhone 18 Pro Max activated on an Extra 2.0 Unlimited Extra, Unlimited Extra EL, AT&T Unlimited Starter, AT&T Unlimited Starter SL, or AT&T Unlimited Starter(SM) plan of either $930 or $350 (based upon the model of your trade‑in smartphone). Receive credit with purchase of an iPhone 18 Pro or iPhone 18 Pro Max activated on an AT&T Value 2.0 plan of either $500 or $350 (based upon the model of your trade‑in smartphone). Receive credit with purchase of an iPhone 17 activated on any eligible AT&T unlimited plan except Extra 2.0 Unlimited Extra, Unlimited Extra EL, AT&T Unlimited Starter, AT&T Unlimited Starter SL, or AT&T Unlimited Starter(SM), or AT&T Value 2.0 plans of either $900 or $350 (based upon the model of your trade‑in smartphone). Receive credit with purchase of an iPhone 17 activated on an Extra 2.0 Unlimited Extra, Unlimited Extra EL, AT&T Unlimited Starter, AT&T Unlimited Starter SL, or AT&T Unlimited Starter(SM) plan of either $900 or $350 (based upon the model of your trade‑in smartphone). Receive credit with purchase of an iPhone 17 activated on AT&T Value 2.0 plans of either $500 or $350 (based upon the model of your trade‑in smartphone). Max bill credits will not exceed the cost of the device. Requires upgrade of an existing line or activation of a new line and purchase of a new iPhone 18 Pro, iPhone 18 Pro Max, or iPhone 17 on qualifying 36 month 0% APR installment plan, subject to carrier credit qualification. Customers purchasing this offer through Apple cannot add the Next Up Anytime option. $0 down for well qualified customers only, or down payment may be required and depends on a variety of factors. Tax on full retail price due at sale. Requires activation on eligible AT&T unlimited plan. AT&T may temporarily slow data speeds if the network is busy. If you cancel eligible wireless service, credits will stop and you will owe the remaining device balance. Activation/Upgrade Fee: $35. Trade in device may not be on existing installment plan. Bill credits are applied as a monthly credit over the 36‑month installment plan. Credits start within 3 bills. Will receive catchup credits once credits start. Wireless line must be on an installment agreement, active, and in good standing for 30 days to qualify. Installment agreement starts when device is shipped. To get all credits, device must remain on agreement for entire term and you must keep eligible service on device for entire installment term. Limited time offer; subject to change. Limits: one trade‑in per qualifying purchase and one credit per line. May not be combinable with other offers, discounts, or credits. Purchase, financing, other limits, and restrictions apply. Price for iPhone 17 includes $30 AT&T connectivity discount. Activation required."
+            - paragraph [ref=e548]: "AT&T iPhone Air Special Deal: Monthly price (if shown) reflects net monthly payment, after application of AT&T bill credit applied over 36 months. Requires upgrade of an existing line or activation of a new line. Customers upgrading and buying an (i) iPhone Air 256 GB will get $883.36 in bill credits, (ii) an iPhone Air 512 GB and get $867.36 in bill credits (iii) an iPhone Air 1 TB and get $1051.36 in bill credits. Customers activating a new line and buying an (i) iPhone Air 256 GB will get $1063.36 in bill credits, (ii) an iPhone Air 512 GB and get $1047.36 in bill credits (iii) an iPhone Air 1 TB and get $1231.36 in bill credits. If you are trading in a device with this deal, credits will be comprised of (i) Apple instant trade‑in credit at checkout and (ii) AT&T monthly bill credits applied over 36 months. Requires upgrade of an existing line (or activation of a new line) and purchase on qualifying 36‑month 0% APR installment plan, subject to carrier credit qualification. $0 down for well‑qualified customers only, or down payment may be required and depends on a variety of factors. Tax on full retail price due at sale. Requires activation on eligible AT&T unlimited plan. AT&T may temporarily slow data speeds if the network is busy. If you cancel eligible wireless service, credits will stop and you will owe the remaining device balance. Activation/Upgrade Fee: $35. Bill credits are applied as a monthly credit over the 36‑month installment plan. Credits start within 3 bills. Will receive catch‑up credits once credits start. Wireless line must be on an installment agreement, active, and in good standing for 30 days to qualify. Installment agreement starts when device is shipped. To get all credits, device must remain on agreement for entire term and you must keep eligible service on device for entire installment term. Limited‑time offer; subject to change. Limits: one credit per line. May not be combinable with other offers, discounts, or credits. Purchase, financing, other limits, and restrictions apply. Activation required."
+            - paragraph [ref=e549]: "AT&T iPhone 17e Special Deal: Monthly price (if shown) reflects net monthly payment, after application of AT&T bill credit applied over 36 months. Requires upgrade of an existing line or activation of a new line. Customers upgrading and buying an (i) iPhone 17e 256 GB will get $411.36 in bill credits or (ii) an iPhone 17e 512 GB and get $395.36 in bill credits. Customers activating a new line and buying an (i) iPhone 17e 256 GB will get $483.36 in bill credits or (ii) an iPhone 17e 512 GB and get $467.36 in bill credits. If you are trading in a device with this deal, credits will be comprised of (i) Apple instant trade‑in credit at checkout and (ii) AT&T monthly bill credits applied over 36 months. Requires purchase on qualifying 36‑month 0% APR installment plan, subject to carrier credit qualification. $0 down for well‑qualified customers only, or down payment may be required and depends on a variety of factors. Tax on full retail price due at sale. Requires activation on eligible AT&T unlimited plan. AT&T may temporarily slow data speeds if the network is busy. If you cancel eligible wireless service, credits will stop and you will owe the remaining device balance. Activation/Upgrade Fee: $35. Bill credits are applied as a monthly credit over the 36‑month installment plan. Credits start within 3 bills. Will receive catch‑up credits once credits start. Wireless line must be on an installment agreement, active, and in good standing for 30 days to qualify. Installment agreement starts when device is shipped. To get all credits, device must remain on agreement for entire term and you must keep eligible service on device for entire installment term. Limited‑time offer; subject to change. Limits: one credit per line. May not be combinable with other offers, discounts, or credits. Purchase, financing, other limits, and restrictions apply. Activation required."
+            - paragraph [ref=e550]: "AT&T iPhone Duo Special Deal: Monthly price (if shown) reflects net monthly payment, after application of AT&T trade‑in credit applied over 36 months with purchase of an iPhone Duo and trade‑in of eligible smartphone. Receive credit with purchase of an iPhone Duo activated on any eligible AT&T unlimited plan except Extra 2.0 Unlimited Extra, Unlimited Extra EL, Unlimited Starter, Unlimited Starter SL, Unlimited Starter(SM), or AT&T Value 2.0 plans of either $1200, $930 or $350 (based upon the model of your trade‑in smartphone). Receive credit with purchase of an iPhone Duo activated on an Extra 2.0 Unlimited Extra, Unlimited Extra EL, AT&T Unlimited Starter, AT&T Unlimited Starter SL, or AT&T Unlimited Starter(SM) plan of either $930 or $350 (based upon the model of your trade‑in smartphone). Receive credit with purchase of an iPhone Duo activated on an AT&T Value 2.0 plan of either $500 or $350 (based upon the model of your trade‑in smartphone). Max bill credits will not exceed the cost of the device. Requires upgrade of an existing line or activation of a new line and purchase of a new iPhone Duo on qualifying 36 month 0% APR installment plan, subject to carrier credit qualification. Customers purchasing this offer through Apple cannot add the Next Up Anytime option. $0 down for well qualified customers only, or down payment may be required and depends on a variety of factors. Tax on full retail price due at sale. Requires activation on eligible AT&T unlimited plan. AT&T may temporarily slow data speeds if the network is busy. If you cancel eligible wireless service, credits will stop and you will owe the remaining device balance. Activation/Upgrade Fee: $35. Trade in device may not be on existing installment plan. Bill credits are applied as a monthly credit over the 36‑month installment plan. Credits start within 3 bills. Will receive catchup credits once credits start. Wireless line must be on an installment agreement, active, and in good standing for 30 days to qualify. Installment agreement starts when device is shipped. To get all credits, device must remain on agreement for entire term and you must keep eligible service on device for entire installment term. Limited time offer; subject to change. Limits: one trade‑in per qualifying purchase and one credit per line. May not be combinable with other offers, discounts, or credits. Purchase, financing, other limits, and restrictions apply. Activation required."
+            - paragraph [ref=e551]: "T‑Mobile iPhone 18 Pro and iPhone Air Special Deal: Monthly price (if shown) reflects net monthly payment, after application of T‑Mobile trade‑in credit applied over 36 months with purchase of an iPhone 18 Pro, iPhone 18 Pro Max, or iPhone Air and trade‑in of eligible smartphone. Any Condition trade‑in accepted for Experience Beyond 2.0, Experience Beyond or Go5G Next plans (all customer types). Max bill credits will not exceed the cost of the device. Credit comprised of (i) Apple instant trade‑in credit at checkout and (ii) T‑Mobile monthly bill credits applied over the loan term (24 or 36 months). Allow 2 bill cycles from valid submission and validation of trade‑in. Tax on pre‑credit price due at sale. Limited‑time; subject to change. Qualifying credit, data plan, and trade‑in (e.g., iPhone 16 Pro Max) in good condition required. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). $35 device connection charge due on next bill. May not be combinable with some offers, discounts, or promotions. Activation required. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e552]:
+              - emphasis [ref=e553]: "Existing customers:"
+              - text: Receive credit with purchase of an iPhone 18 Pro, iPhone 18 Pro Max, or iPhone Air (based upon the model and condition of your trade‑in smartphone) of $1200, $900 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $1000, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $900, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $300 or $150 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (including 55+, Military, & First Responder Savings plans) ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e554]: Must be an existing T‑Mobile customer.
+            - paragraph [ref=e555]:
+              - emphasis [ref=e556]: "Add‑a‑Line customers:"
+              - text: Receive credit with purchase of an iPhone 18 Pro, iPhone 18 Pro Max, or iPhone Air (based upon the model and condition of your trade‑in smartphone) of $1200, $900 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $1000, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $900, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $800, $600 or $400 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (excluding all 55+, Military, & First Responder Savings plans) ($60+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $600, $400 or $300 for customers on a Go5G, Magenta, Magenta MAX, Essentials 2.0, or Essentials (with 55+, Military, & First Responder Savings) plan ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e557]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e558]:
+              - emphasis [ref=e559]: "New customers:"
+              - text: Receive credit with purchase of an iPhone 18 Pro, iPhone 18 Pro Max, or iPhone Air (based upon the model and condition of your trade‑in smartphone) of $1200, $900 or $500 for customers on an Experience Beyond 2.0 plan (excluding all 55+, Military, First Responder plans) ($100+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; $900, $700 or $400 for customers on an Experience More 2.0 plan (excluding all 55+, Military, First Responder plans) ($85+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; or $800, $600 or $400 for customers on an Essentials 2.0 plan (excluding all 55+, Military, First Responder plans) ($60+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e560]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e561]: "T‑Mobile iPhone 18 Pro and iPhone Air No Trade‑in Required Deal: T‑Mobile port‑in bill credit applied over 36 months with purchase of an iPhone 18 Pro Max, iPhone 18 Pro, or iPhone Air. Max bill credits will not exceed the cost of the device. Line with promo must be active and in good standing to receive credits; allow 2 bill cycles. Tax on pre‑credit price due at sale. Limited‑time; subject to change. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). Qualifying credit, service, and port‑in (AT&T, Verizon, or another eligible carrier, see complete list at T‑Mobile.com/port) required. $35 device connection charge due on next bill. Max 4 promotions on any iPhone per account. May not be combinable with some offers, discounts, or promotions. Activation required. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e562]:
+              - emphasis [ref=e563]: "Add‑a‑line Customers:"
+              - text: Buy an iPhone 18 Pro, iPhone 18 Pro Max, or iPhone Air and get up to $1200 in bill credits applied over the loan term (24 or 36 months) for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $1000 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $900 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $700 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable). No trade‑in required.
+              - emphasis [ref=e564]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e565]:
+              - emphasis [ref=e566]: "New Customers:"
+              - text: Buy an iPhone 18 Pro, iPhone 18 Pro Max, or iPhone Air and get up to $1200 in bill credits applied over the loan term (24 or 36 months) for customers on an Experience Beyond 2.0 plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $900 for customers on an Experience More 2.0 plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable). No trade‑in required.
+              - emphasis [ref=e567]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e568]: "T‑Mobile iPhone 17 Special Deal: Monthly price (if shown) reflects net monthly payment, after application of T‑Mobile trade‑in credit applied over 36 months with purchase of an iPhone 17 and trade‑in of eligible smartphone. Any Condition trade‑in accepted for Experience Beyond 2.0, Experience Beyond or Go5G Next plans (all customer types). Max bill credits will not exceed the cost of the device. Credit comprised of (i) Apple instant trade‑in credit at checkout and (ii) T‑Mobile monthly bill credits applied over the loan term (24 or 36 months). Allow 2 bill cycles from valid submission and validation of trade‑in. Tax on pre‑credit price due at sale. Limited‑time; subject to change. Qualifying credit, data plan, and trade‑in (e.g., iPhone 16 Pro Max) in good condition required. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). $35 device connection charge due on next bill. May not be combinable with some offers, discounts, or promotions. Activation required. Price for iPhone 17 includes $30 T‑Mobile connectivity discount. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e569]:
+              - emphasis [ref=e570]: "Existing customers:"
+              - text: Receive credit with purchase of an iPhone 17 (based upon the model and condition of your trade‑in smartphone) of $1200, $900 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $1000, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $900, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $300 or $150 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (including 55+, Military, & First Responder Savings plans) ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e571]: Must be an existing T‑Mobile customer.
+            - paragraph [ref=e572]:
+              - emphasis [ref=e573]: "Add‑a‑Line customers:"
+              - text: Receive credit with purchase of an iPhone 17 (based upon the model and condition of your trade‑in smartphone) of $1200, $900 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $1000, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $900, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $800, $600 or $400 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (excluding all 55+, Military, & First Responder Savings plans) ($60+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $600, $400 or $300 for customers on a Go5G, Magenta, Magenta MAX, Essentials 2.0, or Essentials (with 55+, Military, & First Responder Savings) plan ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e574]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e575]:
+              - emphasis [ref=e576]: "New customers:"
+              - text: Receive credit with purchase of an iPhone 17 (based upon the model and condition of your trade‑in smartphone) of $1200, $900 or $500 for customers on an Experience Beyond 2.0 plan (excluding all 55+, Military, First Responder plans) ($100+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; $900, $700 or $400 for customers on an Experience More 2.0 plan (excluding all 55+, Military, First Responder plans) ($85+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; or $800, $600 or $400 for customers on an Essentials 2.0 plan (excluding all 55+, Military, First Responder plans) ($60+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e577]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e578]: "T‑Mobile iPhone 17 No Trade‑in Required Deal: T‑Mobile port‑in bill credit applied over 36 months with purchase of an iPhone 17. Max bill credits will not exceed the cost of the device. Line with promo must be active and in good standing to receive credits; allow 2 bill cycles. Tax on pre‑credit price due at sale. Limited‑time; subject to change. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). Qualifying credit, service, and port‑in (AT&T, Verizon, or another eligible carrier, see complete list at T‑Mobile.com/port) required. $35 device connection charge due on next bill. Max 4 promotions on any iPhone per account. May not be combinable with some offers, discounts, or promotions. Activation required. Price for iPhone 17 includes $30 T‑Mobile connectivity discount. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e579]:
+              - emphasis [ref=e580]: "Add‑a‑line Customers:"
+              - text: Buy an iPhone 17 and get up to $1200 in bill credits applied over the loan term (24 or 36 months) for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $1000 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $900 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $700 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable). No trade‑in required.
+              - emphasis [ref=e581]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e582]:
+              - emphasis [ref=e583]: "New Customers:"
+              - text: Buy an iPhone 17 and get up to $1200 in bill credits applied over the loan term (24 or 36 months) for customers on an Experience Beyond 2.0 plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $900 for customers on an Experience More 2.0 plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable). No trade‑in required.
+              - emphasis [ref=e584]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e585]: "T‑Mobile iPhone 17e Special Deal: Monthly price (if shown) reflects net monthly payment, after application of T‑Mobile trade‑in credit applied over 36 months with purchase of an iPhone 17e and trade‑in of eligible smartphone. Any Condition trade‑in accepted for Experience Beyond 2.0, Experience Beyond or Go5G Next plans (all customer types). Max bill credits will not exceed the cost of the device. Credit comprised of (i) Apple instant trade‑in credit at checkout and (ii) T‑Mobile monthly bill credits applied over the loan term (24 or 36 months). Allow 2 bill cycles from valid submission and validation of trade‑in. Tax on pre‑credit price due at sale. Limited‑time; subject to change. Qualifying credit, data plan, and trade‑in (e.g., iPhone 16 Pro Max) in good condition required. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). $35 device connection charge due on next bill. May not be combinable with some offers, discounts, or promotions. Activation required. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e586]:
+              - emphasis [ref=e587]: "Existing customers:"
+              - text: Receive credit with purchase of an iPhone 17e (based upon the model and condition of your trade‑in smartphone) of $899 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $899, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $899, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $300 or $150 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (including 55+, Military, & First Responder Savings plans) ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e588]: Must be an existing T‑Mobile customer.
+            - paragraph [ref=e589]:
+              - emphasis [ref=e590]: "Add‑a‑Line customers:"
+              - text: Receive credit with purchase of an iPhone 17e (based upon the model and condition of your trade‑in smartphone) of $899 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $899, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $899, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $800, $600 or $400 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (excluding all 55+, Military, & First Responder Savings plans) ($60+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $600, $400 or $300 for customers on a Go5G, Magenta, Magenta MAX, Essentials 2.0, or Essentials (with 55+, Military, & First Responder Savings) plan ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e591]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e592]:
+              - emphasis [ref=e593]: "New customers:"
+              - text: Receive credit with purchase of an iPhone 17e (based upon the model and condition of your trade‑in smartphone) of $899 or $500 for customers on an Experience Beyond 2.0 plan (excluding all 55+, Military, First Responder plans) ($100+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; $899, $700 or $400 for customers on an Experience More 2.0 plan (excluding all 55+, Military, First Responder plans) ($85+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; or $800, $600 or $400 for customers on an Essentials 2.0 plan (excluding all 55+, Military, First Responder plans) ($60+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e594]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e595]: "T‑Mobile iPhone 17e No Trade‑in Required Deal: T‑Mobile port‑in bill credit applied over 36 months with purchase of an iPhone 17e. Max bill credits will not exceed the cost of the device. Line with promo must be active and in good standing to receive credits; allow 2 bill cycles. Tax on pre‑credit price due at sale. Limited‑time; subject to change. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). $35 device connection charge due on next bill. Qualifying credit, service, new voice line, and port‑in (excludes Google Voice, Tracfone, Simple Mobile, Safe Link, TelCel, Total Wireless, Net 10, Straight Talk, Walmart Family Mobile, Walmart‑Safelink, TruConnect (T‑Mobile), Working Assets (aka Credo Mobile), T‑Mobile prepaid, Metro, Assurance Wireless for Metro, Cammio, LLC, TextNow, Phone.com, Republic Wireless, Ring Central, Ooma Home Phone Support, Vonage:197D‑NSR/4, Bandwidth.com, Neutral Tandem, or TCI Telephony Svcs) required. Max 4 promotions on any iPhone per account. May not be combinable with some offers, discounts, or promotions. Activation required. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e596]:
+              - emphasis [ref=e597]: "Add‑a‑line Customers:"
+              - text: Buy an iPhone 17e and get up to $700 in bill credits applied over the loan term (24 or 36 months) for customers on an Experience Beyond 2.0, Experience Beyond, Experience More 2.0, Experience More, Essentials, Go5G Next, Go5G Plus, Go5G, Magenta, or Magenta MAX plan (including 55+, Military, & First Responder Savings plans) ($60+/mo. plan after AutoPay discount and plus taxes & fees if applicable). No trade‑in required.
+              - emphasis [ref=e598]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e599]:
+              - emphasis [ref=e600]: "New Customers:"
+              - text: Buy an iPhone 17e and get up to $700 in bill credits applied over the loan term (24 or 36 months) for customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (excluding all 55+, Military, & First Responder Savings plans) ($60+/mo. plan after AutoPay discount if applicable; plus taxes & fees). No trade‑in required.
+              - emphasis [ref=e601]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e602]: "T‑Mobile iPhone 16 Special Deal: Monthly price (if shown) reflects net monthly payment, after application of T‑Mobile trade‑in credit applied over 36 months with purchase of an iPhone 16 and trade‑in of eligible smartphone. Any Condition trade‑in accepted for Experience Beyond 2.0, Experience Beyond or Go5G Next plans (all customer types). Max bill credits will not exceed the cost of the device. Credit comprised of (i) Apple instant trade‑in credit at checkout and (ii) T‑Mobile monthly bill credits applied over the loan term (24 or 36 months). Allow 2 bill cycles from valid submission and validation of trade‑in. Tax on pre‑credit price due at sale. Limited‑time; subject to change. Qualifying credit, data plan, and trade‑in (e.g., iPhone 16 Pro Max) in good condition required. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). $35 device connection charge due on next bill. May not be combinable with some offers, discounts, or promotions. Activation required. Price for iPhone 16 includes $30 T‑Mobile connectivity discount. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e603]:
+              - emphasis [ref=e604]: "Existing customers:"
+              - text: Receive credit with purchase of an iPhone 16 (based upon the model and condition of your trade‑in smartphone) of $799 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $799, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $799, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $300 or $150 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (including 55+, Military, & First Responder Savings plans) ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e605]: Must be an existing T‑Mobile customer.
+            - paragraph [ref=e606]:
+              - emphasis [ref=e607]: "Add‑a‑Line customers:"
+              - text: Receive credit with purchase of an iPhone 16 (based upon the model and condition of your trade‑in smartphone) of $799 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $799, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $799, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $800, $600 or $400 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (excluding all 55+, Military, & First Responder Savings plans) ($60+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $600, $400 or $300 for customers on a Go5G, Magenta, Magenta MAX, Essentials 2.0, or Essentials (with 55+, Military, & First Responder Savings) plan ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e608]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e609]:
+              - emphasis [ref=e610]: "New customers:"
+              - text: Receive credit with purchase of an iPhone 16 (based upon the model and condition of your trade‑in smartphone) of $799 or $500 for customers on an Experience Beyond 2.0, (excluding all 55+, Military, First Responder plans) ($100+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; $799, $700 or $400 for customers on an Experience More 2.0 (excluding all 55+, Military, First Responder plans) ($85+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; or $800, $600 or $400 for customers on an Essentials 2.0 (excluding all 55+, Military, First Responder plans) ($60+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e611]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e612]: "T‑Mobile iPhone 16 No Trade‑in Required Deal: T‑Mobile bill credit applied over 36 months with purchase of an iPhone 16. Max bill credits will not exceed the cost of the device. Line with promo must be active and in good standing to receive credits; allow 2 bill cycles. Tax on pre‑credit price due at sale. Limited‑time; subject to change. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). Qualifying credit, service, and port‑in required (AT&T, Verizon, Claro, UScellular, Xfinity, Spectrum, and Liberty PR only). $35 device connection charge due on next bill. May not be combinable with some offers, discounts, or promotions. Activation required. Price for iPhone 16 includes $30 T‑Mobile connectivity discount. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e613]:
+              - emphasis [ref=e614]: "Add‑a‑line Customers:"
+              - text: Buy an iPhone 16 activated on select plans and get bill credits applied over the loan term (24 or 36 months). Customers porting from AT&T, Verizon, or another eligible carrier (see complete list at T‑Mobile.com/port) and on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) get up to $700 in credits. Customers without a qualifying port‑in and on an Experience Beyond 2.0, Experience Beyond, Go5G Next, Experience More 2.0, Experience More, Go5G Plus, Essentials, Go5G, Magenta, or Magenta MAX plan (including 55+, Military, & First Responder Savings plans) ($45+/mo. plan after AutoPay discount; plus taxes & fees) get up to $315 in credits; max 12 discounted devices per account. No trade‑in required.
+              - emphasis [ref=e615]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e616]:
+              - emphasis [ref=e617]: "New Customers:"
+              - text: Buy an iPhone 16 activated on select plans and get bill credits applied over the loan term (24 or 36 months). Customers porting from AT&T, Verizon, or another eligible carrier (see complete list at T‑Mobile.com/port) and on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) get up to $700 in credits. Customers without a qualifying port‑in on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (excluding all 55+, Military, & First Responder Savings plans) ($60+/mo. plan after AutoPay discount; plus taxes & fees) get up to $315 in credits; max 12 discounted devices per account. No trade‑in required.
+              - emphasis [ref=e618]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e619]: "T‑Mobile iPhone Duo Special Deal: Monthly price (if shown) reflects net monthly payment, after application of T‑Mobile trade‑in credit applied over 36 months with purchase of an iPhone Duo and trade‑in of eligible smartphone. Any Condition trade‑in accepted for Experience Beyond 2.0, Experience Beyond or Go5G Next plans (all customer types). Max bill credits will not exceed the cost of the device. Credit comprised of (i) Apple instant trade‑in credit at checkout and (ii) T‑Mobile monthly bill credits applied over the loan term (24 or 36 months). Allow 2 bill cycles from valid submission and validation of trade‑in. Tax on pre‑credit price due at sale. Limited‑time; subject to change. Qualifying credit, data plan, and trade‑in (e.g., iPhone 16 Pro Max) in good condition required. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). $35 device connection charge due on next bill. May not be combinable with some offers, discounts, or promotions. Activation required. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e620]:
+              - emphasis [ref=e621]: "Existing customers:"
+              - text: Receive credit with purchase of an iPhone Duo (based upon the model and condition of your trade‑in smartphone) of $1200, $900 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $1000, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $900, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $300 or $150 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (including 55+, Military, & First Responder Savings plans) ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e622]: Must be an existing T‑Mobile customer.
+            - paragraph [ref=e623]:
+              - emphasis [ref=e624]: "Add‑a‑Line customers:"
+              - text: Receive credit with purchase of an iPhone Duo (based upon the model and condition of your trade‑in smartphone) of $1200, $900 or $500 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $1000, $700 or $400 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $900, $700 or $400 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $700, $500 or $300 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) plan ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; $800, $600 or $400 for customers on an Experience Signature, Go5G, Magenta, Magenta MAX, Essentials 2.0 or Essentials plan (excluding all 55+, Military, & First Responder Savings plans) ($60+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account; or $600, $400 or $300 for customers on a Go5G, Magenta, Magenta MAX, Essentials 2.0, or Essentials (with 55+, Military, & First Responder Savings) plan ($45+/mo. plan after AutoPay discount and plus taxes & fees if applicable) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e625]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e626]:
+              - emphasis [ref=e627]: "New customers:"
+              - text: Receive credit with purchase of an iPhone Duo (based upon the model and condition of your trade‑in smartphone) of $1200, $900 or $500 for customers on an Experience Beyond 2.0 plan (excluding all 55+, Military, First Responder plans) ($100+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; $900, $700 or $400 for customers on an Experience More 2.0 plan (excluding all 55+, Military, First Responder plans) ($85+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account; or $800, $600 or $400 for customers on an Essentials 2.0 plan (excluding all 55+, Military, First Responder plans) ($60+/mo. plan after AutoPay discount if applicable; plus taxes & fees) Max 4 promotions on any iPhone per account.
+              - emphasis [ref=e628]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e629]: "T‑Mobile iPhone Duo No Trade‑in Required Deal: T‑Mobile port‑in bill credit applied over 36 months with purchase of an iPhone Duo. Max bill credits will not exceed the cost of the device. Line with promo must be active and in good standing to receive credits; allow 2 bill cycles. Tax on pre‑credit price due at sale. Limited‑time; subject to change. 36 month financing only available to customers on an Experience Beyond 2.0, Experience More 2.0, or Essentials 2.0 plan (other plans may only be eligible for 24 month financing). Qualifying credit, service, and port‑in (AT&T, Verizon, or another eligible carrier, see complete list at T‑Mobile.com/port) required. $35 device connection charge due on next bill. Max 4 promotions on any iPhone per account. May not be combinable with some offers, discounts, or promotions. Activation required. Contact T‑Mobile before cancelling entire account to continue remaining bill credits, or credits stop & balance on required finance agreement is due. Bill credits end if you pay off early."
+            - paragraph [ref=e630]:
+              - emphasis [ref=e631]: "Add‑a‑line Customers:"
+              - text: Buy an iPhone Duo and get up to $1200 in bill credits applied over the loan term (24 or 36 months) for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $1000 for customers on an Experience Beyond 2.0, Experience Beyond or Go5G Next (with 55+, Military, & First Responder Savings) plan ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $900 for customers on an Experience More 2.0, Experience More or Go5G Plus plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $700 for customers on an Experience More 2.0, Experience More or Go5G Plus (with 55+, Military, & First Responder Savings) ($70+/mo. plan after AutoPay discount and plus taxes & fees if applicable). No trade‑in required.
+              - emphasis [ref=e632]: Must be a T‑Mobile customer adding a new line to an existing T‑Mobile account.
+            - paragraph [ref=e633]:
+              - emphasis [ref=e634]: "New Customers:"
+              - text: Buy an iPhone Duo and get up to $1200 in bill credits applied over the loan term (24 or 36 months) for customers on an Experience Beyond 2.0 plan (excluding all 55+, Military, & First Responder Savings plans) ($100+/mo. plan after AutoPay discount and plus taxes & fees if applicable); or up to $900 for customers on an Experience More 2.0 plan (excluding all 55+, Military, & First Responder Savings plans) ($85+/mo. plan after AutoPay discount and plus taxes & fees if applicable). No trade‑in required.
+              - emphasis [ref=e635]: Must be a new T‑Mobile customer.
+            - paragraph [ref=e636]: "Verizon iPhone 18 Pro and iPhone 18 Pro Max No Trade‑in Required Deal: Monthly price (if shown) reflects net monthly payment, after application of Verizon bill credit applied over 36 months."
+            - paragraph [ref=e637]:
+              - emphasis [ref=e638]: "New and Add a Line customers:"
+              - text: Customers on an Unlimited Ultimate plan (min. $95/mo w/Auto Pay (+taxes/fees) for 36 mos), Customers on an Unlimited Plus plan (min. $80/mo w/Auto Pay (+taxes/fees) for 36 mos) or Unlimited Welcome plan (min. $65/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $1020, $840 or $420 (respective) credit with purchase of an iPhone 18 Pro; $1020, $840 or $420 (respectively) credit with purchase of an iPhone 18 Pro Max. Must be a new Verizon customer or adding a new line to an existing Verizon account and porting in a phone number. If you are trading in a device with this deal, credits will be comprised of (i) Apple instant trade‑in credit at checkout and (ii) Verizon monthly bill credits applied over 36 months.
+            - paragraph [ref=e639]: Max bill credits will not exceed the cost of the device. Credit comprised of Verizon monthly bill credits applied over 36 months. Customer must remain in the Verizon Device Payment Program for 36 months to receive the full benefit of the Verizon bill credits. Bill credits may take 1‑2 bill cycles to appear. If it takes two cycles for bill credits to appear, you’ll see the credit for the first cycle on your second bill in addition to that month’s credit. Requires purchase and activation of a new iPhone 18 Pro or iPhone 18 Pro Max with the Verizon Device Payment Program at 0% APR for 36 months, subject to carrier credit qualification, and iPhone availability and limits. Taxes and shipping not included in monthly price. Sales tax may be assessed on full value of new iPhone. Requires eligible unlimited service plan. In‑store promotion availability subject to local law; speak to a Specialist to learn more. Limited‑time offer; subject to change. Additional terms from Apple and Verizon may apply.
+            - paragraph [ref=e640]: "Verizon iPhone Duo, iPhone 18 Pro, iPhone 17 and iPhone Air Special Deal: Monthly price (if shown) reflects net monthly payment, after application of Verizon trade‑in credit applied over 36 months with purchase of an iPhone 18 Pro, iPhone 18 Pro Max, iPhone 17, or iPhone Air."
+            - paragraph [ref=e641]:
+              - emphasis [ref=e642]: "Existing customers:"
+              - text: "Customers on an Unlimited Ultimate plan (min. $95/mo w/Auto Pay (+taxes/fees) for 36 mos) receive: $1020 or $840 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Duo, iPhone 18 Pro or iPhone 18 Pro Max; $1020 or $840 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Air; or $930 or $840 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17. Customers on an Unlimited Plus plan (min. $80/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $840 or $570 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Duo, iPhone 18 Pro or iPhone 18 Pro Max; $840 or $570 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Air; or $840 or $570 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17. Customers on an Unlimited Welcome plan (min. $65/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $300 or $150 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Duo, iPhone 18 Pro or iPhone 18 Pro Max; $300 or $150 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Air; or $300 or $150 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17. Must be an existing Verizon mobile customer."
+            - paragraph [ref=e643]:
+              - emphasis [ref=e644]: "New or Add‑a‑Line customers:"
+              - text: "Customers on an Unlimited Ultimate plan (min. $95/mo w/Auto Pay (+taxes/fees) for 36 months) receive: $1200 or $600 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Duo, iPhone 18 Pro or iPhone 18 Pro Max; $1100 or $600 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Air; or $930 or $600 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17. Customers on an Unlimited Plus plan (min. $80/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $1020 or $510 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Duo, iPhone 18 Pro or iPhone 18 Pro Max; $1020 or $510 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Air; or $930 or $510 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17. Customers on an Unlimited Welcome plan (min. $65/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $600 or $300 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Duo, iPhone 18 Pro or iPhone 18 Pro Max. $600 or $300 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone Air or iPhone 17. Must be a new Verizon mobile customer or adding a new line to an existing Verizon mobile account."
+            - paragraph [ref=e645]: Max bill credits will not exceed the cost of the device. Credit comprised of (i) Apple instant trade‑in credit at checkout and (ii) Verizon monthly bill credits applied over 36 months. Customer must remain in the Verizon Device Payment Program for 36 months to receive the full benefit of the Verizon bill credits. Bill credits may take 1‑2 bill cycles to appear. If it takes two cycles for bill credits to appear, you’ll see the credit for the first cycle on your second bill in addition to that month’s credit. Requires purchase and activation of a new iPhone Duo, iPhone 18 Pro, iPhone 18 Pro Max, iPhone 17, or iPhone Air with the Verizon Device Payment Program at 0% APR for 36 months, subject to Verizon credit qualification, and iPhone availability and limits. Taxes and shipping not included in monthly price. Sales tax may be assessed on full value of new iPhone. Requires eligible unlimited Verizon mobile plan. Requires trade‑in of eligible device. Must be at least 18 to trade‑in. Apple or its trade‑in partners reserve the right to refuse or limit any trade‑in transaction for any reason. In‑store trade‑in requires presentation of a valid, government‑issued photo ID (local law may require saving this information). In‑store promotion availability subject to local law; speak to a Specialist to learn more. Limited‑time offer; subject to change. Additional terms from Apple, Verizon, and Apple’s trade‑in partners may apply. Price for iPhone 17 includes $30 Verizon connectivity discount.
+            - paragraph [ref=e646]: "Verizon iPhone 17e Special Deal: Monthly price (if shown) reflects net monthly payment, after application of Verizon trade‑in credit applied over 36 months with purchase of an iPhone 17e."
+            - paragraph [ref=e647]:
+              - emphasis [ref=e648]: "Existing customers:"
+              - text: Customers on an Unlimited Ultimate plan (min. $95/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $700 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17e. Customers on an Unlimited Plus plan (min. $80/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $700 or $570 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17e. Customers on an Unlimited Welcome plan (min. $65/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $300 or $150 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17e. Must be an existing Verizon mobile customer.
+            - paragraph [ref=e649]:
+              - emphasis [ref=e650]: "New or Add‑a‑Line customers:"
+              - text: Customers on an Unlimited Ultimate plan (min. $95/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $700 or $600 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17e. Customers on an Unlimited Plus plan (min. $80/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $700 or $510 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17e. Customers on an Unlimited Welcome plan (min. $65/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $600 or $400 credit (based upon the model of your trade‑in smartphone) with purchase of an iPhone 17e. Must be a new Verizon mobile customer or adding a new line to an existing Verizon mobile account.
+            - paragraph [ref=e651]: Max bill credits will not exceed the cost of the device. Credit comprised of (i) Apple instant trade‑in credit at checkout and (ii) Verizon monthly bill credits applied over 36 months. Customer must remain in the Verizon Device Payment Program for 36 months to receive the full benefit of the Verizon bill credits. Bill credits may take 1‑2 bill cycles to appear. If it takes two cycles for bill credits to appear, you’ll see the credit for the first cycle on your second bill in addition to that month’s credit. Requires purchase and activation of a new iPhone 17e with the Verizon Device Payment Program at 0% APR for 36 months, subject to Verizon credit qualification, and iPhone availability and limits. Taxes and shipping not included in monthly price. Sales tax may be assessed on full value of new iPhone. Requires eligible unlimited Verizon mobile plan. Requires trade‑in of eligible device. Must be at least 18 to trade‑in. Apple or its trade‑in partners reserve the right to refuse or limit any trade‑in transaction for any reason. In‑store trade‑in requires presentation of a valid, government‑issued photo ID (local law may require saving this information). In‑store promotion availability subject to local law; speak to a Specialist to learn more. Limited‑time offer; subject to change. Additional terms from Apple, Verizon, and Apple’s trade‑in partners may apply.
+            - paragraph [ref=e652]: "Verizon iPhone 17 and iPhone Air No Trade‑in Required Deal: Monthly price (if shown) reflects net monthly payment, after application of Verizon bill credit applied over 36 months."
+            - paragraph [ref=e653]:
+              - emphasis [ref=e654]: "New and Add a Line customers:"
+              - text: Customers on an Unlimited Ultimate plan (min. $95/mo w/Auto Pay (+taxes/fees) for 36 mos), Customers on an Unlimited Plus plan (min. $80/mo w/Auto Pay (+taxes/fees) for 36 mos) or Unlimited Welcome plan (min. $65/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $930, $840 or $420 (respective) credit with purchase of an iPhone 17, or $1020, $840 or $420 (respectively) credit with purchase of an iPhone Air. Must be a new Verizon customer or adding a new line to an existing Verizon account and porting in a phone number. If you are trading in a device with this deal, credits will be comprised of (i) Apple instant trade‑in credit at checkout and (ii) Verizon monthly bill credits applied over 36 months.
+            - paragraph [ref=e655]: Max bill credits will not exceed the cost of the device. Credit comprised of Verizon monthly bill credits applied over 36 months. Customer must remain in the Verizon Device Payment Program for 36 months to receive the full benefit of the Verizon bill credits. Bill credits may take 1‑2 bill cycles to appear. If it takes two cycles for bill credits to appear, you’ll see the credit for the first cycle on your second bill in addition to that month’s credit. Requires purchase and activation of a new iPhone Air or iPhone 17 with the Verizon Device Payment Program at 0% APR for 36 months, subject to carrier credit qualification, and iPhone availability and limits. Taxes and shipping not included in monthly price. Sales tax may be assessed on full value of new iPhone. Requires eligible unlimited service plan. In‑store promotion availability subject to local law; speak to a Specialist to learn more. Limited‑time offer; subject to change. Additional terms from Apple and Verizon may apply. Price for iPhone 17 includes $30 Verizon connectivity discount.
+            - paragraph [ref=e656]: "Verizon iPhone 17e No Trade‑in Required Deal: Monthly price (if shown) reflects net monthly payment, after application of Verizon bill credit applied over 36 months. Customers on an Unlimited Ultimate plan (min. $95/mo w/Auto Pay (+taxes/fees) for 36 mos), Unlimited Plus plan (min. $80/mo w/Auto Pay (+taxes/fees) for 36 mos) or Unlimited Welcome plan (min. $65/mo w/Auto Pay (+taxes/fees) for 36 mos) receive: $700 credit (respectively) with purchase of an iPhone 17e. Must be a new Verizon customer or adding a new line to an existing Verizon account. If you are trading in a device with this deal, credits will be comprised of (i) Apple instant trade‑in credit at checkout and (ii) Verizon monthly bill credits applied over 36 months. Max bill credits will not exceed the cost of the device. Credit comprised of Verizon monthly bill credits applied over 36 months. Customer must remain in the Verizon Device Payment Program for 36 months to receive the full benefit of the Verizon bill credits. Bill credits may take 1‑2 bill cycles to appear. If it takes two cycles for bill credits to appear, you’ll see the credit for the first cycle on your second bill in addition to that month’s credit. Requires purchase and activation of a new iPhone 17e with the Verizon Device Payment Program at 0% APR for 36 months, subject to carrier credit qualification, and iPhone availability and limits. Taxes and shipping not included in monthly price. Sales tax may be assessed on full value of new iPhone. Requires eligible unlimited service plan. In‑store promotion availability subject to local law; speak to a Specialist to learn more. Limited‑time offer; subject to change. Additional terms from Apple and Verizon may apply."
+            - paragraph [ref=e657]: "Verizon iPhone 16 No Trade‑in Required Deal: Monthly price (if shown) reflects net monthly payment, after application of Verizon bill credit applied over 36 months. Customers on an Unlimited Ultimate plan (min. $95/mo w/Auto Pay (+taxes/fees) for 36 mos), Unlimited Plus plan (min. $80/mo w/Auto Pay (+taxes/fees) for 36 mos) or Unlimited Welcome plan (min. $65/mo w/Auto Pay (+taxes/fees) for 36 mos) receive: $830 credit (respectively) with purchase of an iPhone 16. Must be a new Verizon customer or adding a new line to an existing Verizon account. If you are trading in a device with this deal, credits will be comprised of (i) Apple instant trade‑in credit at checkout and (ii) Verizon monthly bill credits applied over 36 months. Max bill credits will not exceed the cost of the device. Credit comprised of Verizon monthly bill credits applied over 36 months. Customer must remain in the Verizon Device Payment Program for 36 months to receive the full benefit of the Verizon bill credits. Bill credits may take 1‑2 bill cycles to appear. If it takes two cycles for bill credits to appear, you’ll see the credit for the first cycle on your second bill in addition to that month’s credit. Requires purchase and activation of a new iPhone 16 with the Verizon Device Payment Program at 0% APR for 36 months, subject to carrier credit qualification, and iPhone availability and limits. Taxes and shipping not included in monthly price. Sales tax may be assessed on full value of new iPhone. Requires eligible unlimited service plan. In‑store promotion availability subject to local law; speak to a Specialist to learn more. Limited‑time offer; subject to change. Additional terms from Apple and Verizon may apply. Price for iPhone 16 includes $30 Verizon connectivity discount. Activation required."
+            - paragraph [ref=e658]: "Verizon iPhone Duo No Trade‑in Required Deal: Monthly price (if shown) reflects net monthly payment, after application of Verizon bill credit applied over 36 months."
+            - paragraph [ref=e659]:
+              - emphasis [ref=e660]: "New and Add a Line customers:"
+              - text: Customers on an Unlimited Ultimate plan (min. $95/mo w/Auto Pay (+taxes/fees) for 36 mos), Customers on an Unlimited Plus plan (min. $80/mo w/Auto Pay (+taxes/fees) for 36 mos) or Unlimited Welcome plan (min. $65/mo w/Auto Pay (+taxes/fees) for 36 mos) receive $1020, $840 or $420 (respective) credit with purchase of an iPhone Duo. Must be a new Verizon customer or adding a new line to an existing Verizon account and porting in a phone number. If you are trading in a device with this deal, credits will be comprised of (i) Apple instant trade‑in credit at checkout and (ii) Verizon monthly bill credits applied over 36 months.
+            - paragraph [ref=e661]: Max bill credits will not exceed the cost of the device. Credit comprised of Verizon monthly bill credits applied over 36 months. Customer must remain in the Verizon Device Payment Program for 36 months to receive the full benefit of the Verizon bill credits. Bill credits may take 1‑2 bill cycles to appear. If it takes two cycles for bill credits to appear, you’ll see the credit for the first cycle on your second bill in addition to that month’s credit. Requires purchase and activation of a new iPhone Duo with the Verizon Device Payment Program at 0% APR for 36 months, subject to carrier credit qualification, and iPhone availability and limits. Taxes and shipping not included in monthly price. Sales tax may be assessed on full value of new iPhone. Requires eligible unlimited service plan. In‑store promotion availability subject to local law; speak to a Specialist to learn more. Limited‑time offer; subject to change. Additional terms from Apple and Verizon may apply.
+          - listitem [ref=e662]:
+            - text: Apple Card Monthly Installments (ACMI) is a 0% APR payment option that is only available if you select it at checkout in the U.S. for eligible products purchased at Apple Store locations,
+            - link "apple.com" [ref=e663] [cursor=pointer]:
+              - /url: /
+            - text: ", the Apple Store app, or by calling 1‑800‑MY‑APPLE, and is subject to credit approval and credit limit. See"
+            - link "here" [ref=e664] [cursor=pointer]:
+              - /url: https://support.apple.com/102730?cid=general-phone-marcom-08062025
+            - text: "for more information about eligible products. Existing customers: See your Customer Agreement for your variable APR. As of October 1, 2026, the variable APR on new Apple Card accounts ranges from 17.74% to 27.99%. You must elect to use ACMI at checkout. If you buy an ACMI‑eligible product with a one-time payment on Apple Card at checkout, that purchase is subject to your Apple Card’s variable APR, not the ACMI 0% APR. Taxes and shipping on items purchased using ACMI are subject to your Apple Card’s variable APR, not the ACMI 0% APR. In order to buy an iPhone with ACMI, you must select one of the following carriers (prepaid carrier plans are not supported): AT&T, T‑Mobile, or Verizon. An iPhone purchased with ACMI is always unlocked, so you can switch carriers at any time, subject to your carrier’s terms. ACMI is not available for purchases made at the following special storefronts or when using these discounts in-store at Apple: Apple Employee Purchase Plan; participating corporate Employee Purchase Programs; Apple at Work for small businesses; Government and Veterans and Military Purchase Programs; or on refurbished devices. The last month’s payment for each product will be the product’s purchase price, less all other payments at the monthly payment amount. ACMI is subject to change at any time for any reason, including but not limited to installment term lengths and eligible products. See the"
+            - link "Apple Card Customer Agreement" [ref=e665] [cursor=pointer]:
+              - /url: https://www.goldmansachs.com/terms-and-conditions/Apple-Card-Customer-Agreement.pdf
+            - text: for more information about ACMI.
+            - generic [ref=e666]:
+              - paragraph [ref=e667]: To access and use all Apple Card features and products available only to Apple Card users, you must add Apple Card to Wallet on an iPhone or iPad that supports and has the latest version of iOS or iPadOS. Apple Card is subject to credit approval, available only for qualifying applicants in the United States, and issued by Goldman Sachs Bank USA, Salt Lake City Branch.
+              - paragraph [ref=e668]: Apple Payments Services LLC, a subsidiary of Apple Inc., is a service provider of Goldman Sachs Bank USA for Apple Card and Savings accounts. Neither Apple Inc. nor Apple Payments Services LLC is a bank.
+              - paragraph [ref=e669]: All communications from Apple and Goldman Sachs Bank USA about Apple Card (including transactional and marketing communications) and customer service support are available in English. Certain communications about Apple Card can be viewed in another language depending on your device language settings. If you reside in the U.S. Virgin Islands, American Samoa, Guam, Northern Mariana Islands, or U.S. Minor Outlying Islands, please call Goldman Sachs at 877-255-5923 with questions about Apple Card.
+          - listitem [ref=e670]: Expanded Precision Finding and louder speaker reflect comparison with previous-generation AirTag. Find My requires iOS 14, iPadOS, or macOS Catalina or later and that your device is signed into iCloud with your Apple Account. Some features are not available in all countries or regions. Improved Precision Finding works with AirTag (2nd generation) paired with iPhone Duo, iPhone Air or iPhone 15 or later (excluding iPhone 16e and iPhone 17e); availability varies by region. Precision Finding on Apple Watch requires an Apple Watch Series 9, or later, or Apple Watch Ultra 2, or later, with watchOS 26.2.1.
+          - listitem [ref=e671]: A portion of the proceeds from every (RED) purchase goes to the Fund for the Global Fund to fight AIDS and help fund critical health programs.
+          - listitem [ref=e672]: Requires an iPhone and Apple Watch with second-generation Ultra Wideband chip. Ultra Wideband availability varies by region.
+      - navigation "Breadcrumbs" [ref=e673]:
+        - link "Apple" [ref=e674] [cursor=pointer]:
+          - /url: /
+          - generic [aria-hidden] [ref=e675]: 
+        - generic [ref=e677]:
+          - list:
+            - listitem [ref=e678]: iPhone
+      - navigation "Apple Directory" [ref=e679]:
+        - generic [ref=e680]:
+          - generic:
+            - heading "Shop and Learn" [level=3] [ref=e681]
+            - list [ref=e683]:
+              - listitem [ref=e684]:
+                - link "Store" [ref=e685] [cursor=pointer]:
+                  - /url: /us/shop/goto/store
+              - listitem [ref=e686]:
+                - link "Mac" [ref=e687] [cursor=pointer]:
+                  - /url: /mac/
+              - listitem [ref=e688]:
+                - link "iPad" [ref=e689] [cursor=pointer]:
+                  - /url: /ipad/
+              - listitem [ref=e690]:
+                - link "iPhone" [ref=e691] [cursor=pointer]:
+                  - /url: /iphone/
+              - listitem [ref=e692]:
+                - link "Watch" [ref=e693] [cursor=pointer]:
+                  - /url: /watch/
+              - listitem [ref=e694]:
+                - link "Vision" [ref=e695] [cursor=pointer]:
+                  - /url: /apple-vision-pro/
+              - listitem [ref=e696]:
+                - link "AirPods" [ref=e697] [cursor=pointer]:
+                  - /url: /airpods/
+              - listitem [ref=e698]:
+                - link "Home" [ref=e699] [cursor=pointer]:
+                  - /url: /home/
+              - listitem [ref=e700]:
+                - link "AirTag" [ref=e701] [cursor=pointer]:
+                  - /url: /airtag/
+              - listitem [ref=e702]:
+                - link "Accessories" [ref=e703] [cursor=pointer]:
+                  - /url: /us/shop/goto/buy_accessories
+              - listitem [ref=e704]:
+                - link "Gift Cards" [ref=e705] [cursor=pointer]:
+                  - /url: /us/shop/goto/giftcards
+          - generic:
+            - heading "Apple Wallet" [level=3] [ref=e706]
+            - list [ref=e708]:
+              - listitem [ref=e709]:
+                - link "Wallet" [ref=e710] [cursor=pointer]:
+                  - /url: /wallet/
+              - listitem [ref=e711]:
+                - link "Apple Card" [ref=e712] [cursor=pointer]:
+                  - /url: /apple-card/
+              - listitem [ref=e713]:
+                - link "Apple Pay" [ref=e714] [cursor=pointer]:
+                  - /url: /apple-pay/
+              - listitem [ref=e715]:
+                - link "Apple Cash" [ref=e716] [cursor=pointer]:
+                  - /url: /apple-cash/
+        - generic [ref=e717]:
+          - generic:
+            - heading "Account" [level=3] [ref=e718]
+            - list [ref=e720]:
+              - listitem [ref=e721]:
+                - link "Manage Your Apple Account" [ref=e722] [cursor=pointer]:
+                  - /url: https://account.apple.com/
+              - listitem [ref=e723]:
+                - link "Apple Store Account" [ref=e724] [cursor=pointer]:
+                  - /url: /us/shop/goto/account
+              - listitem [ref=e725]:
+                - link "iCloud.com" [ref=e726] [cursor=pointer]:
+                  - /url: https://www.icloud.com
+          - generic:
+            - heading "Entertainment" [level=3] [ref=e727]
+            - list [ref=e729]:
+              - listitem [ref=e730]:
+                - link "Apple One" [ref=e731] [cursor=pointer]:
+                  - /url: /apple-one/
+              - listitem [ref=e732]:
+                - link "Apple TV" [ref=e733] [cursor=pointer]:
+                  - /url: /apple-tv/
+              - listitem [ref=e734]:
+                - link "Apple Music" [ref=e735] [cursor=pointer]:
+                  - /url: /apple-music/
+              - listitem [ref=e736]:
+                - link "Apple Arcade" [ref=e737] [cursor=pointer]:
+                  - /url: /apple-arcade/
+              - listitem [ref=e738]:
+                - link "Apple Fitness+" [ref=e739] [cursor=pointer]:
+                  - /url: /apple-fitness-plus/
+              - listitem [ref=e740]:
+                - link "Apple News+" [ref=e741] [cursor=pointer]:
+                  - /url: /apple-news/
+              - listitem [ref=e742]:
+                - link "Apple Podcasts" [ref=e743] [cursor=pointer]:
+                  - /url: /apple-podcasts/
+              - listitem [ref=e744]:
+                - link "Apple Books" [ref=e745] [cursor=pointer]:
+                  - /url: /apple-books/
+              - listitem [ref=e746]:
+                - link "App Store" [ref=e747] [cursor=pointer]:
+                  - /url: /app-store/
+        - generic [ref=e748]:
+          - generic:
+            - heading "Apple Store" [level=3] [ref=e749]
+            - list [ref=e751]:
+              - listitem [ref=e752]:
+                - link "Find a Store" [ref=e753] [cursor=pointer]:
+                  - /url: /retail/
+              - listitem [ref=e754]:
+                - link "Genius Bar" [ref=e755] [cursor=pointer]:
+                  - /url: /retail/geniusbar/
+              - listitem [ref=e756]:
+                - link "Today at Apple" [ref=e757] [cursor=pointer]:
+                  - /url: /today/
+              - listitem [ref=e758]:
+                - link "Group Reservations" [ref=e759] [cursor=pointer]:
+                  - /url: /today/groups/
+              - listitem [ref=e760]:
+                - link "Apple Camp" [ref=e761] [cursor=pointer]:
+                  - /url: /today/camp/
+              - listitem [ref=e762]:
+                - link "Apple Store App" [ref=e763] [cursor=pointer]:
+                  - /url: https://apps.apple.com/us/app/apple-store/id375380948
+              - listitem [ref=e764]:
+                - link "Certified Refurbished" [ref=e765] [cursor=pointer]:
+                  - /url: /us/shop/goto/special_deals
+              - listitem [ref=e766]:
+                - link "Apple Upgrade" [ref=e767] [cursor=pointer]:
+                  - /url: /us/shop/goto/apple_upgrade
+              - listitem [ref=e768]:
+                - link "Apple Trade In" [ref=e769] [cursor=pointer]:
+                  - /url: /us/shop/goto/trade_in
+              - listitem [ref=e770]:
+                - link "Financing" [ref=e771] [cursor=pointer]:
+                  - /url: /us/shop/goto/payment_plan
+              - listitem [ref=e772]:
+                - link "Carrier Deals at Apple" [ref=e773] [cursor=pointer]:
+                  - /url: /us/shop/goto/buy_iphone/carrier_offers
+              - listitem [ref=e774]:
+                - link "Order Status" [ref=e775] [cursor=pointer]:
+                  - /url: /us/shop/goto/order/list
+              - listitem [ref=e776]:
+                - link "Shopping Help" [ref=e777] [cursor=pointer]:
+                  - /url: /us/shop/goto/help
+        - generic [ref=e778]:
+          - generic:
+            - heading "For Business" [level=3] [ref=e779]
+            - list [ref=e781]:
+              - listitem [ref=e782]:
+                - link "Apple and Business" [ref=e783] [cursor=pointer]:
+                  - /url: /business/
+              - listitem [ref=e784]:
+                - link "Shop for Business" [ref=e785] [cursor=pointer]:
+                  - /url: /retail/business/
+          - generic:
+            - heading "For Education" [level=3] [ref=e786]
+            - list [ref=e788]:
+              - listitem [ref=e789]:
+                - link "Apple and Education" [ref=e790] [cursor=pointer]:
+                  - /url: /education/
+              - listitem [ref=e791]:
+                - link "Shop for K-12" [ref=e792] [cursor=pointer]:
+                  - /url: /education/k12/how-to-buy/
+              - listitem [ref=e793]:
+                - link "Shop for College" [ref=e794] [cursor=pointer]:
+                  - /url: /us/shop/goto/educationrouting
+          - generic:
+            - heading "For Healthcare" [level=3] [ref=e795]
+            - list [ref=e797]:
+              - listitem [ref=e798]:
+                - link "Apple and Healthcare" [ref=e799] [cursor=pointer]:
+                  - /url: /healthcare/
+          - generic:
+            - heading "For Government" [level=3] [ref=e800]
+            - list [ref=e802]:
+              - listitem [ref=e803]:
+                - link "Apple and Government" [ref=e804] [cursor=pointer]:
+                  - /url: /government/
+              - listitem [ref=e805]:
+                - link "Shop for Veterans and Military" [ref=e806] [cursor=pointer]:
+                  - /url: /us/shop/goto/eppstore/veteransandmilitary
+              - listitem [ref=e807]:
+                - link "Shop for State and Local Employees" [ref=e808] [cursor=pointer]:
+                  - /url: /us_epp_67909/store
+              - listitem [ref=e809]:
+                - link "Shop for Federal Employees" [ref=e810] [cursor=pointer]:
+                  - /url: /us_epp_55499/store
+        - generic [ref=e811]:
+          - generic:
+            - heading "Apple Values" [level=3] [ref=e812]
+            - list [ref=e814]:
+              - listitem [ref=e815]:
+                - link "Accessibility" [ref=e816] [cursor=pointer]:
+                  - /url: /accessibility/
+              - listitem [ref=e817]:
+                - link "Education" [ref=e818] [cursor=pointer]:
+                  - /url: /education-initiative/
+              - listitem [ref=e819]:
+                - link "Environment" [ref=e820] [cursor=pointer]:
+                  - /url: /environment/
+              - listitem [ref=e821]:
+                - link "Inclusion and Diversity" [ref=e822] [cursor=pointer]:
+                  - /url: /diversity/
+              - listitem [ref=e823]:
+                - link "Privacy" [ref=e824] [cursor=pointer]:
+                  - /url: /privacy/
+              - listitem [ref=e825]:
+                - link "Racial Equity and Justice" [ref=e826] [cursor=pointer]:
+                  - /url: /racial-equity-justice-initiative/
+              - listitem [ref=e827]:
+                - link "Supply Chain Innovation" [ref=e828] [cursor=pointer]:
+                  - /url: /supply-chain/
+          - generic:
+            - heading "About Apple" [level=3] [ref=e829]
+            - list [ref=e831]:
+              - listitem [ref=e832]:
+                - link "Newsroom" [ref=e833] [cursor=pointer]:
+                  - /url: /newsroom/
+              - listitem [ref=e834]:
+                - link "Apple Leadership" [ref=e835] [cursor=pointer]:
+                  - /url: /leadership/
+              - listitem [ref=e836]:
+                - link "Career Opportunities" [ref=e837] [cursor=pointer]:
+                  - /url: /careers/us/
+              - listitem [ref=e838]:
+                - link "Investors" [ref=e839] [cursor=pointer]:
+                  - /url: https://investor.apple.com/
+              - listitem [ref=e840]:
+                - link "Ethics & Compliance" [ref=e841] [cursor=pointer]:
+                  - /url: /compliance/
+              - listitem [ref=e842]:
+                - link "Events" [ref=e843] [cursor=pointer]:
+                  - /url: /apple-events/
+              - listitem [ref=e844]:
+                - link "Contact Apple" [ref=e845] [cursor=pointer]:
+                  - /url: /contact/
+      - generic [ref=e846]:
+        - generic [ref=e847]:
+          - text: "More ways to shop:"
+          - link "Find an Apple Store" [ref=e848] [cursor=pointer]:
+            - /url: /retail/
+          - text: or
+          - link "other retailer" [ref=e849] [cursor=pointer]:
+            - /url: https://locate.apple.com/
+          - text: near you.
+          - generic [ref=e850]:
+            - text: Or call
+            - link "1-800-MY-APPLE" [ref=e851] [cursor=pointer]:
+              - /url: tel:1-800-692-7753
+            - text: (1-800-692-7753).
+        - generic [ref=e852]:
+          - generic [ref=e853]:
+            - generic [ref=e854]: Copyright © 2026 Apple Inc. All rights reserved.
+            - list [ref=e855]:
+              - listitem [ref=e856]:
+                - link "Privacy Policy" [ref=e857] [cursor=pointer]:
+                  - /url: /legal/privacy/
+              - listitem [ref=e858]:
+                - link "Terms of Use" [ref=e859] [cursor=pointer]:
+                  - /url: /legal/internet-services/terms/site.html
+              - listitem [ref=e860]:
+                - link "Sales and Refunds" [ref=e861] [cursor=pointer]:
+                  - /url: /us/shop/goto/help/sales_refunds
+              - listitem [ref=e862]:
+                - link "Legal" [ref=e863] [cursor=pointer]:
+                  - /url: /legal/
+              - listitem [ref=e864]:
+                - link "Site Map" [ref=e865] [cursor=pointer]:
+                  - /url: /sitemap/
+          - generic [ref=e866]:
+            - link "United States (English). Choose your country or region" [ref=e867] [cursor=pointer]:
+              - /url: /choose-country-region/
+              - text: United States (English)
+            - link "Esta página está disponible en Español" [ref=e868] [cursor=pointer]:
+              - /url: /us-es/
+              - text: Español

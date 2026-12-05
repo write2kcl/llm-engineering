@@ -1,0 +1,4 @@
+[     114ms] [WARNING] <link rel=preload> has an invalid `href` value @ https://www.apple.com/in/shop/buy-iphone/iphone-16:379
+[     789ms] [WARNING] The ScriptProcessorNode is deprecated. Use AudioWorkletNode instead. (https://bit.ly/audio-worklet) @ https://www.apple.com/shop/shld/v3/verify.js:1
+[     789ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ https://www.apple.com/shop/shld/v3/verify.js:1
+[     904ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://www.apple.com/shop/shld/v3/verify.js:1
