@@ -16,6 +16,8 @@ Each notebook is self-contained and numbered in the order it's meant to be run.
 | 04 | [`04-retrieve-augment-generate.ipynb`](04-retrieve-augment-generate.ipynb) | A full RAG pipeline (retrieve, augment, generate), compared with a plain LLM answer and served as a Gradio chat app | `langchain`, `langchain-pinecone`, `gradio` |
 | 05 | [`05-ai-agent-tools.ipynb`](05-ai-agent-tools.ipynb) | A LangChain agent that decides when to call custom Python tools (weather and current time) | `langchain.agents`, `@tool` |
 | 06 | [`06-ai-agent-mcp.ipynb`](06-ai-agent-mcp.ipynb) | **iPhone Scout**: an OpenAI Agents SDK agent that browses the web through MCP servers, researches the latest iPhone models and saves a comparison report | `openai-agents`, MCP |
+| 07 | [`07-api-vs-mcp-maps-agent.ipynb`](07-api-vs-mcp-maps-agent.ipynb) | **API vs. MCP**: the same Google Maps agent built twice, first with hand-written API tools and then with Google's Maps MCP server, plus a side-by-side scoreboard | `openai-agents`, `requests`, MCP |
+| 08 | [`08-api-vs-mcp-osm-agent.ipynb`](08-api-vs-mcp-osm-agent.ipynb) | **API vs. MCP (no Google key)**: the same comparison using free OpenStreetMap services: hand-written Nominatim and OSRM tools vs. the `osm-mcp` server | `openai-agents`, `requests`, MCP |
 
 ### 01 – OpenAI API basics
 Loads the API key from `.env`, sends a first chat completion, then builds a small `Website` class that scrapes a page with BeautifulSoup. It pairs that with a system prompt and a user prompt so `gpt-4o-mini` returns a markdown summary of any URL.
